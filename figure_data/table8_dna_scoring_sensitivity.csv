@@ -1,0 +1,8 @@
+System,T2 exact boundaries,T4 sequence-compatible,All-5 rescored T2/T4,T5 randomized flanks,All-5 randomized-flank T5
+Task-specific algorithms,92.34,72.05,86.45,76.33,82.25
+GENERator-3B,21.33,35.03,40.31,25.61,42.34
+Evo 2 7B,24.32,57.33,41.51,26.93,41.10
+Evo 2 40B,21.09,56.32,37.08,22.33,35.90
+Genos-1.2B,3.58,1.69,11.59,25.20,13.76
+Caduceus-PS,3.41,3.49,10.67,24.35,12.81
+Genos-10B,3.35,2.60,7.82,18.53,9.94

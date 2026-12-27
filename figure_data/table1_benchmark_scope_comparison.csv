@@ -1,0 +1,9 @@
+Benchmark,Primary evaluation focus,Paralogous & repeat disease loci,Exact copy bounds & PSV alleles,Flank shortcut & origin identifiability audits
+Genomic Benchmarks,Functional classification of short genomic elements,No,No,No
+Nucleotide Transformer,Transfer learning across regulatory and splice sites,No,No,No
+BEND,Multi-task representation evaluation on genome annotations,Partial,No,No
+DART-Eval,Regulatory DNA activity and motif perturbation,No,No,Sequence counterfactuals
+Evo & Evo 2,Cross-species sequence modeling and zero-shot fitness,No,No,No
+LAB-Bench,"Literature, protocol, and biological sequence QA",No,No,Abstention distractors
+GenomeQA,General-LLM question answering on genomic annotations,Partial,No,No
+Codar-DNA-Bench,Nucleotide-level resolution & evaluation auditing in homologous DNA,Yes (T1–T5),Yes,Yes

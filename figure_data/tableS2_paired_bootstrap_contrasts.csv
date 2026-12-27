@@ -1,0 +1,9 @@
+Paired contrast (first minus second),Track / metric,Δ (points),95% bootstrap CI,Two-sided p,BH-adjusted q
+GPT-6.3-Astra - Task-specific algorithms,Equal (composite),+0.25,"[-2.03, +2.46]",0.828,0.860
+GPT-6.3-Astra - Task-specific algorithms,T1 (Homology),+4.95,"[+2.95, +7.54]",0.0005,0.0014
+GPT-6.3-Astra - Task-specific algorithms,T2 (Copy localization),-5.12,"[-5.84, -3.90]",0.0001,0.0003
+GPT-6.3-Astra - Task-specific algorithms,T3 (Rearrangements),+0.38,"[-3.16, +4.22]",0.845,0.891
+GPT-6.3-Astra - Task-specific algorithms,T4 (Recombination),-2.12,"[-9.92, +4.37]",0.566,0.653
+GPT-6.3-Astra - Task-specific algorithms,T5 (Tandem repeats),+3.16,"[-3.92, +10.15]",0.380,0.466
+Evo 2 40B - Evo 2 7B,Equal (composite),-4.54,"[-7.36, -2.39]",0.0005,0.0012
+Evo 2 40B - Evo 2 7B (calibrated),Equal (composite),-4.18,"[-6.49, -1.82]",0.0005,0.0012

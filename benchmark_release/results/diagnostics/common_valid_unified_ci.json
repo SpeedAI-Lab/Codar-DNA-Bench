@@ -1,0 +1,16 @@
+{
+  "contrast": "GPT-6.3-Astra minus task-specific algorithms",
+  "subset": "common-valid top-4 LLM items",
+  "n": 272,
+  "point_delta": -1.5167723646534057,
+  "unified_95_ci": [
+    -6.407372939291273,
+    2.4025791281578557
+  ],
+  "p_hall_wilson": 0.5297470252974702,
+  "B": 10000,
+  "seed": 20261216,
+  "n_sources": 119,
+  "redraws_for_empty_task_under_subset": 1988,
+  "definition": "resample all 119 global locus clusters jointly; restrict included items to the common-valid subset; 10,000 paired draws"
+}

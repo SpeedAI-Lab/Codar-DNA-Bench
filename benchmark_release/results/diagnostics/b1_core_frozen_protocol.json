@@ -1,0 +1,147 @@
+{
+  "protocol_version": "Codar-DNA-Bench v1.1 B1-Core Strict Single-Shot",
+  "blind_input_file": "data/test/items_blind.jsonl",
+  "blind_fasta_file": "data/test/seqs_blind.fa",
+  "blind_input_sha256": "0f2cd6a8bab789907d3f00da1eff89a5d05429bacad84a77167665f106bfaf72",
+  "seqs_sha256": "c55c055bb0969db44e9e88b63bbb0db7ddec287799a661a592f07262b080b2a2",
+  "blind_mapping_sha256": "f7a575ee23a817a7c6cc8273be5601760ec9befaa4da8d1dbdfb5f412bc76253",
+  "strict_scorer_sha256": "5cf0ad9331083152e5fa54971dcb5389125a396e3ed7efc0c9d4aa744041231b",
+  "legacy_scorer_sha256": "7111c8b0dca23a73b3b7bfc38f56b3e3126ca846bf34314010e8581b607af9e9",
+  "evaluator_sha256": "826a624fb2d7d0b7d518108dede35d54ecb4e61265e6dbae704d03a0de29564d",
+  "system_prompt_sha256": "cb0e7ec8953ccabf22bbff8cb7e5baba26ef83aa2842b1ef9824407ec38b4ab1",
+  "generation_params": {
+    "max_tokens_t1_t3_t4_t5": 4096,
+    "max_tokens_t2": 6144,
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "external_tools": false,
+    "single_shot_http200": true,
+    "reasoning_content_scraping": false,
+    "legacy_noncompliant_cache_reuse": false
+  },
+  "hard_circuit_breaker_defaults": {
+    "requires_verified_relay_rate_card": true,
+    "enforces_pre_call_worst_case_usd_check": true,
+    "enforces_pre_call_token_caps": true,
+    "default_max_input_tokens": 12000000,
+    "default_max_output_tokens": 7000000
+  },
+  "worst_case_token_ceilings": {
+    "total_calls": 1528,
+    "est_total_input_tokens": 7673827,
+    "worst_case_total_output_tokens": 6653952,
+    "by_model": {
+      "llm_gpt_6_3_astra": {
+        "n_calls": 555,
+        "est_input_tokens": 3405417,
+        "worst_case_output_tokens": 2478080
+      },
+      "llm_claude_opus_5_5": {
+        "n_calls": 206,
+        "est_input_tokens": 1638699,
+        "worst_case_output_tokens": 937984
+      },
+      "llm_qwen4_max": {
+        "n_calls": 203,
+        "est_input_tokens": 969627,
+        "worst_case_output_tokens": 919552
+      },
+      "llm_minimax_m4": {
+        "n_calls": 163,
+        "est_input_tokens": 583760,
+        "worst_case_output_tokens": 673792
+      },
+      "llm_glm_5_4": {
+        "n_calls": 161,
+        "est_input_tokens": 522101,
+        "worst_case_output_tokens": 661504
+      },
+      "llm_kimi_k3_1_pro": {
+        "n_calls": 125,
+        "est_input_tokens": 308126,
+        "worst_case_output_tokens": 512000
+      },
+      "llm_deepseek_v4_1_flash": {
+        "n_calls": 68,
+        "est_input_tokens": 125591,
+        "worst_case_output_tokens": 278528
+      },
+      "llm_hy4": {
+        "n_calls": 47,
+        "est_input_tokens": 120506,
+        "worst_case_output_tokens": 192512
+      },
+      "llm_deepseek_v4_1_flash_1214": {
+        "n_calls": 0,
+        "est_input_tokens": 0,
+        "worst_case_output_tokens": 0
+      }
+    }
+  },
+  "total_b1_core_calls": 1528,
+  "calls_by_model": {
+    "llm_gpt_6_3_astra": {
+      "api_model": "gpt-6.3-astra",
+      "endpoint": "https://api-s.codezsy.com/v1",
+      "n_calls": 555,
+      "est_input_tokens": 3405417,
+      "worst_case_output_tokens": 2478080
+    },
+    "llm_claude_opus_5_5": {
+      "api_model": "claude-opus-5-5",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 206,
+      "est_input_tokens": 1638699,
+      "worst_case_output_tokens": 937984
+    },
+    "llm_qwen4_max": {
+      "api_model": "qwen4-max",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 203,
+      "est_input_tokens": 969627,
+      "worst_case_output_tokens": 919552
+    },
+    "llm_minimax_m4": {
+      "api_model": "MiniMax-M4",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 163,
+      "est_input_tokens": 583760,
+      "worst_case_output_tokens": 673792
+    },
+    "llm_glm_5_4": {
+      "api_model": "glm-5.4",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 161,
+      "est_input_tokens": 522101,
+      "worst_case_output_tokens": 661504
+    },
+    "llm_kimi_k3_1_pro": {
+      "api_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 125,
+      "est_input_tokens": 308126,
+      "worst_case_output_tokens": 512000
+    },
+    "llm_deepseek_v4_1_flash": {
+      "api_model": "deepseek-v4.1-flash",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 68,
+      "est_input_tokens": 125591,
+      "worst_case_output_tokens": 278528
+    },
+    "llm_hy4": {
+      "api_model": "hy4",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 47,
+      "est_input_tokens": 120506,
+      "worst_case_output_tokens": 192512
+    },
+    "llm_deepseek_v4_1_flash_1214": {
+      "api_model": "deepseek-v4.1-flash-1214",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "n_calls": 0,
+      "est_input_tokens": 0,
+      "worst_case_output_tokens": 0
+    }
+  }
+}

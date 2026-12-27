@@ -1,0 +1,7 @@
+system,t4_orig_score,t4_compat_score,joint_orig_pct,joint_compat_pct
+Li–Stephens,46.06,72.05,46.0,72.0
+GPT-6.3-Astra,43.94,67.03,46.0,72.0
+Evo 2 7B,35.59,57.33,42.0,68.0
+Evo 2 40B,35.43,56.32,42.0,67.0
+Kimi-K3.1-Pro,25.12,42.78,26.0,44.0
+GENERator-3B,24.9,35.03,29.0,41.0

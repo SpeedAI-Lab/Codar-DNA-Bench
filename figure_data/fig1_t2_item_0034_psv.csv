@@ -1,0 +1,10 @@
+series,query_pos_bp,status,allele_label
+Reference (CN=3),8,match,pos 8
+Reference (CN=3),31,match,31 (A/T)
+Reference (CN=3),74,match,pos 74
+Reference (CN=3),101,match,pos 101
+GPT-6.3-Astra (CN=3),8,match,pos 8
+GPT-6.3-Astra (CN=3),30,false_pos,30 (+FP)
+GPT-6.3-Astra (CN=3),31,wrong_allele,31 (G/T!=A/T)
+GPT-6.3-Astra (CN=3),74,match,pos 74
+GPT-6.3-Astra (CN=3),101,match,pos 101

@@ -1,0 +1,250 @@
+{
+  "no_seq_blind_metadata": {
+    "equal_mean": {
+      "L1": 31.92,
+      "L2": 30.92,
+      "L3": 9.76,
+      "L5": 8.33,
+      "L6": 39.12,
+      "main_total": 24.01
+    },
+    "gated_geometric": {
+      "L1": 0.18,
+      "L2": 2.54,
+      "L3": 0.98,
+      "L5": 0.14,
+      "L6": 31.88,
+      "main_total": 7.15
+    },
+    "atomic_metrics": {
+      "L1": {
+        "t1a_auroc": 0.5,
+        "t1a_gini": 0.0,
+        "t1a_brier_skill": 0.0,
+        "t1b_group_f1": 0.6238095238095237,
+        "t1b_ari": 0.6531209121138437
+      },
+      "L2": {
+        "count_macro_exact": 0.6900000000000001,
+        "count_exact_by_cn": {
+          "3": 0.68,
+          "4": 0.64,
+          "5": 0.56,
+          "6+": 0.88
+        },
+        "boundary_edge_graded": 0.2375,
+        "psv_f1": 0.0
+      },
+      "L3": {
+        "event_macro_f1": 0.05714285714285714,
+        "event_and_donor_acc": 0.16666666666666666,
+        "ebi_hit_rate": 0.0,
+        "winkler_compactness": 0.16666666666666666
+      },
+      "L5": {
+        "mode_and_parents_exact": 0.25,
+        "exact_by_mode": {
+          "double_xover": 0.0,
+          "no_xover": 0.0,
+          "xover": 0.5
+        },
+        "switch_bp_strict": 0.0,
+        "haplotype_brier_skill": 0.0
+      },
+      "L6": {
+        "canonical_motif_acc": 0.29333333333333333,
+        "heldout_7motifs_acc": 0.38095238095238093,
+        "composition_acc": 0.3248888888888889,
+        "boundary_1motif_acc": 0.8133333333333334,
+        "boundary_iou_f1": 0.978441329269211,
+        "count_dual_track": 0.13333333333333333
+      }
+    }
+  },
+  "no_seq_leaky_fields_on_raw": {
+    "equal_mean": {
+      "L1": 81.92,
+      "L2": 41.25,
+      "L3": 43.96,
+      "L5": 16.65,
+      "L6": 54.18,
+      "main_total": 47.59
+    },
+    "gated_geometric": {
+      "L1": 85.44,
+      "L2": 2.87,
+      "L3": 3.9,
+      "L5": 1.82,
+      "L6": 41.44,
+      "main_total": 27.09
+    },
+    "atomic_metrics": {
+      "L1": {
+        "t1a_auroc": 1.0,
+        "t1a_gini": 1.0,
+        "t1a_brier_skill": 1.0,
+        "t1b_group_f1": 0.6238095238095237,
+        "t1b_ari": 0.6531209121138437
+      },
+      "L2": {
+        "count_macro_exact": 1.0,
+        "count_exact_by_cn": {
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6+": 1.0
+        },
+        "boundary_edge_graded": 0.2375,
+        "psv_f1": 0.0
+      },
+      "L3": {
+        "event_macro_f1": 1.0,
+        "event_and_donor_acc": 0.5916666666666667,
+        "ebi_hit_rate": 0.0,
+        "winkler_compactness": 0.16666666666666666
+      },
+      "L5": {
+        "mode_and_parents_exact": 0.3,
+        "exact_by_mode": {
+          "double_xover": 0.0333,
+          "no_xover": 0.2,
+          "xover": 0.5
+        },
+        "switch_bp_strict": 0.19949999999999998,
+        "haplotype_brier_skill": 0.0
+      },
+      "L6": {
+        "canonical_motif_acc": 0.29333333333333333,
+        "heldout_7motifs_acc": 0.38095238095238093,
+        "composition_acc": 0.9273333333333333,
+        "boundary_1motif_acc": 0.8133333333333334,
+        "boundary_iou_f1": 0.978441329269211,
+        "count_dual_track": 0.13333333333333333
+      }
+    }
+  },
+  "no_seq_leaky_fields_on_blind": {
+    "equal_mean": {
+      "L1": 31.92,
+      "L2": 30.92,
+      "L3": 9.76,
+      "L5": 13.48,
+      "L6": 39.18,
+      "main_total": 25.05
+    },
+    "gated_geometric": {
+      "L1": 0.18,
+      "L2": 2.54,
+      "L3": 0.98,
+      "L5": 1.57,
+      "L6": 31.94,
+      "main_total": 7.44
+    },
+    "atomic_metrics": {
+      "L1": {
+        "t1a_auroc": 0.5,
+        "t1a_gini": 0.0,
+        "t1a_brier_skill": 0.0,
+        "t1b_group_f1": 0.6238095238095237,
+        "t1b_ari": 0.6531209121138437
+      },
+      "L2": {
+        "count_macro_exact": 0.6900000000000001,
+        "count_exact_by_cn": {
+          "3": 0.68,
+          "4": 0.64,
+          "5": 0.56,
+          "6+": 0.88
+        },
+        "boundary_edge_graded": 0.2375,
+        "psv_f1": 0.0
+      },
+      "L3": {
+        "event_macro_f1": 0.05714285714285714,
+        "event_and_donor_acc": 0.16666666666666666,
+        "ebi_hit_rate": 0.0,
+        "winkler_compactness": 0.16666666666666666
+      },
+      "L5": {
+        "mode_and_parents_exact": 0.25,
+        "exact_by_mode": {
+          "double_xover": 0.0,
+          "no_xover": 0.0,
+          "xover": 0.5
+        },
+        "switch_bp_strict": 0.1545,
+        "haplotype_brier_skill": 0.0
+      },
+      "L6": {
+        "canonical_motif_acc": 0.29333333333333333,
+        "heldout_7motifs_acc": 0.38095238095238093,
+        "composition_acc": 0.32733333333333337,
+        "boundary_1motif_acc": 0.8133333333333334,
+        "boundary_iou_f1": 0.978441329269211,
+        "count_dual_track": 0.13333333333333333
+      }
+    }
+  },
+  "all_abstain_baseline": {
+    "equal_mean": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 9.76,
+      "L5": 0.0,
+      "L6": 0.0,
+      "main_total": 1.95
+    },
+    "gated_geometric": {
+      "L1": 0.01,
+      "L2": 0.01,
+      "L3": 0.98,
+      "L5": 0.01,
+      "L6": 0.01,
+      "main_total": 0.2
+    },
+    "atomic_metrics": {
+      "L1": {
+        "t1a_auroc": 0.5,
+        "t1a_gini": 0.0,
+        "t1a_brier_skill": 0.0,
+        "t1b_group_f1": 0.0,
+        "t1b_ari": 0.0
+      },
+      "L2": {
+        "count_macro_exact": 0.0,
+        "count_exact_by_cn": {
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6+": 0.0
+        },
+        "boundary_edge_graded": 0.0,
+        "psv_f1": 0.0
+      },
+      "L3": {
+        "event_macro_f1": 0.05714285714285714,
+        "event_and_donor_acc": 0.16666666666666666,
+        "ebi_hit_rate": 0.0,
+        "winkler_compactness": 0.16666666666666666
+      },
+      "L5": {
+        "mode_and_parents_exact": 0.0,
+        "exact_by_mode": {
+          "double_xover": 0.0,
+          "no_xover": 0.0,
+          "xover": 0.0
+        },
+        "switch_bp_strict": 0.0,
+        "haplotype_brier_skill": 0.0
+      },
+      "L6": {
+        "canonical_motif_acc": 0.0,
+        "heldout_7motifs_acc": 0.0,
+        "composition_acc": 0.0,
+        "boundary_1motif_acc": 0.0,
+        "boundary_iou_f1": 0.0,
+        "count_dual_track": 0.0
+      }
+    }
+  }
+}

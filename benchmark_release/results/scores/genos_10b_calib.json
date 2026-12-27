@@ -1,0 +1,68 @@
+{
+  "aggregation_schemes_percent": {
+    "equal_mean": {
+      "L1": 0.65,
+      "L2": 12.48,
+      "L3": 9.05,
+      "L5": 2.92,
+      "L6": 16.18,
+      "main_total": 8.26
+    },
+    "gated_geometric": {
+      "L1": 0.06,
+      "L2": 10.04,
+      "L3": 6.02,
+      "L5": 2.3,
+      "L6": 2.05,
+      "main_total": 4.09
+    }
+  },
+  "atomic_metrics": {
+    "L1": {
+      "t1a_auroc": 0.4316,
+      "t1a_brier_skill": 0.0,
+      "t1a_gini": 0.0,
+      "t1b_ari": 0.006899541682150378,
+      "t1b_group_f1": 0.01904761904761905
+    },
+    "L2": {
+      "boundary_edge_graded": 0.23071078273635615,
+      "count_exact_by_cn": {
+        "3": 0.04,
+        "4": 0.08,
+        "5": 0.08,
+        "6+": 0.2
+      },
+      "count_macro_exact": 0.1,
+      "psv_f1": 0.04383215269597016
+    },
+    "L3": {
+      "ebi_hit_rate": 0.01,
+      "event_and_donor_acc": 0.13333333333333333,
+      "event_macro_f1": 0.16398551844980416,
+      "winkler_compactness": 0.05486342737037349
+    },
+    "L5": {
+      "exact_by_mode": {
+        "double_xover": 0.0,
+        "no_xover": 0.2,
+        "xover": 0.0
+      },
+      "haplotype_brier_skill": 0.0076515111999999955,
+      "mode_and_parents_exact": 0.04,
+      "switch_bp_strict": 0.04
+    },
+    "L6": {
+      "boundary_1motif_acc": 0.0,
+      "boundary_iou_f1": 0.2156962805376526,
+      "canonical_motif_acc": 0.21333333333333335,
+      "composition_acc": 0.41400000000000003,
+      "count_dual_track": 0.02,
+      "heldout_7motifs_acc": 0.47619047619047616
+    }
+  },
+  "benchmark": "Codar-DNA-Bench",
+  "n_items": 555,
+  "scorer_sha256": "10bdac58606accebe2e0c742bd463406e14bf8192563757048c72abf996d8ed4",
+  "version": "1.0-hard"
+}

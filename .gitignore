@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.tmp
+*.part
+manuscript/*.aux
+manuscript/*.blg
+manuscript/*.log
+manuscript/*.out
+manuscript/*.fls
+figures/*.aux
+figures/*.log
+figures/*.fls

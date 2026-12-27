@@ -1,0 +1,7 @@
+array_class,n_items,metric,cyclic_dp,gpt_6_3_astra
+Pure,15,Composition,0.8,0.8
+Pure,15,Primary count,0.833,0.933
+Interrupted,30,Composition,0.684,0.8
+Interrupted,30,Primary count,0.867,0.917
+Compound,30,Composition,0.533,0.933
+Compound,30,Primary count,0.467,0.067

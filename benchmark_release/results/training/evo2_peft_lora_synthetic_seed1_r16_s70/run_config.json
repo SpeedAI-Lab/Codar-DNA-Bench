@@ -1,0 +1,32 @@
+{
+  "alpha": 32,
+  "ckpt_path": "/home/yangzx/research/Codar-DNA-Bench/.runtime/checkpoints/evo2_7b/evo2_7b.pt",
+  "data_manifest": "/cloud/cloud-goosefs/research/yangzx/Codar-DNA-Bench/benchmark_release/data/train/reconstructed/RECONSTRUCTED_TRAIN_MANIFEST.json",
+  "lr": 8e-05,
+  "micro_batch_json": "{\"L1\":24,\"L2\":6,\"L3\":8,\"L5\":2,\"L6\":24}",
+  "model": "evo2",
+  "n_ckpt": 32,
+  "out_dir": "benchmark_release/results/training/evo2_peft_lora_synthetic_seed1_r16_s70",
+  "peft_version": "0.22.0",
+  "physical_gpu": 0,
+  "profile_only": false,
+  "rank": 16,
+  "resolved_checkpoint": "/cloud/cloud-goosefs/research/yangzx/Codar-DNA-Bench/.runtime/checkpoints/evo2_7b/evo2_7b.pt",
+  "resolved_resume": null,
+  "resume_from": "",
+  "save_every": 10,
+  "seed": 20261241,
+  "steps": 70,
+  "target_modules": [
+    "projections",
+    "Wqkv",
+    "out_proj",
+    "l1",
+    "l2",
+    "l3"
+  ],
+  "tasks": "L1,L2,L3,L5,L6",
+  "torch_version": "2.9.0+cu128",
+  "train_jsonl": "benchmark_release/data/train/reconstructed/train_synthetic_recovery.jsonl.gz",
+  "wd": 0.02
+}

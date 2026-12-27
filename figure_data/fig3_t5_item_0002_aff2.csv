@@ -1,0 +1,5 @@
+label,start,end,primary_end,reported_cn,note
+Reference (AFF2),1503,1739,1713,70,70 CCG + 26-bp TCG
+Cyclic DP,1502,1740,,70,primary tract count
+GPT-6.3-Astra,1502,1740,,79,consistent w/ total span
+Evo 2 40B,1405,1752,,116,98-bp flank bleed

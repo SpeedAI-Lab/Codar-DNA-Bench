@@ -1,0 +1,13 @@
+Composite weighting scheme,First in panel,Second in panel,Third in panel
+Equal All5 (primary composite),GPT-6.3-Astra (82.77),Task-specific algorithms (82.52),GENERator-3B (42.42)
+Gated Geo (within-task geometric mean),GPT-6.3-Astra (82.40),Task-specific algorithms (82.34),GENERator-3B (33.26)
+Drop T1 (equal weight across T2–T5),Task-specific algorithms (79.60),GPT-6.3-Astra (78.67),GENERator-3B (39.01)
+"Drop T2 (equal weight across T1, T3–T5)",GPT-6.3-Astra (80.08),Task-specific algorithms (78.48),GENERator-3B (42.52)
+"Drop T3 (equal weight across T1–T2, T4–T5)",GPT-6.3-Astra (79.36),Task-specific algorithms (79.15),GENERator-3B (37.23)
+"Drop T4 (equal weight across T1–T3, T5)",GPT-6.3-Astra (92.48),Task-specific algorithms (91.64),GENERator-3B (46.80)
+Drop T5 (equal weight across T1–T4),Task-specific algorithms (83.73),GPT-6.3-Astra (83.25),GENERator-3B (46.53)
+"Coordinate-weighted (T2, T3 × 2)",Task-specific algorithms (86.75),GPT-6.3-Astra (86.25),GENERator-3B (45.32)
+exact-boundary T2 All-5 (zero-offset copy extraction),Task-specific algorithms (81.26),GPT-6.3-Astra (77.35),GENERator-3B (38.28)
+Revised All-5 (exact-boundary T2 + compatible-history T4),Task-specific algorithms (86.45),GPT-6.3-Astra (81.97),GENERator-3B (40.31)
+Revised T1–T4 (N=480),Task-specific algorithms (88.65),GPT-6.3-Astra (82.25),GENERator-3B (43.89)
+Revised T2–T5 (N=395),Task-specific algorithms (84.52),GPT-6.3-Astra (77.67),GENERator-3B (36.37)

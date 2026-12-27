@@ -1,0 +1,63 @@
+% Codar-DNA-Bench: study design. Inputs: main text, Table 2, Methods.
+% From project root: pdflatex -output-directory=figures scripts/Figure1.tex
+\documentclass[tikz,border=1bp]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{sea}{HTML}{066C60}
+\definecolor{blue}{HTML}{23568A}
+\definecolor{ink}{HTML}{17334B}
+\definecolor{wire}{HTML}{526E83}
+\definecolor{violet}{HTML}{624885}
+\definecolor{copper}{HTML}{9A4715}
+\definecolor{muted}{HTML}{B1BCC8}
+\newcommand{\sz}[1]{\fontsize{#1bp}{10bp}\selectfont}
+\newcommand{\benchmarkhead}[5]{\fill[#3] (#1,#2) rectangle ++(2.7,10);
+\node[text=#3,font=\bfseries\sz{9.7}] at (#1+7,#2+5) {#4\hspace{7bp}#5};}
+\newcommand{\card}[4]{\path[fill=#3!3,draw=#3!47,rounded corners=3bp,line width=.55bp] (#1,20) rectangle (#1+#2,136);
+\path[fill=#3,rounded corners=3bp] (#1,20) rectangle (#1+#2,40);\fill[#3] (#1,32) rectangle (#1+#2,40);
+\node[text=white,font=\bfseries\sz{9.2}] at (#1+7,30) {#4};}
+\newcommand{\branch}[4]{\draw[flow] (#1+74,151)--(#1+74,164);\fill[wire] (#1+74,151) circle(1.55bp);
+\path[fill=#2!3,draw=#2!50,rounded corners=3bp,line width=.6bp] (#1,166) rectangle (#1+148,252);
+\node[font=\bfseries\sz{9.3},text=#2] at (#1+7,178) {#3};\node[anchor=east,font=\bfseries\sz{8.2},text=#2] at (#1+141,178) {#4};}
+\begin{document}\sffamily\sz{8.2}
+\begin{tikzpicture}[x=1bp,y=-1bp,inner sep=0pt,outer sep=0pt,anchor=west,text=ink,line cap=round,line join=round,flow/.style={draw=wire,line width=.88bp,-{Stealth[length=4bp,width=4bp]}}]
+\benchmarkhead{0}{1}{sea}{A}{TASK CONSTRUCTION}
+\node[anchor=east,text=sea,font=\sz{8.5}] at (297,6) {555 test items};
+\benchmarkhead{312}{1}{blue}{B}{MODEL EVALUATION}
+\card{0}{112}{sea}{Human sequence data}
+\card{127}{170}{sea}{Five genomic tasks}
+\card{312}{154}{blue}{6 pretrained DNA models}
+\draw[flow] (114.5,76)--(124.5,76);\draw[flow] (299.5,76)--(309.5,76);
+\foreach \y/\a/\b in {51/GRCh38/Paralogous regions,80/1000 Genomes/Phased haplotypes,109/STRchive/Repeat loci}{
+\node[text=sea,font=\bfseries\sz{8.6}] at (7,\y) {\a};\node at (7,\y+11) {\b};}
+\foreach \y in {70,99}{\draw[sea!25,line width=.45bp] (7,\y)--(105,\y);}
+\node[anchor=east,text=sea!85!black,font=\bfseries\sz{7.3}] at (290,30) {\color{white}Items};
+\foreach \y/\id/\name/\n in {51/T1/Paralog pairs and clusters/160,69/T2/Copy boundaries and PSVs/100,87/T3/Rearrangements/120,105/T4/Haplotype recombination/100,123/T5/Tandem repeats/75}{
+\path[fill=sea!10,rounded corners=2bp] (133,\y-6) rectangle (149,\y+6);\node[anchor=center,text=sea,font=\bfseries\sz{7.8}] at (141,\y) {\id};\node at (154,\y) {\name};\node[anchor=east,font=\bfseries\sz{8.2}] at (290,\y) {\n};}
+\node[text=blue,font=\bfseries\sz{8.6}] at (319,51) {Likelihood decoding};
+\node at (319,63) {Fixed and calibrated decoders};
+\node at (319,75) {PEFT LoRA: Evo 2 7B};
+\draw[blue!30,line width=.45bp] (319,84)--(459,84);
+\node[text=blue,font=\bfseries\sz{8.6}] at (319,95) {Reference methods};
+\node at (319,107) {Task-specific algorithms};
+\node at (319,119) {9 general LLMs (exploratory)};
+\benchmarkhead{0}{143}{ink}{C}{DIAGNOSTIC CHECKS}
+\begin{scope}[shift={(0,9)}]
+\draw[wire,line width=.88bp] (392,127)--(392,151)--(74,151);
+\branch{0}{violet}{Copy resolution}{T2}
+\branch{159}{sea}{Identifiability}{T4}
+\branch{318}{copper}{Flank controls}{T5}
+% Schematic copies and internal variants; no measured coordinates.
+\draw[muted,line width=.8bp] (10,197)--(138,197);
+\foreach \x in {15,58,101}{\fill[violet!20] (\x,192) rectangle ++(30,10);\draw[violet,line width=.85bp] (\x,190)--++(0,14) (\x+30,190)--++(0,14);}
+\foreach \x in {24,67,120}{\fill[violet] (\x,192) rectangle ++(2.3,10);}
+\node at (7,218) {Score counts, exact endpoints};\node at (7,229) {and copy-specific variants};\node at (7,240) {separately.};
+\foreach \y in {190,201}{\fill[sea!75] (172,\y) rectangle ++(36,5);}
+\fill[blue] (191,201) rectangle (208,206);
+\draw[wire,line width=.75bp] (211,192.5)--(225,192.5)--(234,198) (211,203.5)--(225,203.5)--(234,198);\draw[flow] (234,198)--(248,198);
+\fill[ink] (251,195.5) rectangle (292,200.5);
+\node at (166,218) {Identify distinct histories that};\node at (166,229) {yield the same offspring};\node at (166,240) {sequence before noise.};
+\foreach \y/\l/\r in {192/333/451,203/327/440}{\draw[muted,line width=2bp] (\l,\y)--(\r,\y);\foreach \x in {372,379,386,393,400,407}{\fill[copper!90] (\x,\y-3) rectangle ++(5.6,6);}}
+\node at (325,218) {Test a length-only rule for};\node at (325,229) {repeat boundaries with fixed};\node at (325,240) {and variable flanks.};
+\end{scope}\end{tikzpicture}\end{document}

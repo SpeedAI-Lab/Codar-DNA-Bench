@@ -1,0 +1,16 @@
+{
+  "elapsed_sec": 29.3,
+  "before_n": 14845,
+  "after_n": 14141,
+  "dropped_samples": 704,
+  "dropped_loci": 12,
+  "threshold_nw_ident": 0.75,
+  "max_retained_nw_ident": 0.714,
+  "by_task_after": {
+    "L1": 4323,
+    "L2": 3522,
+    "L3": 1283,
+    "L5": 3000,
+    "L6": 2013
+  }
+}

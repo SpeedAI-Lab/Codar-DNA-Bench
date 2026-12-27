@@ -1,0 +1,51 @@
+{
+  "slug": "genos_1_2b",
+  "elapsed_sec": 306.7,
+  "peak_gb": 7.63,
+  "base_equal": {
+    "L1": 19.38,
+    "L2": 11.92,
+    "L3": 11.52,
+    "L5": 0.78,
+    "L6": 21.77,
+    "main_total": 13.08
+  },
+  "base_geo": 3.15,
+  "calib_equal": {
+    "L1": 22.85,
+    "L2": 20.12,
+    "L3": 5.28,
+    "L5": 1.18,
+    "L6": 21.51,
+    "main_total": 14.19
+  },
+  "calib_geo": 8.11,
+  "calib_params": {
+    "model": "genos_1_2b",
+    "elapsed_sec": 58.5,
+    "l1_c": -0.0046,
+    "l1_w": 0.1217,
+    "l1b_thr": 0.05,
+    "l2_gthr": 0.15,
+    "l3_pen_1sw": 4.0,
+    "l3_pen_gc": 4.0,
+    "l3_rc_thr": 0.03,
+    "l3_inv_pen": 5.4,
+    "l5_pen_xo": 4.0,
+    "l5_pen_2xo": 18.0,
+    "l6_sm_thr": 0.95,
+    "l6_snap_thr": 1.0,
+    "l3_rc_gain_diag": {
+      "inv_mean": 0.0011,
+      "non_inv_mean": -0.0007
+    }
+  },
+  "diag": {
+    "syn20_paralog_delta": -0.0001,
+    "syn20_shuffled_delta": -0.0001,
+    "syn20_auroc": 0.51,
+    "t5_mean_flank_nll": 1.105,
+    "t5_mean_repeat_nll": 0.4682,
+    "t5_mean_flank_frac_lt065": 0.2174
+  }
+}

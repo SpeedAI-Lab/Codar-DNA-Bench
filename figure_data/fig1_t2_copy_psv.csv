@@ -1,0 +1,10 @@
+system,paradigm,exact_cn_macro,exp_edge_score,psv_f1,exact_all_copy_pct,t2_orig,t2_strict
+Semi-global alignment,algorithm,1.0,1.0,0.96,81.0,98.66,92.34
+GPT-6.3-Astra,Astra,1.0,0.973,0.833,16.0,93.54,66.44
+GENERator-3B,dna_lm,0.62,0.62,0.02,0.0,42.01,21.33
+Evo 2 7B,dna_lm,0.6,0.65,0.13,0.0,45.99,24.32
+Claude-Opus-5.5,other_llm,0.6,0.49,0.098,4.0,39.61,24.61
+Evo 2 40B,dna_lm,0.53,0.608,0.103,0.0,41.37,21.09
+Genos-10B,dna_lm,0.08,0.238,0.02,0.0,11.26,3.35
+Caduceus-PS,dna_lm,0.07,0.239,0.032,0.0,11.37,3.41
+Genos-1.2B,dna_lm,0.05,0.251,0.057,0.0,11.92,3.58

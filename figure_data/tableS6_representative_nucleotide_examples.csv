@@ -1,0 +1,7 @@
+Track,Item ID (v1.1 key),Reference target,Predictions across evaluated systems
+T1a,T1a-0027 (L1A-0027),Collinear paralogous pair,"Predicted paralog probability: edit-distance baseline 0.985, GPT-6.3-Astra 0.999, Evo 2 40B 0.163."
+T2,T2-0034 (L2-0034),"CN=3; PSVs at 0–110 bp: 8, 31 (A/T), 74, 101","GPT-6.3-Astra: CN=3, added position 30 and called G/T instead of A/T at position 31. Evo 2 40B: CN=1."
+T3,T3-0051 (L3-0051),"Gene conversion, donor A",GPT-6.3-Astra matched both breakpoint intervals and donor A; Evo 2 40B predicted no rearrangement.
+T3,T3-0020 (L3-0020),"Inversion, left EBI [1478, 1533], donor B","GPT-6.3-Astra localized left interval [1478, 1533] and inversion class, but called donor A and reported right interval [2068, 2070]."
+T4,T4-0001 (L5-0001),Double crossover 2 → 0 → 2,GPT-6.3-Astra predicted one crossover; Evo 2 40B and the Li–Stephens model predicted zero crossovers.
+T5,T5-0002 (L6-0002),"Compound AFF2 array [1503, 1739), primary CN=70","Dynamic programming and GPT-6.3-Astra both returned [1502, 1740) with counts 70 and 79, respectively. Evo 2 40B predicted [1405, 1752) with count 116."

@@ -1,0 +1,88 @@
+{
+  "verified_by_user": false,
+  "note": "TEMPLATE ONLY — Fill actual relay platform USD/1M-token rates and relay_multiplier from your api.claw.speedai.com and api-s.codezsy.com billing consoles, then set verified_by_user=true before authorized B1-Core execution. Values below are null intentionally so no unverified rate can ever be billed.",
+  "platforms": {
+    "api-s.codezsy.com": {
+      "billing_multiplier_verified": null,
+      "snapshot_pinning_supported": false
+    },
+    "api.claw.speedai.com": {
+      "billing_multiplier_verified": null,
+      "snapshot_pinning_supported": false
+    }
+  },
+  "models": {
+    "llm_gpt_6_3_astra": {
+      "api_model": "gpt-6.3-astra",
+      "endpoint": "https://api-s.codezsy.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_claude_opus_5_5": {
+      "api_model": "claude-opus-5-5",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_qwen4_max": {
+      "api_model": "qwen4-max",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_minimax_m4": {
+      "api_model": "MiniMax-M4",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_glm_5_4": {
+      "api_model": "glm-5.4",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_kimi_k3_1_pro": {
+      "api_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_deepseek_v4_1_flash": {
+      "api_model": "deepseek-v4.1-flash",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_hy4": {
+      "api_model": "hy4",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    },
+    "llm_deepseek_v4_1_flash_1214": {
+      "api_model": "deepseek-v4.1-flash-1214",
+      "endpoint": "https://api.claw.speedai.com/v1",
+      "input_usd_per_1m": null,
+      "output_usd_per_1m": null,
+      "relay_multiplier": null,
+      "reasoning_billed_as_output": true
+    }
+  }
+}

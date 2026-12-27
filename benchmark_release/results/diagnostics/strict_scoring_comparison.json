@@ -1,0 +1,2446 @@
+{
+  "n_models_evaluated": 40,
+  "all_abstain_legacy_equal": 1.95,
+  "all_abstain_strict_equal": 0.0,
+  "rank_or_score_changes": [
+    {
+      "model": "gc_length",
+      "rank_legacy": 27,
+      "rank_strict": 26,
+      "rank_delta": 1,
+      "legacy_equal": 13.2,
+      "strict_equal": 13.2,
+      "delta_pp": 0.0,
+      "legacy_T3": 11.65,
+      "strict_T3": 11.65,
+      "coverage_pct": 100.0
+    },
+    {
+      "model": "llm_deepseek_v4_1_flash",
+      "rank_legacy": 26,
+      "rank_strict": 27,
+      "rank_delta": -1,
+      "legacy_equal": 13.74,
+      "strict_equal": 13.14,
+      "delta_pp": -0.6,
+      "legacy_T3": 9.76,
+      "strict_T3": 6.75,
+      "coverage_pct": 20.9
+    },
+    {
+      "model": "llm_deepseek_v4_1_flash_1214",
+      "rank_legacy": 24,
+      "rank_strict": 24,
+      "rank_delta": 0,
+      "legacy_equal": 15.41,
+      "strict_equal": 15.52,
+      "delta_pp": 0.11,
+      "legacy_T3": 9.76,
+      "strict_T3": 10.3,
+      "coverage_pct": 25.05
+    },
+    {
+      "model": "llm_glm_5_4",
+      "rank_legacy": 21,
+      "rank_strict": 21,
+      "rank_delta": 0,
+      "legacy_equal": 29.59,
+      "strict_equal": 30.04,
+      "delta_pp": 0.45,
+      "legacy_T3": 35.26,
+      "strict_T3": 37.53,
+      "coverage_pct": 56.58
+    },
+    {
+      "model": "llm_hy4",
+      "rank_legacy": 34,
+      "rank_strict": 34,
+      "rank_delta": 0,
+      "legacy_equal": 2.15,
+      "strict_equal": 0.2,
+      "delta_pp": -1.95,
+      "legacy_T3": 9.76,
+      "strict_T3": 0.0,
+      "coverage_pct": 0.36
+    },
+    {
+      "model": "llm_kimi_k3_1_pro",
+      "rank_legacy": 16,
+      "rank_strict": 16,
+      "rank_delta": 0,
+      "legacy_equal": 41.1,
+      "strict_equal": 41.13,
+      "delta_pp": 0.03,
+      "legacy_T3": 71.82,
+      "strict_T3": 71.94,
+      "coverage_pct": 77.48
+    },
+    {
+      "model": "llm_minimax_m4",
+      "rank_legacy": 22,
+      "rank_strict": 22,
+      "rank_delta": 0,
+      "legacy_equal": 20.4,
+      "strict_equal": 20.98,
+      "delta_pp": 0.58,
+      "legacy_T3": 10.82,
+      "strict_T3": 13.72,
+      "coverage_pct": 30.27
+    },
+    {
+      "model": "llm_qwen4_max",
+      "rank_legacy": 20,
+      "rank_strict": 20,
+      "rank_delta": 0,
+      "legacy_equal": 34.22,
+      "strict_equal": 34.61,
+      "delta_pp": 0.39,
+      "legacy_T3": 68.15,
+      "strict_T3": 70.13,
+      "coverage_pct": 49.73
+    }
+  ],
+  "common_valid_top4_llms_n": 272,
+  "common_valid_top4_llms_scores": {
+    "llm_gpt_6_3_astra": {
+      "L1": 100.0,
+      "L2": 97.39,
+      "L3": 97.88,
+      "L5": 51.36,
+      "L6": 86.66,
+      "main_total": 86.66
+    },
+    "llm_claude_opus_5_5": {
+      "L1": 79.28,
+      "L2": 55.97,
+      "L3": 64.14,
+      "L5": 31.89,
+      "L6": 40.3,
+      "main_total": 54.32
+    },
+    "llm_kimi_k3_1_pro": {
+      "L1": 72.53,
+      "L2": 11.52,
+      "L3": 73.89,
+      "L5": 0.0,
+      "L6": 48.35,
+      "main_total": 41.26
+    },
+    "llm_glm_5_4": {
+      "L1": 82.23,
+      "L2": 8.59,
+      "L3": 57.84,
+      "L5": 0.0,
+      "L6": 41.08,
+      "main_total": 37.95
+    },
+    "classical_bioinfo": {
+      "L1": 95.08,
+      "L2": 97.89,
+      "L3": 95.61,
+      "L5": 68.02,
+      "L6": 84.27,
+      "main_total": 88.18
+    },
+    "evo2_7b_codar_lora_seed1_traincalib": {
+      "L1": 26.55,
+      "L2": 42.49,
+      "L3": 86.18,
+      "L5": 30.82,
+      "L6": 31.33,
+      "main_total": 43.47
+    }
+  },
+  "models": {
+    "caduceus_ps": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 17.17,
+        "L2": 11.37,
+        "L3": 9.76,
+        "L5": 1.42,
+        "L6": 19.53,
+        "main_total": 11.85
+      },
+      "legacy_v1_0_geo": 5.7,
+      "strict_abstain_zero": {
+        "L1": 17.17,
+        "L2": 11.37,
+        "L3": 9.76,
+        "L5": 1.42,
+        "L6": 19.53,
+        "main_total": 11.85
+      },
+      "strict_abstain_zero_geo": 5.7,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 17.17,
+        "L2": 11.37,
+        "L3": 9.76,
+        "L5": 1.42,
+        "L6": 19.53,
+        "main_total": 11.85
+      }
+    },
+    "caduceus_ps_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 9.77,
+        "L2": 14.81,
+        "L3": 9.99,
+        "L5": 0.67,
+        "L6": 25.22,
+        "main_total": 12.09
+      },
+      "legacy_v1_0_geo": 7.56,
+      "strict_abstain_zero": {
+        "L1": 9.77,
+        "L2": 14.81,
+        "L3": 9.99,
+        "L5": 0.67,
+        "L6": 25.22,
+        "main_total": 12.09
+      },
+      "strict_abstain_zero_geo": 7.56,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 9.77,
+        "L2": 14.81,
+        "L3": 9.99,
+        "L5": 0.67,
+        "L6": 25.22,
+        "main_total": 12.09
+      }
+    },
+    "classical_bioinfo": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 94.2,
+        "L2": 98.66,
+        "L3": 96.01,
+        "L5": 46.06,
+        "L6": 77.68,
+        "main_total": 82.52
+      },
+      "legacy_v1_0_geo": 82.34,
+      "strict_abstain_zero": {
+        "L1": 94.2,
+        "L2": 98.66,
+        "L3": 96.01,
+        "L5": 46.06,
+        "L6": 77.68,
+        "main_total": 82.52
+      },
+      "strict_abstain_zero_geo": 82.34,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 94.2,
+        "L2": 98.66,
+        "L3": 96.01,
+        "L5": 46.06,
+        "L6": 77.68,
+        "main_total": 82.52
+      }
+    },
+    "evo2_40b_base": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 17.79,
+        "L2": 41.37,
+        "L3": 62.6,
+        "L5": 35.43,
+        "L6": 27.59,
+        "main_total": 36.95
+      },
+      "legacy_v1_0_geo": 29.21,
+      "strict_abstain_zero": {
+        "L1": 17.79,
+        "L2": 41.37,
+        "L3": 62.6,
+        "L5": 35.43,
+        "L6": 27.59,
+        "main_total": 36.95
+      },
+      "strict_abstain_zero_geo": 29.21,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 17.79,
+        "L2": 41.37,
+        "L3": 62.6,
+        "L5": 35.43,
+        "L6": 27.59,
+        "main_total": 36.95
+      }
+    },
+    "evo2_7b_base": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 32.07,
+        "L2": 45.99,
+        "L3": 64.9,
+        "L5": 35.59,
+        "L6": 28.92,
+        "main_total": 41.49
+      },
+      "legacy_v1_0_geo": 34.28,
+      "strict_abstain_zero": {
+        "L1": 32.07,
+        "L2": 45.99,
+        "L3": 64.9,
+        "L5": 35.59,
+        "L6": 28.92,
+        "main_total": 41.49
+      },
+      "strict_abstain_zero_geo": 34.28,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 32.07,
+        "L2": 45.99,
+        "L3": 64.9,
+        "L5": 35.59,
+        "L6": 28.92,
+        "main_total": 41.49
+      }
+    },
+    "evo2_7b_base_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 14.11,
+        "L2": 46.77,
+        "L3": 78.11,
+        "L5": 30.76,
+        "L6": 33.95,
+        "main_total": 40.74
+      },
+      "legacy_v1_0_geo": 36.19,
+      "strict_abstain_zero": {
+        "L1": 14.11,
+        "L2": 46.77,
+        "L3": 78.11,
+        "L5": 30.76,
+        "L6": 33.95,
+        "main_total": 40.74
+      },
+      "strict_abstain_zero_geo": 36.19,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 14.11,
+        "L2": 46.77,
+        "L3": 78.11,
+        "L5": 30.76,
+        "L6": 33.95,
+        "main_total": 40.74
+      }
+    },
+    "evo2_7b_codar_lora_r32_s100": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 45.82,
+        "L2": 48.28,
+        "L3": 58.82,
+        "L5": 38.31,
+        "L6": 27.28,
+        "main_total": 43.7
+      },
+      "legacy_v1_0_geo": 39.73,
+      "strict_abstain_zero": {
+        "L1": 45.82,
+        "L2": 48.28,
+        "L3": 58.82,
+        "L5": 38.31,
+        "L6": 27.28,
+        "main_total": 43.7
+      },
+      "strict_abstain_zero_geo": 39.73,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 45.82,
+        "L2": 48.28,
+        "L3": 58.82,
+        "L5": 38.31,
+        "L6": 27.28,
+        "main_total": 43.7
+      }
+    },
+    "evo2_7b_codar_lora_r32_s100_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 24.56,
+        "L2": 46.04,
+        "L3": 67.23,
+        "L5": 40.87,
+        "L6": 27.28,
+        "main_total": 41.2
+      },
+      "legacy_v1_0_geo": 37.61,
+      "strict_abstain_zero": {
+        "L1": 24.56,
+        "L2": 46.04,
+        "L3": 67.23,
+        "L5": 40.87,
+        "L6": 27.28,
+        "main_total": 41.2
+      },
+      "strict_abstain_zero_geo": 37.61,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 24.56,
+        "L2": 46.04,
+        "L3": 67.23,
+        "L5": 40.87,
+        "L6": 27.28,
+        "main_total": 41.2
+      }
+    },
+    "evo2_7b_codar_lora_r32_s30": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 38.83,
+        "L2": 44.72,
+        "L3": 71.05,
+        "L5": 40.31,
+        "L6": 28.72,
+        "main_total": 44.73
+      },
+      "legacy_v1_0_geo": 38.96,
+      "strict_abstain_zero": {
+        "L1": 38.83,
+        "L2": 44.72,
+        "L3": 71.05,
+        "L5": 40.31,
+        "L6": 28.72,
+        "main_total": 44.73
+      },
+      "strict_abstain_zero_geo": 38.96,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 38.83,
+        "L2": 44.72,
+        "L3": 71.05,
+        "L5": 40.31,
+        "L6": 28.72,
+        "main_total": 44.73
+      }
+    },
+    "evo2_7b_codar_lora_r32_s60": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 42.96,
+        "L2": 48.31,
+        "L3": 63.0,
+        "L5": 42.74,
+        "L6": 30.7,
+        "main_total": 45.54
+      },
+      "legacy_v1_0_geo": 41.44,
+      "strict_abstain_zero": {
+        "L1": 42.96,
+        "L2": 48.31,
+        "L3": 63.0,
+        "L5": 42.74,
+        "L6": 30.7,
+        "main_total": 45.54
+      },
+      "strict_abstain_zero_geo": 41.44,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 42.96,
+        "L2": 48.31,
+        "L3": 63.0,
+        "L5": 42.74,
+        "L6": 30.7,
+        "main_total": 45.54
+      }
+    },
+    "evo2_7b_codar_lora_seed1": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 39.85,
+        "L2": 44.55,
+        "L3": 71.79,
+        "L5": 43.83,
+        "L6": 28.98,
+        "main_total": 45.8
+      },
+      "legacy_v1_0_geo": 39.33,
+      "strict_abstain_zero": {
+        "L1": 39.85,
+        "L2": 44.55,
+        "L3": 71.79,
+        "L5": 43.83,
+        "L6": 28.98,
+        "main_total": 45.8
+      },
+      "strict_abstain_zero_geo": 39.33,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 39.85,
+        "L2": 44.55,
+        "L3": 71.79,
+        "L5": 43.83,
+        "L6": 28.98,
+        "main_total": 45.8
+      }
+    },
+    "evo2_7b_codar_lora_seed1_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 24.26,
+        "L2": 43.93,
+        "L3": 81.61,
+        "L5": 41.34,
+        "L6": 30.74,
+        "main_total": 44.37
+      },
+      "legacy_v1_0_geo": 40.51,
+      "strict_abstain_zero": {
+        "L1": 24.26,
+        "L2": 43.93,
+        "L3": 81.61,
+        "L5": 41.34,
+        "L6": 30.74,
+        "main_total": 44.37
+      },
+      "strict_abstain_zero_geo": 40.51,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 24.26,
+        "L2": 43.93,
+        "L3": 81.61,
+        "L5": 41.34,
+        "L6": 30.74,
+        "main_total": 44.37
+      }
+    },
+    "evo2_7b_codar_lora_seed2": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 42.3,
+        "L2": 44.6,
+        "L3": 73.4,
+        "L5": 40.99,
+        "L6": 28.67,
+        "main_total": 45.99
+      },
+      "legacy_v1_0_geo": 40.43,
+      "strict_abstain_zero": {
+        "L1": 42.3,
+        "L2": 44.6,
+        "L3": 73.4,
+        "L5": 40.99,
+        "L6": 28.67,
+        "main_total": 45.99
+      },
+      "strict_abstain_zero_geo": 40.43,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 42.3,
+        "L2": 44.6,
+        "L3": 73.4,
+        "L5": 40.99,
+        "L6": 28.67,
+        "main_total": 45.99
+      }
+    },
+    "evo2_7b_codar_lora_seed3": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 40.51,
+        "L2": 44.72,
+        "L3": 71.84,
+        "L5": 39.64,
+        "L6": 26.0,
+        "main_total": 44.54
+      },
+      "legacy_v1_0_geo": 38.04,
+      "strict_abstain_zero": {
+        "L1": 40.51,
+        "L2": 44.72,
+        "L3": 71.84,
+        "L5": 39.64,
+        "L6": 26.0,
+        "main_total": 44.54
+      },
+      "strict_abstain_zero_geo": 38.04,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 40.51,
+        "L2": 44.72,
+        "L3": 71.84,
+        "L5": 39.64,
+        "L6": 26.0,
+        "main_total": 44.54
+      }
+    },
+    "gc_length": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 21.67,
+        "L2": 16.25,
+        "L3": 11.65,
+        "L5": 0.67,
+        "L6": 15.79,
+        "main_total": 13.2
+      },
+      "legacy_v1_0_geo": 3.32,
+      "strict_abstain_zero": {
+        "L1": 21.67,
+        "L2": 16.25,
+        "L3": 11.65,
+        "L5": 0.67,
+        "L6": 15.79,
+        "main_total": 13.2
+      },
+      "strict_abstain_zero_geo": 3.32,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 21.67,
+        "L2": 16.25,
+        "L3": 11.65,
+        "L5": 0.67,
+        "L6": 15.79,
+        "main_total": 13.2
+      }
+    },
+    "generator_euk_3b_base": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 56.05,
+        "L2": 42.01,
+        "L3": 63.15,
+        "L5": 24.9,
+        "L6": 25.97,
+        "main_total": 42.42
+      },
+      "legacy_v1_0_geo": 33.26,
+      "strict_abstain_zero": {
+        "L1": 56.05,
+        "L2": 42.01,
+        "L3": 63.15,
+        "L5": 24.9,
+        "L6": 25.97,
+        "main_total": 42.42
+      },
+      "strict_abstain_zero_geo": 33.26,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 56.05,
+        "L2": 42.01,
+        "L3": 63.15,
+        "L5": 24.9,
+        "L6": 25.97,
+        "main_total": 42.42
+      }
+    },
+    "generator_euk_3b_calib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 24.31,
+        "L2": 41.98,
+        "L3": 73.0,
+        "L5": 25.59,
+        "L6": 26.99,
+        "main_total": 38.37
+      },
+      "legacy_v1_0_geo": 31.5,
+      "strict_abstain_zero": {
+        "L1": 24.31,
+        "L2": 41.98,
+        "L3": 73.0,
+        "L5": 25.59,
+        "L6": 26.99,
+        "main_total": 38.37
+      },
+      "strict_abstain_zero_geo": 31.5,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 24.31,
+        "L2": 41.98,
+        "L3": 73.0,
+        "L5": 25.59,
+        "L6": 26.99,
+        "main_total": 38.37
+      }
+    },
+    "genos_10b_base": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 7.76,
+        "L2": 11.26,
+        "L3": 9.54,
+        "L5": 2.6,
+        "L6": 15.88,
+        "main_total": 9.41
+      },
+      "legacy_v1_0_geo": 3.62,
+      "strict_abstain_zero": {
+        "L1": 7.76,
+        "L2": 11.26,
+        "L3": 9.54,
+        "L5": 2.6,
+        "L6": 15.88,
+        "main_total": 9.41
+      },
+      "strict_abstain_zero_geo": 3.62,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 7.76,
+        "L2": 11.26,
+        "L3": 9.54,
+        "L5": 2.6,
+        "L6": 15.88,
+        "main_total": 9.41
+      }
+    },
+    "genos_10b_calib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 0.65,
+        "L2": 12.48,
+        "L3": 9.05,
+        "L5": 2.92,
+        "L6": 16.18,
+        "main_total": 8.26
+      },
+      "legacy_v1_0_geo": 4.09,
+      "strict_abstain_zero": {
+        "L1": 0.65,
+        "L2": 12.48,
+        "L3": 9.05,
+        "L5": 2.92,
+        "L6": 16.18,
+        "main_total": 8.26
+      },
+      "strict_abstain_zero_geo": 4.09,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 0.65,
+        "L2": 12.48,
+        "L3": 9.05,
+        "L5": 2.92,
+        "L6": 16.18,
+        "main_total": 8.26
+      }
+    },
+    "genos_1_2b_base": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 19.38,
+        "L2": 11.92,
+        "L3": 11.52,
+        "L5": 0.78,
+        "L6": 21.77,
+        "main_total": 13.08
+      },
+      "legacy_v1_0_geo": 3.15,
+      "strict_abstain_zero": {
+        "L1": 19.38,
+        "L2": 11.92,
+        "L3": 11.52,
+        "L5": 0.78,
+        "L6": 21.77,
+        "main_total": 13.08
+      },
+      "strict_abstain_zero_geo": 3.15,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 19.38,
+        "L2": 11.92,
+        "L3": 11.52,
+        "L5": 0.78,
+        "L6": 21.77,
+        "main_total": 13.08
+      }
+    },
+    "genos_1_2b_calib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 22.85,
+        "L2": 20.12,
+        "L3": 5.28,
+        "L5": 1.18,
+        "L6": 21.51,
+        "main_total": 14.19
+      },
+      "legacy_v1_0_geo": 8.11,
+      "strict_abstain_zero": {
+        "L1": 22.85,
+        "L2": 20.12,
+        "L3": 5.28,
+        "L5": 1.18,
+        "L6": 21.51,
+        "main_total": 14.19
+      },
+      "strict_abstain_zero_geo": 8.11,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 22.85,
+        "L2": 20.12,
+        "L3": 5.28,
+        "L5": 1.18,
+        "L6": 21.51,
+        "main_total": 14.19
+      }
+    },
+    "kmer6_cosine": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 32.91,
+        "L2": 8.26,
+        "L3": 10.14,
+        "L5": 13.33,
+        "L6": 29.83,
+        "main_total": 18.89
+      },
+      "legacy_v1_0_geo": 2.29,
+      "strict_abstain_zero": {
+        "L1": 32.91,
+        "L2": 8.26,
+        "L3": 10.14,
+        "L5": 13.33,
+        "L6": 29.83,
+        "main_total": 18.89
+      },
+      "strict_abstain_zero_geo": 2.29,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 32.91,
+        "L2": 8.26,
+        "L3": 10.14,
+        "L5": 13.33,
+        "L6": 29.83,
+        "main_total": 18.89
+      }
+    },
+    "llm_claude_opus_5_5": {
+      "coverage_pct": 89.37,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 91,
+          "total": 100,
+          "coverage_pct": 91.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 50,
+          "total": 100,
+          "coverage_pct": 50.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t2": 9,
+        "abstain_or_missing_t5": 50
+      },
+      "legacy_v1_0": {
+        "L1": 79.71,
+        "L2": 39.61,
+        "L3": 59.77,
+        "L5": 19.33,
+        "L6": 40.31,
+        "main_total": 47.75
+      },
+      "legacy_v1_0_geo": 37.12,
+      "strict_abstain_zero": {
+        "L1": 79.71,
+        "L2": 39.61,
+        "L3": 59.77,
+        "L5": 19.33,
+        "L6": 40.31,
+        "main_total": 47.75
+      },
+      "strict_abstain_zero_geo": 37.12,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 79.71,
+        "L2": 43.21,
+        "L3": 59.77,
+        "L5": 38.67,
+        "L6": 40.31,
+        "main_total": 52.33
+      }
+    },
+    "llm_deepseek_v4_1_flash": {
+      "coverage_pct": 20.9,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 105,
+          "total": 160,
+          "coverage_pct": 65.62
+        },
+        "T2": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T3": {
+          "valid": 10,
+          "total": 120,
+          "coverage_pct": 8.33
+        },
+        "T4": {
+          "valid": 1,
+          "total": 100,
+          "coverage_pct": 1.0
+        },
+        "T5": {
+          "valid": 0,
+          "total": 75,
+          "coverage_pct": 0.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 10,
+        "abstain_or_missing_t1b": 45,
+        "abstain_or_missing_t2": 100,
+        "abstain_or_missing_t3": 110,
+        "abstain_or_missing_t5": 99,
+        "abstain_or_missing_t6": 75
+      },
+      "legacy_v1_0": {
+        "L1": 58.93,
+        "L2": 0.0,
+        "L3": 9.76,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 13.74
+      },
+      "legacy_v1_0_geo": 12.05,
+      "strict_abstain_zero": {
+        "L1": 58.93,
+        "L2": 0.0,
+        "L3": 6.75,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 13.14
+      },
+      "strict_abstain_zero_geo": 12.05,
+      "delta_strict_minus_legacy_equal": -0.6,
+      "conditional_on_valid": {
+        "L1": 96.64,
+        "L2": 0.0,
+        "L3": 49.74,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 29.28
+      }
+    },
+    "llm_deepseek_v4_1_flash_1214": {
+      "coverage_pct": 25.05,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 122,
+          "total": 160,
+          "coverage_pct": 76.25
+        },
+        "T2": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T3": {
+          "valid": 17,
+          "total": 120,
+          "coverage_pct": 14.17
+        },
+        "T4": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T5": {
+          "valid": 0,
+          "total": 75,
+          "coverage_pct": 0.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 6,
+        "abstain_or_missing_t1b": 32,
+        "abstain_or_missing_t2": 100,
+        "abstain_or_missing_t3": 103,
+        "abstain_or_missing_t5": 100,
+        "abstain_or_missing_t6": 75
+      },
+      "legacy_v1_0": {
+        "L1": 67.29,
+        "L2": 0.0,
+        "L3": 9.76,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 15.41
+      },
+      "legacy_v1_0_geo": 14.4,
+      "strict_abstain_zero": {
+        "L1": 67.29,
+        "L2": 0.0,
+        "L3": 10.3,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 15.52
+      },
+      "strict_abstain_zero_geo": 14.45,
+      "delta_strict_minus_legacy_equal": 0.11,
+      "conditional_on_valid": {
+        "L1": 94.9,
+        "L2": 0.0,
+        "L3": 48.81,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 28.74
+      }
+    },
+    "llm_glm_5_4": {
+      "coverage_pct": 56.58,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 19,
+          "total": 100,
+          "coverage_pct": 19.0
+        },
+        "T3": {
+          "valid": 73,
+          "total": 120,
+          "coverage_pct": 60.83
+        },
+        "T4": {
+          "valid": 8,
+          "total": 100,
+          "coverage_pct": 8.0
+        },
+        "T5": {
+          "valid": 54,
+          "total": 75,
+          "coverage_pct": 72.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t2": 81,
+        "abstain_or_missing_t3": 47,
+        "abstain_or_missing_t5": 92,
+        "abstain_or_missing_t6": 21
+      },
+      "legacy_v1_0": {
+        "L1": 80.97,
+        "L2": 3.25,
+        "L3": 35.26,
+        "L5": 0.0,
+        "L6": 28.44,
+        "main_total": 29.59
+      },
+      "legacy_v1_0_geo": 22.55,
+      "strict_abstain_zero": {
+        "L1": 80.97,
+        "L2": 3.25,
+        "L3": 37.53,
+        "L5": 0.0,
+        "L6": 28.44,
+        "main_total": 30.04
+      },
+      "strict_abstain_zero_geo": 22.82,
+      "delta_strict_minus_legacy_equal": 0.45,
+      "conditional_on_valid": {
+        "L1": 80.97,
+        "L2": 14.71,
+        "L3": 57.84,
+        "L5": 0.0,
+        "L6": 39.5,
+        "main_total": 38.6
+      }
+    },
+    "llm_gpt_6_3_astra": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 99.15,
+        "L2": 93.54,
+        "L3": 96.38,
+        "L5": 43.94,
+        "L6": 80.83,
+        "main_total": 82.77
+      },
+      "legacy_v1_0_geo": 82.4,
+      "strict_abstain_zero": {
+        "L1": 99.15,
+        "L2": 93.54,
+        "L3": 96.38,
+        "L5": 43.94,
+        "L6": 80.83,
+        "main_total": 82.77
+      },
+      "strict_abstain_zero_geo": 82.4,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 99.15,
+        "L2": 93.54,
+        "L3": 96.38,
+        "L5": 43.94,
+        "L6": 80.83,
+        "main_total": 82.77
+      }
+    },
+    "llm_hy4": {
+      "coverage_pct": 0.36,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 2,
+          "total": 160,
+          "coverage_pct": 1.25
+        },
+        "T2": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T3": {
+          "valid": 0,
+          "total": 120,
+          "coverage_pct": 0.0
+        },
+        "T4": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T5": {
+          "valid": 0,
+          "total": 75,
+          "coverage_pct": 0.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 100,
+        "abstain_or_missing_t1b": 58,
+        "abstain_or_missing_t2": 100,
+        "abstain_or_missing_t3": 120,
+        "abstain_or_missing_t5": 100,
+        "abstain_or_missing_t6": 75
+      },
+      "legacy_v1_0": {
+        "L1": 0.98,
+        "L2": 0.0,
+        "L3": 9.76,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 2.15
+      },
+      "legacy_v1_0_geo": 0.21,
+      "strict_abstain_zero": {
+        "L1": 0.98,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 0.2
+      },
+      "strict_abstain_zero_geo": 0.02,
+      "delta_strict_minus_legacy_equal": -1.95,
+      "conditional_on_valid": {
+        "L1": 29.45,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 5.89
+      }
+    },
+    "llm_kimi_k3_1_pro": {
+      "coverage_pct": 77.48,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 152,
+          "total": 160,
+          "coverage_pct": 95.0
+        },
+        "T2": {
+          "valid": 4,
+          "total": 100,
+          "coverage_pct": 4.0
+        },
+        "T3": {
+          "valid": 119,
+          "total": 120,
+          "coverage_pct": 99.17
+        },
+        "T4": {
+          "valid": 98,
+          "total": 100,
+          "coverage_pct": 98.0
+        },
+        "T5": {
+          "valid": 57,
+          "total": 75,
+          "coverage_pct": 76.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 8,
+        "abstain_or_missing_t2": 96,
+        "abstain_or_missing_t3": 1,
+        "abstain_or_missing_t5": 2,
+        "abstain_or_missing_t6": 18
+      },
+      "legacy_v1_0": {
+        "L1": 71.43,
+        "L2": 0.41,
+        "L3": 71.82,
+        "L5": 25.12,
+        "L6": 36.74,
+        "main_total": 41.1
+      },
+      "legacy_v1_0_geo": 37.76,
+      "strict_abstain_zero": {
+        "L1": 71.43,
+        "L2": 0.41,
+        "L3": 71.94,
+        "L5": 25.12,
+        "L6": 36.74,
+        "main_total": 41.13
+      },
+      "strict_abstain_zero_geo": 37.78,
+      "delta_strict_minus_legacy_equal": 0.03,
+      "conditional_on_valid": {
+        "L1": 72.53,
+        "L2": 10.14,
+        "L3": 72.46,
+        "L5": 25.63,
+        "L6": 48.34,
+        "main_total": 45.82
+      }
+    },
+    "llm_minimax_m4": {
+      "coverage_pct": 30.27,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 139,
+          "total": 160,
+          "coverage_pct": 86.88
+        },
+        "T2": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T3": {
+          "valid": 21,
+          "total": 120,
+          "coverage_pct": 17.5
+        },
+        "T4": {
+          "valid": 8,
+          "total": 100,
+          "coverage_pct": 8.0
+        },
+        "T5": {
+          "valid": 0,
+          "total": 75,
+          "coverage_pct": 0.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 17,
+        "abstain_or_missing_t1b": 4,
+        "abstain_or_missing_t2": 100,
+        "abstain_or_missing_t3": 99,
+        "abstain_or_missing_t5": 92,
+        "abstain_or_missing_t6": 75
+      },
+      "legacy_v1_0": {
+        "L1": 90.17,
+        "L2": 0.0,
+        "L3": 10.82,
+        "L5": 1.0,
+        "L6": 0.0,
+        "main_total": 20.4
+      },
+      "legacy_v1_0_geo": 18.91,
+      "strict_abstain_zero": {
+        "L1": 90.17,
+        "L2": 0.0,
+        "L3": 13.72,
+        "L5": 1.0,
+        "L6": 0.0,
+        "main_total": 20.98
+      },
+      "strict_abstain_zero_geo": 19.3,
+      "delta_strict_minus_legacy_equal": 0.58,
+      "conditional_on_valid": {
+        "L1": 97.21,
+        "L2": 0.0,
+        "L3": 69.99,
+        "L5": 12.47,
+        "L6": 0.0,
+        "main_total": 35.93
+      }
+    },
+    "llm_qwen4_max": {
+      "coverage_pct": 49.73,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 156,
+          "total": 160,
+          "coverage_pct": 97.5
+        },
+        "T2": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T3": {
+          "valid": 92,
+          "total": 120,
+          "coverage_pct": 76.67
+        },
+        "T4": {
+          "valid": 28,
+          "total": 100,
+          "coverage_pct": 28.0
+        },
+        "T5": {
+          "valid": 0,
+          "total": 75,
+          "coverage_pct": 0.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 4,
+        "abstain_or_missing_t2": 100,
+        "abstain_or_missing_t3": 28,
+        "abstain_or_missing_t5": 72,
+        "abstain_or_missing_t6": 75
+      },
+      "legacy_v1_0": {
+        "L1": 92.22,
+        "L2": 0.0,
+        "L3": 68.15,
+        "L5": 10.7,
+        "L6": 0.0,
+        "main_total": 34.22
+      },
+      "legacy_v1_0_geo": 33.81,
+      "strict_abstain_zero": {
+        "L1": 92.22,
+        "L2": 0.0,
+        "L3": 70.13,
+        "L5": 10.7,
+        "L6": 0.0,
+        "main_total": 34.61
+      },
+      "strict_abstain_zero_geo": 34.28,
+      "delta_strict_minus_legacy_equal": 0.39,
+      "conditional_on_valid": {
+        "L1": 93.03,
+        "L2": 0.0,
+        "L3": 90.75,
+        "L5": 38.23,
+        "L6": 0.0,
+        "main_total": 44.4
+      }
+    },
+    "random": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 3.99,
+        "L2": 16.92,
+        "L3": 9.64,
+        "L5": 0.33,
+        "L6": 14.38,
+        "main_total": 9.05
+      },
+      "legacy_v1_0_geo": 3.85,
+      "strict_abstain_zero": {
+        "L1": 3.99,
+        "L2": 16.92,
+        "L3": 9.64,
+        "L5": 0.33,
+        "L6": 14.38,
+        "main_total": 9.05
+      },
+      "strict_abstain_zero_geo": 3.85,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 3.99,
+        "L2": 16.92,
+        "L3": 9.64,
+        "L5": 0.33,
+        "L6": 14.38,
+        "main_total": 9.05
+      }
+    },
+    "all_abstain_baseline": {
+      "coverage_pct": 0.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 0,
+          "total": 160,
+          "coverage_pct": 0.0
+        },
+        "T2": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T3": {
+          "valid": 0,
+          "total": 120,
+          "coverage_pct": 0.0
+        },
+        "T4": {
+          "valid": 0,
+          "total": 100,
+          "coverage_pct": 0.0
+        },
+        "T5": {
+          "valid": 0,
+          "total": 75,
+          "coverage_pct": 0.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {
+        "abstain_or_missing_t1a": 100,
+        "abstain_or_missing_t1b": 60,
+        "abstain_or_missing_t2": 100,
+        "abstain_or_missing_t3": 120,
+        "abstain_or_missing_t5": 100,
+        "abstain_or_missing_t6": 75
+      },
+      "legacy_v1_0": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "L3": 9.76,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 1.95
+      },
+      "legacy_v1_0_geo": 0.2,
+      "strict_abstain_zero": {
+        "L1": 0.0,
+        "L2": 0.0,
+        "L3": 0.0,
+        "L5": 0.0,
+        "L6": 0.0,
+        "main_total": 0.0
+      },
+      "strict_abstain_zero_geo": 0.01,
+      "delta_strict_minus_legacy_equal": -1.95,
+      "conditional_on_valid": null
+    },
+    "no_seq_blind_metadata": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 31.92,
+        "L2": 30.92,
+        "L3": 9.76,
+        "L5": 8.33,
+        "L6": 39.12,
+        "main_total": 24.01
+      },
+      "legacy_v1_0_geo": 7.15,
+      "strict_abstain_zero": {
+        "L1": 31.92,
+        "L2": 30.92,
+        "L3": 9.76,
+        "L5": 8.33,
+        "L6": 39.12,
+        "main_total": 24.01
+      },
+      "strict_abstain_zero_geo": 7.15,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 31.92,
+        "L2": 30.92,
+        "L3": 9.76,
+        "L5": 8.33,
+        "L6": 39.12,
+        "main_total": 24.01
+      }
+    },
+    "no_seq_leaky_fields": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 81.92,
+        "L2": 41.25,
+        "L3": 43.96,
+        "L5": 16.65,
+        "L6": 54.18,
+        "main_total": 47.59
+      },
+      "legacy_v1_0_geo": 27.09,
+      "strict_abstain_zero": {
+        "L1": 81.92,
+        "L2": 41.25,
+        "L3": 43.96,
+        "L5": 16.65,
+        "L6": 54.18,
+        "main_total": 47.59
+      },
+      "strict_abstain_zero_geo": 27.09,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 81.92,
+        "L2": 41.25,
+        "L3": 43.96,
+        "L5": 16.65,
+        "L6": 54.18,
+        "main_total": 47.59
+      }
+    },
+    "evo2_40b_base_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 4.88,
+        "L2": 40.3,
+        "L3": 79.68,
+        "L5": 29.18,
+        "L6": 28.77,
+        "main_total": 36.56
+      },
+      "legacy_v1_0_geo": 31.87,
+      "strict_abstain_zero": {
+        "L1": 4.88,
+        "L2": 40.3,
+        "L3": 79.68,
+        "L5": 29.18,
+        "L6": 28.77,
+        "main_total": 36.56
+      },
+      "strict_abstain_zero_geo": 31.87,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 4.88,
+        "L2": 40.3,
+        "L3": 79.68,
+        "L5": 29.18,
+        "L6": 28.77,
+        "main_total": 36.56
+      }
+    },
+    "evo2_7b_codar_lora_seed2_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 24.4,
+        "L2": 46.23,
+        "L3": 81.14,
+        "L5": 35.08,
+        "L6": 24.66,
+        "main_total": 42.3
+      },
+      "legacy_v1_0_geo": 38.51,
+      "strict_abstain_zero": {
+        "L1": 24.4,
+        "L2": 46.23,
+        "L3": 81.14,
+        "L5": 35.08,
+        "L6": 24.66,
+        "main_total": 42.3
+      },
+      "strict_abstain_zero_geo": 38.51,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 24.4,
+        "L2": 46.23,
+        "L3": 81.14,
+        "L5": 35.08,
+        "L6": 24.66,
+        "main_total": 42.3
+      }
+    },
+    "evo2_7b_codar_lora_seed3_traincalib": {
+      "coverage_pct": 100.0,
+      "coverage_by_track": {
+        "T1": {
+          "valid": 160,
+          "total": 160,
+          "coverage_pct": 100.0
+        },
+        "T2": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T3": {
+          "valid": 120,
+          "total": 120,
+          "coverage_pct": 100.0
+        },
+        "T4": {
+          "valid": 100,
+          "total": 100,
+          "coverage_pct": 100.0
+        },
+        "T5": {
+          "valid": 75,
+          "total": 75,
+          "coverage_pct": 100.0
+        }
+      },
+      "is_structurally_clean": true,
+      "errors_by_type": {},
+      "legacy_v1_0": {
+        "L1": 23.48,
+        "L2": 45.65,
+        "L3": 81.14,
+        "L5": 36.79,
+        "L6": 24.06,
+        "main_total": 42.22
+      },
+      "legacy_v1_0_geo": 38.28,
+      "strict_abstain_zero": {
+        "L1": 23.48,
+        "L2": 45.65,
+        "L3": 81.14,
+        "L5": 36.79,
+        "L6": 24.06,
+        "main_total": 42.22
+      },
+      "strict_abstain_zero_geo": 38.28,
+      "delta_strict_minus_legacy_equal": 0.0,
+      "conditional_on_valid": {
+        "L1": 23.48,
+        "L2": 45.65,
+        "L3": 81.14,
+        "L5": 36.79,
+        "L6": 24.06,
+        "main_total": 42.22
+      }
+    }
+  }
+}

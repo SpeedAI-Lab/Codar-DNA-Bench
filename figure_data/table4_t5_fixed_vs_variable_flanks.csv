@@ -1,0 +1,8 @@
+Method,Fixed | T5 score,Fixed | Ends ≤ 1 motif (%),Fixed | Span IoU,Variable | T5 score,Variable | Ends ≤ 1 motif (%),Variable | Span IoU
+Length-only rule (zero nucleotides read),39.12,81.33,0.978,13.63,0.00,0.144
+Cyclic dynamic programming (algorithm),77.68,76.00,0.961,76.33,76.00,0.943
+Evo 2 7B (11-param training-calibrated),33.95,4.00,0.573,32.01,6.67,0.563
+Evo 2 7B (fixed decoder),28.92,2.67,0.512,26.93,2.67,0.446
+Evo 2 40B (fixed decoder),27.59,4.00,0.385,22.33,0.00,0.360
+Caduceus-PS (11-param training-calibrated),25.22,32.00,0.668,28.56,26.67,0.567
+Caduceus-PS (fixed decoder),19.53,20.00,0.543,24.35,18.67,0.535

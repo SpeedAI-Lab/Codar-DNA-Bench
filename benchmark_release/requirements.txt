@@ -1,0 +1,13 @@
+# Core scoring, statistics, and plotting
+numpy>=1.26.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+edlib>=1.3.9
+
+# Optional: GPU DNA language model evaluation & Codar-LoRA training
+# torch>=2.4.0
+# transformers>=4.48.0
+# safetensors>=0.4.5
+# flash-attn>=2.6.0
+# peft>=0.12.0

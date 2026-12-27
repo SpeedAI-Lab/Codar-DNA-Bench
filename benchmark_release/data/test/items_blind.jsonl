@@ -1,0 +1,555 @@
+{"item_id": "CDB-0001", "level": 6, "payload": {"t6": {"candidate_motifs": ["CGCGGGGCGGGG", "CTCGGGGCGGGG", "CGCGGGGTGGGG", "CGCGCGGCGGGG"], "window": [0, 3469]}}, "seq_id": "Q-CDB-0001", "tasks": ["t6"]}
+{"item_id": "CDB-0002", "level": 3, "payload": {"t3": {"copy_A": [0, 1780], "copy_B": [2780, 4560], "observed": [5560, 7340]}}, "seq_id": "Q-CDB-0002", "tasks": ["t3"]}
+{"item_id": "CDB-0003", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0003", "tasks": ["t1a"]}
+{"item_id": "CDB-0004", "level": 3, "payload": {"t3": {"copy_A": [0, 2079], "copy_B": [3079, 5158], "observed": [6158, 8237]}}, "seq_id": "Q-CDB-0004", "tasks": ["t3"]}
+{"item_id": "CDB-0005", "level": 3, "payload": {"t3": {"copy_A": [0, 2224], "copy_B": [3224, 5448], "observed": [6448, 8672]}}, "seq_id": "Q-CDB-0005", "tasks": ["t3"]}
+{"item_id": "CDB-0006", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0006", "tasks": ["t5"]}
+{"item_id": "CDB-0007", "level": 3, "payload": {"t3": {"copy_A": [0, 1875], "copy_B": [2875, 4750], "observed": [5750, 7625]}}, "seq_id": "Q-CDB-0007", "tasks": ["t3"]}
+{"item_id": "CDB-0008", "level": 1, "payload": {"t1a": {"a": [0, 1078], "b": [2078, 3156]}}, "seq_id": "Q-CDB-0008", "tasks": ["t1a"]}
+{"item_id": "CDB-0009", "level": 2, "payload": {"t2": {"query": [9122, 10172], "window": [0, 12784]}}, "seq_id": "Q-CDB-0009", "tasks": ["t2"]}
+{"item_id": "CDB-0010", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0010", "tasks": ["t5"]}
+{"item_id": "CDB-0011", "level": 2, "payload": {"t2": {"query": [4075, 4976], "window": [0, 10214]}}, "seq_id": "Q-CDB-0011", "tasks": ["t2"]}
+{"item_id": "CDB-0012", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0012", "tasks": ["t5"]}
+{"item_id": "CDB-0013", "level": 1, "payload": {"t1b": {"segments": [[0, 1166], [2166, 3293], [4293, 5273], [6273, 7400], [8400, 9600], [10600, 11453], [12453, 13306], [14306, 15506]]}}, "seq_id": "Q-CDB-0013", "tasks": ["t1b"]}
+{"item_id": "CDB-0014", "level": 1, "payload": {"t1a": {"a": [0, 1900], "b": [2900, 4800]}}, "seq_id": "Q-CDB-0014", "tasks": ["t1a"]}
+{"item_id": "CDB-0015", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0015", "tasks": ["t5"]}
+{"item_id": "CDB-0016", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAA", "CAT", "CAG", "GAG"], "window": [0, 3090]}}, "seq_id": "Q-CDB-0016", "tasks": ["t6"]}
+{"item_id": "CDB-0017", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0017", "tasks": ["t5"]}
+{"item_id": "CDB-0018", "level": 2, "payload": {"t2": {"query": [5603, 6640], "window": [0, 7280]}}, "seq_id": "Q-CDB-0018", "tasks": ["t2"]}
+{"item_id": "CDB-0019", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAG", "CAT", "CAA", "CGG"], "window": [0, 3165]}}, "seq_id": "Q-CDB-0019", "tasks": ["t6"]}
+{"item_id": "CDB-0020", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0020", "tasks": ["t5"]}
+{"item_id": "CDB-0021", "level": 3, "payload": {"t3": {"copy_A": [0, 2008], "copy_B": [3008, 5016], "observed": [6016, 8024]}}, "seq_id": "Q-CDB-0021", "tasks": ["t3"]}
+{"item_id": "CDB-0022", "level": 1, "payload": {"t1a": {"a": [0, 1944], "b": [2944, 4888]}}, "seq_id": "Q-CDB-0022", "tasks": ["t1a"]}
+{"item_id": "CDB-0023", "level": 3, "payload": {"t3": {"copy_A": [0, 2085], "copy_B": [3085, 5170], "observed": [6170, 8255]}}, "seq_id": "Q-CDB-0023", "tasks": ["t3"]}
+{"item_id": "CDB-0024", "level": 1, "payload": {"t1a": {"a": [0, 1106], "b": [2106, 3212]}}, "seq_id": "Q-CDB-0024", "tasks": ["t1a"]}
+{"item_id": "CDB-0025", "level": 2, "payload": {"t2": {"query": [5429, 6466], "window": [0, 8324]}}, "seq_id": "Q-CDB-0025", "tasks": ["t2"]}
+{"item_id": "CDB-0026", "level": 3, "payload": {"t3": {"copy_A": [0, 1835], "copy_B": [2835, 4670], "observed": [5670, 7505]}}, "seq_id": "Q-CDB-0026", "tasks": ["t3"]}
+{"item_id": "CDB-0027", "level": 3, "payload": {"t3": {"copy_A": [0, 1645], "copy_B": [2645, 4290], "observed": [5290, 6935]}}, "seq_id": "Q-CDB-0027", "tasks": ["t3"]}
+{"item_id": "CDB-0028", "level": 1, "payload": {"t1a": {"a": [0, 996], "b": [1996, 2992]}}, "seq_id": "Q-CDB-0028", "tasks": ["t1a"]}
+{"item_id": "CDB-0029", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0029", "tasks": ["t5"]}
+{"item_id": "CDB-0030", "level": 1, "payload": {"t1b": {"segments": [[0, 779], [1779, 2558], [3558, 4396], [5396, 6491], [7491, 8320], [9320, 10415], [11415, 12194], [13194, 14023]]}}, "seq_id": "Q-CDB-0030", "tasks": ["t1b"]}
+{"item_id": "CDB-0031", "level": 1, "payload": {"t1a": {"a": [0, 965], "b": [1965, 2930]}}, "seq_id": "Q-CDB-0031", "tasks": ["t1a"]}
+{"item_id": "CDB-0032", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0032", "tasks": ["t5"]}
+{"item_id": "CDB-0033", "level": 1, "payload": {"t1b": {"segments": [[0, 944], [1944, 2932], [3932, 4876], [5876, 7074], [8074, 9062], [10062, 11050], [12050, 12994], [13994, 15192]]}}, "seq_id": "Q-CDB-0033", "tasks": ["t1b"]}
+{"item_id": "CDB-0034", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0034", "tasks": ["t5"]}
+{"item_id": "CDB-0035", "level": 3, "payload": {"t3": {"copy_A": [0, 2756], "copy_B": [3756, 6512], "observed": [7512, 10268]}}, "seq_id": "Q-CDB-0035", "tasks": ["t3"]}
+{"item_id": "CDB-0036", "level": 2, "payload": {"t2": {"query": [606, 1653], "window": [0, 7442]}}, "seq_id": "Q-CDB-0036", "tasks": ["t2"]}
+{"item_id": "CDB-0037", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0037", "tasks": ["t5"]}
+{"item_id": "CDB-0038", "level": 2, "payload": {"t2": {"query": [5606, 6654], "window": [0, 8975]}}, "seq_id": "Q-CDB-0038", "tasks": ["t2"]}
+{"item_id": "CDB-0039", "level": 1, "payload": {"t1a": {"a": [0, 887], "b": [1887, 2774]}}, "seq_id": "Q-CDB-0039", "tasks": ["t1a"]}
+{"item_id": "CDB-0040", "level": 6, "payload": {"t6": {"candidate_motifs": ["TAAAG", "TAAAA", "TAAAT", "AAAAA"], "window": [0, 3121]}}, "seq_id": "Q-CDB-0040", "tasks": ["t6"]}
+{"item_id": "CDB-0041", "level": 2, "payload": {"t2": {"query": [815, 1729], "window": [0, 10386]}}, "seq_id": "Q-CDB-0041", "tasks": ["t2"]}
+{"item_id": "CDB-0042", "level": 3, "payload": {"t3": {"copy_A": [0, 1866], "copy_B": [2866, 4732], "observed": [5732, 7598]}}, "seq_id": "Q-CDB-0042", "tasks": ["t3"]}
+{"item_id": "CDB-0043", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0043", "tasks": ["t5"]}
+{"item_id": "CDB-0044", "level": 2, "payload": {"t2": {"query": [10892, 11939], "window": [0, 12810]}}, "seq_id": "Q-CDB-0044", "tasks": ["t2"]}
+{"item_id": "CDB-0045", "level": 6, "payload": {"t6": {"candidate_motifs": ["TCA", "ACA", "GGA", "GCA"], "window": [0, 3148]}}, "seq_id": "Q-CDB-0045", "tasks": ["t6"]}
+{"item_id": "CDB-0046", "level": 6, "payload": {"t6": {"candidate_motifs": ["TCA", "ACA", "GAA", "GCA"], "window": [0, 3145]}}, "seq_id": "Q-CDB-0046", "tasks": ["t6"]}
+{"item_id": "CDB-0047", "level": 1, "payload": {"t1b": {"segments": [[0, 1162], [2162, 3324], [4324, 5419], [6419, 7315], [8315, 9211], [10211, 11306], [12306, 13401], [14401, 15327]]}}, "seq_id": "Q-CDB-0047", "tasks": ["t1b"]}
+{"item_id": "CDB-0048", "level": 2, "payload": {"t2": {"query": [4457, 5497], "window": [0, 9029]}}, "seq_id": "Q-CDB-0048", "tasks": ["t2"]}
+{"item_id": "CDB-0049", "level": 2, "payload": {"t2": {"query": [2311, 3360], "window": [0, 14382]}}, "seq_id": "Q-CDB-0049", "tasks": ["t2"]}
+{"item_id": "CDB-0050", "level": 3, "payload": {"t3": {"copy_A": [0, 1763], "copy_B": [2763, 4526], "observed": [5526, 7289]}}, "seq_id": "Q-CDB-0050", "tasks": ["t3"]}
+{"item_id": "CDB-0051", "level": 1, "payload": {"t1b": {"segments": [[0, 1023], [2023, 3046], [4046, 4796], [5796, 6548], [7548, 8369], [9369, 10190], [11190, 12213], [13213, 13963]]}}, "seq_id": "Q-CDB-0051", "tasks": ["t1b"]}
+{"item_id": "CDB-0052", "level": 1, "payload": {"t1a": {"a": [0, 960], "b": [1960, 2920]}}, "seq_id": "Q-CDB-0052", "tasks": ["t1a"]}
+{"item_id": "CDB-0053", "level": 2, "payload": {"t2": {"query": [766, 1677], "window": [0, 8268]}}, "seq_id": "Q-CDB-0053", "tasks": ["t2"]}
+{"item_id": "CDB-0054", "level": 6, "payload": {"t6": {"candidate_motifs": ["AACAT", "AAATT", "AAAAG", "AAAAT"], "window": [0, 3215]}}, "seq_id": "Q-CDB-0054", "tasks": ["t6"]}
+{"item_id": "CDB-0055", "level": 3, "payload": {"t3": {"copy_A": [0, 1927], "copy_B": [2927, 4854], "observed": [5854, 7781]}}, "seq_id": "Q-CDB-0055", "tasks": ["t3"]}
+{"item_id": "CDB-0056", "level": 2, "payload": {"t2": {"query": [5666, 6686], "window": [0, 8651]}}, "seq_id": "Q-CDB-0056", "tasks": ["t2"]}
+{"item_id": "CDB-0057", "level": 1, "payload": {"t1a": {"a": [0, 1230], "b": [2230, 3460]}}, "seq_id": "Q-CDB-0057", "tasks": ["t1a"]}
+{"item_id": "CDB-0058", "level": 2, "payload": {"t2": {"query": [2685, 3735], "window": [0, 9256]}}, "seq_id": "Q-CDB-0058", "tasks": ["t2"]}
+{"item_id": "CDB-0059", "level": 3, "payload": {"t3": {"copy_A": [0, 2400], "copy_B": [3400, 5800], "observed": [6800, 9200]}}, "seq_id": "Q-CDB-0059", "tasks": ["t3"]}
+{"item_id": "CDB-0060", "level": 3, "payload": {"t3": {"copy_A": [0, 3180], "copy_B": [4180, 7360], "observed": [8360, 11540]}}, "seq_id": "Q-CDB-0060", "tasks": ["t3"]}
+{"item_id": "CDB-0061", "level": 2, "payload": {"t2": {"query": [3413, 4449], "window": [0, 13828]}}, "seq_id": "Q-CDB-0061", "tasks": ["t2"]}
+{"item_id": "CDB-0062", "level": 3, "payload": {"t3": {"copy_A": [0, 1977], "copy_B": [2977, 4954], "observed": [5954, 7931]}}, "seq_id": "Q-CDB-0062", "tasks": ["t3"]}
+{"item_id": "CDB-0063", "level": 1, "payload": {"t1a": {"a": [0, 1599], "b": [2599, 4198]}}, "seq_id": "Q-CDB-0063", "tasks": ["t1a"]}
+{"item_id": "CDB-0064", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0064", "tasks": ["t5"]}
+{"item_id": "CDB-0065", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0065", "tasks": ["t5"]}
+{"item_id": "CDB-0066", "level": 3, "payload": {"t3": {"copy_A": [0, 1751], "copy_B": [2751, 4502], "observed": [5502, 7253]}}, "seq_id": "Q-CDB-0066", "tasks": ["t3"]}
+{"item_id": "CDB-0067", "level": 1, "payload": {"t1a": {"a": [0, 1239], "b": [2239, 3478]}}, "seq_id": "Q-CDB-0067", "tasks": ["t1a"]}
+{"item_id": "CDB-0068", "level": 3, "payload": {"t3": {"copy_A": [0, 2187], "copy_B": [3187, 5374], "observed": [6374, 8561]}}, "seq_id": "Q-CDB-0068", "tasks": ["t3"]}
+{"item_id": "CDB-0069", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0069", "tasks": ["t5"]}
+{"item_id": "CDB-0070", "level": 3, "payload": {"t3": {"copy_A": [0, 1575], "copy_B": [2575, 4150], "observed": [5150, 6725]}}, "seq_id": "Q-CDB-0070", "tasks": ["t3"]}
+{"item_id": "CDB-0071", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0071", "tasks": ["t5"]}
+{"item_id": "CDB-0072", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTTCT", "ATTAT", "ATTCA", "ATTCT"], "window": [0, 3258]}}, "seq_id": "Q-CDB-0072", "tasks": ["t6"]}
+{"item_id": "CDB-0073", "level": 1, "payload": {"t1a": {"a": [0, 971], "b": [1971, 2942]}}, "seq_id": "Q-CDB-0073", "tasks": ["t1a"]}
+{"item_id": "CDB-0074", "level": 6, "payload": {"t6": {"candidate_motifs": ["ACAAG", "AAAAG", "AAATG", "GAAAG"], "window": [0, 3225]}}, "seq_id": "Q-CDB-0074", "tasks": ["t6"]}
+{"item_id": "CDB-0075", "level": 6, "payload": {"t6": {"candidate_motifs": ["GCC", "GCT", "ACC", "CCC"], "window": [0, 3165]}}, "seq_id": "Q-CDB-0075", "tasks": ["t6"]}
+{"item_id": "CDB-0076", "level": 2, "payload": {"t2": {"query": [855, 1905], "window": [0, 7823]}}, "seq_id": "Q-CDB-0076", "tasks": ["t2"]}
+{"item_id": "CDB-0077", "level": 1, "payload": {"t1a": {"a": [0, 1852], "b": [2852, 4704]}}, "seq_id": "Q-CDB-0077", "tasks": ["t1a"]}
+{"item_id": "CDB-0078", "level": 3, "payload": {"t3": {"copy_A": [0, 1513], "copy_B": [2513, 4026], "observed": [5026, 6539]}}, "seq_id": "Q-CDB-0078", "tasks": ["t3"]}
+{"item_id": "CDB-0079", "level": 3, "payload": {"t3": {"copy_A": [0, 1705], "copy_B": [2705, 4410], "observed": [5410, 7115]}}, "seq_id": "Q-CDB-0079", "tasks": ["t3"]}
+{"item_id": "CDB-0080", "level": 1, "payload": {"t1b": {"segments": [[0, 1166], [2166, 3366], [4366, 5566], [6566, 7732], [8732, 9898], [10898, 12098], [13098, 14298], [15298, 16498]]}}, "seq_id": "Q-CDB-0080", "tasks": ["t1b"]}
+{"item_id": "CDB-0081", "level": 2, "payload": {"t2": {"query": [3700, 4750], "window": [0, 7253]}}, "seq_id": "Q-CDB-0081", "tasks": ["t2"]}
+{"item_id": "CDB-0082", "level": 3, "payload": {"t3": {"copy_A": [0, 1506], "copy_B": [2506, 4012], "observed": [5012, 6518]}}, "seq_id": "Q-CDB-0082", "tasks": ["t3"]}
+{"item_id": "CDB-0083", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0083", "tasks": ["t1a"]}
+{"item_id": "CDB-0084", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0084", "tasks": ["t5"]}
+{"item_id": "CDB-0085", "level": 2, "payload": {"t2": {"query": [5890, 6832], "window": [0, 12362]}}, "seq_id": "Q-CDB-0085", "tasks": ["t2"]}
+{"item_id": "CDB-0086", "level": 2, "payload": {"t2": {"query": [3850, 4855], "window": [0, 5578]}}, "seq_id": "Q-CDB-0086", "tasks": ["t2"]}
+{"item_id": "CDB-0087", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3143], [4143, 4998], [5998, 7198], [8198, 9141], [10141, 11002], [12002, 12857], [13857, 15057]]}}, "seq_id": "Q-CDB-0087", "tasks": ["t1b"]}
+{"item_id": "CDB-0088", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 2987], [3987, 5007], [6007, 6757], [7757, 8957], [9957, 11157], [12157, 12907], [13907, 14927]]}}, "seq_id": "Q-CDB-0088", "tasks": ["t1b"]}
+{"item_id": "CDB-0089", "level": 1, "payload": {"t1a": {"a": [0, 1357], "b": [2357, 3714]}}, "seq_id": "Q-CDB-0089", "tasks": ["t1a"]}
+{"item_id": "CDB-0090", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0090", "tasks": ["t5"]}
+{"item_id": "CDB-0091", "level": 3, "payload": {"t3": {"copy_A": [0, 1743], "copy_B": [2743, 4486], "observed": [5486, 7229]}}, "seq_id": "Q-CDB-0091", "tasks": ["t3"]}
+{"item_id": "CDB-0092", "level": 2, "payload": {"t2": {"query": [2494, 3425], "window": [0, 12248]}}, "seq_id": "Q-CDB-0092", "tasks": ["t2"]}
+{"item_id": "CDB-0093", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0093", "tasks": ["t5"]}
+{"item_id": "CDB-0094", "level": 2, "payload": {"t2": {"query": [10605, 11654], "window": [0, 12282]}}, "seq_id": "Q-CDB-0094", "tasks": ["t2"]}
+{"item_id": "CDB-0095", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0095", "tasks": ["t5"]}
+{"item_id": "CDB-0096", "level": 6, "payload": {"t6": {"candidate_motifs": ["TACAA", "TAATA", "TTAAA", "TAAAA"], "window": [0, 3428]}}, "seq_id": "Q-CDB-0096", "tasks": ["t6"]}
+{"item_id": "CDB-0097", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0097", "tasks": ["t5"]}
+{"item_id": "CDB-0098", "level": 1, "payload": {"t1a": {"a": [0, 1230], "b": [2230, 3460]}}, "seq_id": "Q-CDB-0098", "tasks": ["t1a"]}
+{"item_id": "CDB-0099", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGTGGTGGCTGGGGGCAGCCTCTT", "GGTGGTGGCTGGGGGCATCCTCAT", "GGTGGTGGCTGGGGGCAGCCACAT", "GGTGGTGGCTGGGGGCAGCCTCAT"], "window": [0, 3526]}}, "seq_id": "Q-CDB-0099", "tasks": ["t6"]}
+{"item_id": "CDB-0100", "level": 3, "payload": {"t3": {"copy_A": [0, 1727], "copy_B": [2727, 4454], "observed": [5454, 7181]}}, "seq_id": "Q-CDB-0100", "tasks": ["t3"]}
+{"item_id": "CDB-0101", "level": 2, "payload": {"t2": {"query": [10734, 11774], "window": [0, 12487]}}, "seq_id": "Q-CDB-0101", "tasks": ["t2"]}
+{"item_id": "CDB-0102", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGA", "GCA", "GCG", "GTA"], "window": [0, 3100]}}, "seq_id": "Q-CDB-0102", "tasks": ["t6"]}
+{"item_id": "CDB-0103", "level": 3, "payload": {"t3": {"copy_A": [0, 2354], "copy_B": [3354, 5708], "observed": [6708, 9062]}}, "seq_id": "Q-CDB-0103", "tasks": ["t3"]}
+{"item_id": "CDB-0104", "level": 6, "payload": {"t6": {"candidate_motifs": ["CCG", "CTG", "ATG", "GTG"], "window": [0, 3079]}}, "seq_id": "Q-CDB-0104", "tasks": ["t6"]}
+{"item_id": "CDB-0105", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3400], [4400, 5333], [6333, 7494], [8494, 9474], [10474, 11407], [12407, 13568], [14568, 15501]]}}, "seq_id": "Q-CDB-0105", "tasks": ["t1b"]}
+{"item_id": "CDB-0106", "level": 3, "payload": {"t3": {"copy_A": [0, 1936], "copy_B": [2936, 4872], "observed": [5872, 7808]}}, "seq_id": "Q-CDB-0106", "tasks": ["t3"]}
+{"item_id": "CDB-0107", "level": 3, "payload": {"t3": {"copy_A": [0, 1965], "copy_B": [2965, 4930], "observed": [5930, 7895]}}, "seq_id": "Q-CDB-0107", "tasks": ["t3"]}
+{"item_id": "CDB-0108", "level": 2, "payload": {"t2": {"query": [5175, 6225], "window": [0, 10633]}}, "seq_id": "Q-CDB-0108", "tasks": ["t2"]}
+{"item_id": "CDB-0109", "level": 1, "payload": {"t1b": {"segments": [[0, 751], [1751, 2718], [3718, 4547], [5547, 6492], [7492, 8249], [9249, 10000], [11000, 11829], [12829, 13774]]}}, "seq_id": "Q-CDB-0109", "tasks": ["t1b"]}
+{"item_id": "CDB-0110", "level": 3, "payload": {"t3": {"copy_A": [0, 1853], "copy_B": [2853, 4706], "observed": [5706, 7559]}}, "seq_id": "Q-CDB-0110", "tasks": ["t3"]}
+{"item_id": "CDB-0111", "level": 1, "payload": {"t1a": {"a": [0, 1835], "b": [2835, 4670]}}, "seq_id": "Q-CDB-0111", "tasks": ["t1a"]}
+{"item_id": "CDB-0112", "level": 2, "payload": {"t2": {"query": [9574, 10484], "window": [0, 11358]}}, "seq_id": "Q-CDB-0112", "tasks": ["t2"]}
+{"item_id": "CDB-0113", "level": 2, "payload": {"t2": {"query": [6054, 7094], "window": [0, 9504]}}, "seq_id": "Q-CDB-0113", "tasks": ["t2"]}
+{"item_id": "CDB-0114", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0114", "tasks": ["t5"]}
+{"item_id": "CDB-0115", "level": 3, "payload": {"t3": {"copy_A": [0, 2390], "copy_B": [3390, 5780], "observed": [6780, 9170]}}, "seq_id": "Q-CDB-0115", "tasks": ["t3"]}
+{"item_id": "CDB-0116", "level": 3, "payload": {"t3": {"copy_A": [0, 1755], "copy_B": [2755, 4510], "observed": [5510, 7265]}}, "seq_id": "Q-CDB-0116", "tasks": ["t3"]}
+{"item_id": "CDB-0117", "level": 3, "payload": {"t3": {"copy_A": [0, 1923], "copy_B": [2923, 4846], "observed": [5846, 7769]}}, "seq_id": "Q-CDB-0117", "tasks": ["t3"]}
+{"item_id": "CDB-0118", "level": 2, "payload": {"t2": {"query": [3932, 4981], "window": [0, 9098]}}, "seq_id": "Q-CDB-0118", "tasks": ["t2"]}
+{"item_id": "CDB-0119", "level": 1, "payload": {"t1a": {"a": [0, 1197], "b": [2197, 3394]}}, "seq_id": "Q-CDB-0119", "tasks": ["t1a"]}
+{"item_id": "CDB-0120", "level": 2, "payload": {"t2": {"query": [863, 1906], "window": [0, 7419]}}, "seq_id": "Q-CDB-0120", "tasks": ["t2"]}
+{"item_id": "CDB-0121", "level": 2, "payload": {"t2": {"query": [4271, 5294], "window": [0, 10522]}}, "seq_id": "Q-CDB-0121", "tasks": ["t2"]}
+{"item_id": "CDB-0122", "level": 6, "payload": {"t6": {"candidate_motifs": ["TGG", "CGG", "CAG", "CGA"], "window": [0, 3221]}}, "seq_id": "Q-CDB-0122", "tasks": ["t6"]}
+{"item_id": "CDB-0123", "level": 1, "payload": {"t1a": {"a": [0, 1477], "b": [2477, 3954]}}, "seq_id": "Q-CDB-0123", "tasks": ["t1a"]}
+{"item_id": "CDB-0124", "level": 2, "payload": {"t2": {"query": [5596, 6632], "window": [0, 10937]}}, "seq_id": "Q-CDB-0124", "tasks": ["t2"]}
+{"item_id": "CDB-0125", "level": 1, "payload": {"t1a": {"a": [0, 913], "b": [1913, 2826]}}, "seq_id": "Q-CDB-0125", "tasks": ["t1a"]}
+{"item_id": "CDB-0126", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAA", "GCA", "GAT", "GAA"], "window": [0, 3210]}}, "seq_id": "Q-CDB-0126", "tasks": ["t6"]}
+{"item_id": "CDB-0127", "level": 6, "payload": {"t6": {"candidate_motifs": ["AAG", "CAT", "CGG", "CAG"], "window": [0, 3111]}}, "seq_id": "Q-CDB-0127", "tasks": ["t6"]}
+{"item_id": "CDB-0128", "level": 1, "payload": {"t1a": {"a": [0, 1496], "b": [2496, 3992]}}, "seq_id": "Q-CDB-0128", "tasks": ["t1a"]}
+{"item_id": "CDB-0129", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0129", "tasks": ["t1a"]}
+{"item_id": "CDB-0130", "level": 3, "payload": {"t3": {"copy_A": [0, 1932], "copy_B": [2932, 4864], "observed": [5864, 7796]}}, "seq_id": "Q-CDB-0130", "tasks": ["t3"]}
+{"item_id": "CDB-0131", "level": 2, "payload": {"t2": {"query": [555, 1605], "window": [0, 8838]}}, "seq_id": "Q-CDB-0131", "tasks": ["t2"]}
+{"item_id": "CDB-0132", "level": 3, "payload": {"t3": {"copy_A": [0, 1831], "copy_B": [2831, 4662], "observed": [5662, 7493]}}, "seq_id": "Q-CDB-0132", "tasks": ["t3"]}
+{"item_id": "CDB-0133", "level": 1, "payload": {"t1b": {"segments": [[0, 1133], [2133, 2858], [3858, 4991], [5991, 7191], [8191, 9391], [10391, 11486], [12486, 13337], [14337, 15062]]}}, "seq_id": "Q-CDB-0133", "tasks": ["t1b"]}
+{"item_id": "CDB-0134", "level": 1, "payload": {"t1a": {"a": [0, 1703], "b": [2703, 4406]}}, "seq_id": "Q-CDB-0134", "tasks": ["t1a"]}
+{"item_id": "CDB-0135", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0135", "tasks": ["t5"]}
+{"item_id": "CDB-0136", "level": 3, "payload": {"t3": {"copy_A": [0, 1607], "copy_B": [2607, 4214], "observed": [5214, 6821]}}, "seq_id": "Q-CDB-0136", "tasks": ["t3"]}
+{"item_id": "CDB-0137", "level": 3, "payload": {"t3": {"copy_A": [0, 1567], "copy_B": [2567, 4134], "observed": [5134, 6701]}}, "seq_id": "Q-CDB-0137", "tasks": ["t3"]}
+{"item_id": "CDB-0138", "level": 2, "payload": {"t2": {"query": [722, 1772], "window": [0, 11941]}}, "seq_id": "Q-CDB-0138", "tasks": ["t2"]}
+{"item_id": "CDB-0139", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAA", "AAG", "CAG", "CCG"], "window": [0, 3202]}}, "seq_id": "Q-CDB-0139", "tasks": ["t6"]}
+{"item_id": "CDB-0140", "level": 3, "payload": {"t3": {"copy_A": [0, 1749], "copy_B": [2749, 4498], "observed": [5498, 7247]}}, "seq_id": "Q-CDB-0140", "tasks": ["t3"]}
+{"item_id": "CDB-0141", "level": 1, "payload": {"t1b": {"segments": [[0, 944], [1944, 3144], [4144, 5344], [6344, 7288], [8288, 9488], [10488, 11688], [12688, 13888], [14888, 16088]]}}, "seq_id": "Q-CDB-0141", "tasks": ["t1b"]}
+{"item_id": "CDB-0142", "level": 1, "payload": {"t1a": {"a": [0, 1357], "b": [2357, 3714]}}, "seq_id": "Q-CDB-0142", "tasks": ["t1a"]}
+{"item_id": "CDB-0143", "level": 1, "payload": {"t1b": {"segments": [[0, 908], [1908, 2723], [3723, 4923], [5923, 6832], [7832, 9032], [10032, 10940], [11940, 12755], [13755, 14955]]}}, "seq_id": "Q-CDB-0143", "tasks": ["t1b"]}
+{"item_id": "CDB-0144", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3365], [4365, 5565], [6565, 7731], [8731, 9931], [10931, 12131], [13131, 14331], [15331, 16497]]}}, "seq_id": "Q-CDB-0144", "tasks": ["t1b"]}
+{"item_id": "CDB-0145", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTA", "CTG", "CTC", "ATG"], "window": [0, 3113]}}, "seq_id": "Q-CDB-0145", "tasks": ["t6"]}
+{"item_id": "CDB-0146", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0146", "tasks": ["t5"]}
+{"item_id": "CDB-0147", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0147", "tasks": ["t5"]}
+{"item_id": "CDB-0148", "level": 2, "payload": {"t2": {"query": [6798, 7848], "window": [0, 10489]}}, "seq_id": "Q-CDB-0148", "tasks": ["t2"]}
+{"item_id": "CDB-0149", "level": 1, "payload": {"t1a": {"a": [0, 959], "b": [1959, 2918]}}, "seq_id": "Q-CDB-0149", "tasks": ["t1a"]}
+{"item_id": "CDB-0150", "level": 1, "payload": {"t1a": {"a": [0, 1357], "b": [2357, 3714]}}, "seq_id": "Q-CDB-0150", "tasks": ["t1a"]}
+{"item_id": "CDB-0151", "level": 6, "payload": {"t6": {"candidate_motifs": ["AACAT", "AAAAT", "AAACT", "AAAAA"], "window": [0, 3197]}}, "seq_id": "Q-CDB-0151", "tasks": ["t6"]}
+{"item_id": "CDB-0152", "level": 2, "payload": {"t2": {"query": [5636, 6658], "window": [0, 9079]}}, "seq_id": "Q-CDB-0152", "tasks": ["t2"]}
+{"item_id": "CDB-0153", "level": 3, "payload": {"t3": {"copy_A": [0, 2486], "copy_B": [3486, 5972], "observed": [6972, 9458]}}, "seq_id": "Q-CDB-0153", "tasks": ["t3"]}
+{"item_id": "CDB-0154", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0154", "tasks": ["t5"]}
+{"item_id": "CDB-0155", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3055], [4055, 4910], [5910, 7110], [8110, 8971], [9971, 10916], [11916, 12861], [13861, 14828]]}}, "seq_id": "Q-CDB-0155", "tasks": ["t1b"]}
+{"item_id": "CDB-0156", "level": 1, "payload": {"t1a": {"a": [0, 1433], "b": [2433, 3866]}}, "seq_id": "Q-CDB-0156", "tasks": ["t1a"]}
+{"item_id": "CDB-0157", "level": 3, "payload": {"t3": {"copy_A": [0, 2046], "copy_B": [3046, 5092], "observed": [6092, 8138]}}, "seq_id": "Q-CDB-0157", "tasks": ["t3"]}
+{"item_id": "CDB-0158", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGA", "GTA", "CCA", "GCA"], "window": [0, 3148]}}, "seq_id": "Q-CDB-0158", "tasks": ["t6"]}
+{"item_id": "CDB-0159", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0159", "tasks": ["t5"]}
+{"item_id": "CDB-0160", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0160", "tasks": ["t5"]}
+{"item_id": "CDB-0161", "level": 2, "payload": {"t2": {"query": [10099, 11148], "window": [0, 13717]}}, "seq_id": "Q-CDB-0161", "tasks": ["t2"]}
+{"item_id": "CDB-0162", "level": 1, "payload": {"t1b": {"segments": [[0, 725], [1725, 2476], [3476, 4201], [5201, 6052], [7052, 7803], [8803, 9555], [10555, 11490], [12490, 13425]]}}, "seq_id": "Q-CDB-0162", "tasks": ["t1b"]}
+{"item_id": "CDB-0163", "level": 1, "payload": {"t1a": {"a": [0, 1198], "b": [2198, 3396]}}, "seq_id": "Q-CDB-0163", "tasks": ["t1a"]}
+{"item_id": "CDB-0164", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGTGGTGGCTGGGGGCAGCCTCAT", "GGTGGTGGCTGGGGGCAGTCTCAT", "GGTGGTGGCTGCGGGCAGCCTCAT", "GGCGGTGGCTGGGGGCAGCCTCAT"], "window": [0, 3676]}}, "seq_id": "Q-CDB-0164", "tasks": ["t6"]}
+{"item_id": "CDB-0165", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0165", "tasks": ["t5"]}
+{"item_id": "CDB-0166", "level": 3, "payload": {"t3": {"copy_A": [0, 2171], "copy_B": [3171, 5342], "observed": [6342, 8513]}}, "seq_id": "Q-CDB-0166", "tasks": ["t3"]}
+{"item_id": "CDB-0167", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTA", "CTG", "CTT", "CGG"], "window": [0, 3103]}}, "seq_id": "Q-CDB-0167", "tasks": ["t6"]}
+{"item_id": "CDB-0168", "level": 3, "payload": {"t3": {"copy_A": [0, 1484], "copy_B": [2484, 3968], "observed": [4968, 6452]}}, "seq_id": "Q-CDB-0168", "tasks": ["t3"]}
+{"item_id": "CDB-0169", "level": 1, "payload": {"t1a": {"a": [0, 1134], "b": [2134, 3268]}}, "seq_id": "Q-CDB-0169", "tasks": ["t1a"]}
+{"item_id": "CDB-0170", "level": 2, "payload": {"t2": {"query": [2599, 3648], "window": [0, 10927]}}, "seq_id": "Q-CDB-0170", "tasks": ["t2"]}
+{"item_id": "CDB-0171", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0171", "tasks": ["t1a"]}
+{"item_id": "CDB-0172", "level": 3, "payload": {"t3": {"copy_A": [0, 1558], "copy_B": [2558, 4116], "observed": [5116, 6674]}}, "seq_id": "Q-CDB-0172", "tasks": ["t3"]}
+{"item_id": "CDB-0173", "level": 2, "payload": {"t2": {"query": [10827, 11877], "window": [0, 12698]}}, "seq_id": "Q-CDB-0173", "tasks": ["t2"]}
+{"item_id": "CDB-0174", "level": 1, "payload": {"t1a": {"a": [0, 1117], "b": [2117, 3234]}}, "seq_id": "Q-CDB-0174", "tasks": ["t1a"]}
+{"item_id": "CDB-0175", "level": 1, "payload": {"t1a": {"a": [0, 906], "b": [1906, 2812]}}, "seq_id": "Q-CDB-0175", "tasks": ["t1a"]}
+{"item_id": "CDB-0176", "level": 2, "payload": {"t2": {"query": [5433, 6483], "window": [0, 12434]}}, "seq_id": "Q-CDB-0176", "tasks": ["t2"]}
+{"item_id": "CDB-0177", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0177", "tasks": ["t5"]}
+{"item_id": "CDB-0178", "level": 2, "payload": {"t2": {"query": [2519, 3566], "window": [0, 12245]}}, "seq_id": "Q-CDB-0178", "tasks": ["t2"]}
+{"item_id": "CDB-0179", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0179", "tasks": ["t5"]}
+{"item_id": "CDB-0180", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0180", "tasks": ["t5"]}
+{"item_id": "CDB-0181", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0181", "tasks": ["t5"]}
+{"item_id": "CDB-0182", "level": 3, "payload": {"t3": {"copy_A": [0, 1602], "copy_B": [2602, 4204], "observed": [5204, 6806]}}, "seq_id": "Q-CDB-0182", "tasks": ["t3"]}
+{"item_id": "CDB-0183", "level": 3, "payload": {"t3": {"copy_A": [0, 1484], "copy_B": [2484, 3968], "observed": [4968, 6452]}}, "seq_id": "Q-CDB-0183", "tasks": ["t3"]}
+{"item_id": "CDB-0184", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0184", "tasks": ["t5"]}
+{"item_id": "CDB-0185", "level": 2, "payload": {"t2": {"query": [8512, 9559], "window": [0, 10370]}}, "seq_id": "Q-CDB-0185", "tasks": ["t2"]}
+{"item_id": "CDB-0186", "level": 3, "payload": {"t3": {"copy_A": [0, 2014], "copy_B": [3014, 5028], "observed": [6028, 8042]}}, "seq_id": "Q-CDB-0186", "tasks": ["t3"]}
+{"item_id": "CDB-0187", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0187", "tasks": ["t5"]}
+{"item_id": "CDB-0188", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0188", "tasks": ["t5"]}
+{"item_id": "CDB-0189", "level": 1, "payload": {"t1a": {"a": [0, 1154], "b": [2154, 3308]}}, "seq_id": "Q-CDB-0189", "tasks": ["t1a"]}
+{"item_id": "CDB-0190", "level": 3, "payload": {"t3": {"copy_A": [0, 1879], "copy_B": [2879, 4758], "observed": [5758, 7637]}}, "seq_id": "Q-CDB-0190", "tasks": ["t3"]}
+{"item_id": "CDB-0191", "level": 2, "payload": {"t2": {"query": [3522, 4572], "window": [0, 10667]}}, "seq_id": "Q-CDB-0191", "tasks": ["t2"]}
+{"item_id": "CDB-0192", "level": 6, "payload": {"t6": {"candidate_motifs": ["GTCCTG", "GGCCTG", "GGTCTG", "CGCCTG"], "window": [0, 3279]}}, "seq_id": "Q-CDB-0192", "tasks": ["t6"]}
+{"item_id": "CDB-0193", "level": 3, "payload": {"t3": {"copy_A": [0, 1932], "copy_B": [2932, 4864], "observed": [5864, 7796]}}, "seq_id": "Q-CDB-0193", "tasks": ["t3"]}
+{"item_id": "CDB-0194", "level": 1, "payload": {"t1a": {"a": [0, 915], "b": [1915, 2830]}}, "seq_id": "Q-CDB-0194", "tasks": ["t1a"]}
+{"item_id": "CDB-0195", "level": 2, "payload": {"t2": {"query": [7744, 8784], "window": [0, 12256]}}, "seq_id": "Q-CDB-0195", "tasks": ["t2"]}
+{"item_id": "CDB-0196", "level": 3, "payload": {"t3": {"copy_A": [0, 1727], "copy_B": [2727, 4454], "observed": [5454, 7181]}}, "seq_id": "Q-CDB-0196", "tasks": ["t3"]}
+{"item_id": "CDB-0197", "level": 3, "payload": {"t3": {"copy_A": [0, 1647], "copy_B": [2647, 4294], "observed": [5294, 6941]}}, "seq_id": "Q-CDB-0197", "tasks": ["t3"]}
+{"item_id": "CDB-0198", "level": 2, "payload": {"t2": {"query": [2600, 3650], "window": [0, 10998]}}, "seq_id": "Q-CDB-0198", "tasks": ["t2"]}
+{"item_id": "CDB-0199", "level": 6, "payload": {"t6": {"candidate_motifs": ["AAAAT", "ACAAT", "AAACT", "ATAAT"], "window": [0, 3201]}}, "seq_id": "Q-CDB-0199", "tasks": ["t6"]}
+{"item_id": "CDB-0200", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3400], [4400, 5469], [6469, 7365], [8365, 9434], [10434, 11634], [12634, 13530], [14530, 15312]]}}, "seq_id": "Q-CDB-0200", "tasks": ["t1b"]}
+{"item_id": "CDB-0201", "level": 1, "payload": {"t1b": {"segments": [[0, 752], [1752, 2952], [3952, 5152], [6152, 7352], [8352, 9104], [10104, 11304], [12304, 13504], [14504, 15704]]}}, "seq_id": "Q-CDB-0201", "tasks": ["t1b"]}
+{"item_id": "CDB-0202", "level": 6, "payload": {"t6": {"candidate_motifs": ["GCA", "GTA", "CCA", "GCC"], "window": [0, 3125]}}, "seq_id": "Q-CDB-0202", "tasks": ["t6"]}
+{"item_id": "CDB-0203", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0203", "tasks": ["t5"]}
+{"item_id": "CDB-0204", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0204", "tasks": ["t5"]}
+{"item_id": "CDB-0205", "level": 2, "payload": {"t2": {"query": [11507, 12446], "window": [0, 13179]}}, "seq_id": "Q-CDB-0205", "tasks": ["t2"]}
+{"item_id": "CDB-0206", "level": 2, "payload": {"t2": {"query": [6041, 7091], "window": [0, 11972]}}, "seq_id": "Q-CDB-0206", "tasks": ["t2"]}
+{"item_id": "CDB-0207", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTG", "CTT", "ATG", "CCG"], "window": [0, 3073]}}, "seq_id": "Q-CDB-0207", "tasks": ["t6"]}
+{"item_id": "CDB-0208", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0208", "tasks": ["t5"]}
+{"item_id": "CDB-0209", "level": 6, "payload": {"t6": {"candidate_motifs": ["GAA", "TCA", "CCA", "GCA"], "window": [0, 3121]}}, "seq_id": "Q-CDB-0209", "tasks": ["t6"]}
+{"item_id": "CDB-0210", "level": 3, "payload": {"t3": {"copy_A": [0, 1768], "copy_B": [2768, 4536], "observed": [5536, 7304]}}, "seq_id": "Q-CDB-0210", "tasks": ["t3"]}
+{"item_id": "CDB-0211", "level": 6, "payload": {"t6": {"candidate_motifs": ["CCG", "CTG", "GTG", "ATG"], "window": [0, 3158]}}, "seq_id": "Q-CDB-0211", "tasks": ["t6"]}
+{"item_id": "CDB-0212", "level": 3, "payload": {"t3": {"copy_A": [0, 2206], "copy_B": [3206, 5412], "observed": [6412, 8618]}}, "seq_id": "Q-CDB-0212", "tasks": ["t3"]}
+{"item_id": "CDB-0213", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0213", "tasks": ["t5"]}
+{"item_id": "CDB-0214", "level": 2, "payload": {"t2": {"query": [5354, 6404], "window": [0, 11950]}}, "seq_id": "Q-CDB-0214", "tasks": ["t2"]}
+{"item_id": "CDB-0215", "level": 2, "payload": {"t2": {"query": [6881, 7808], "window": [0, 8632]}}, "seq_id": "Q-CDB-0215", "tasks": ["t2"]}
+{"item_id": "CDB-0216", "level": 3, "payload": {"t3": {"copy_A": [0, 2127], "copy_B": [3127, 5254], "observed": [6254, 8381]}}, "seq_id": "Q-CDB-0216", "tasks": ["t3"]}
+{"item_id": "CDB-0217", "level": 2, "payload": {"t2": {"query": [5591, 6606], "window": [0, 12165]}}, "seq_id": "Q-CDB-0217", "tasks": ["t2"]}
+{"item_id": "CDB-0218", "level": 3, "payload": {"t3": {"copy_A": [0, 1639], "copy_B": [2639, 4278], "observed": [5278, 6917]}}, "seq_id": "Q-CDB-0218", "tasks": ["t3"]}
+{"item_id": "CDB-0219", "level": 3, "payload": {"t3": {"copy_A": [0, 2109], "copy_B": [3109, 5218], "observed": [6218, 8327]}}, "seq_id": "Q-CDB-0219", "tasks": ["t3"]}
+{"item_id": "CDB-0220", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0220", "tasks": ["t5"]}
+{"item_id": "CDB-0221", "level": 1, "payload": {"t1a": {"a": [0, 1900], "b": [2900, 4800]}}, "seq_id": "Q-CDB-0221", "tasks": ["t1a"]}
+{"item_id": "CDB-0222", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0222", "tasks": ["t5"]}
+{"item_id": "CDB-0223", "level": 2, "payload": {"t2": {"query": [7678, 8728], "window": [0, 12430]}}, "seq_id": "Q-CDB-0223", "tasks": ["t2"]}
+{"item_id": "CDB-0224", "level": 3, "payload": {"t3": {"copy_A": [0, 2512], "copy_B": [3512, 6024], "observed": [7024, 9536]}}, "seq_id": "Q-CDB-0224", "tasks": ["t3"]}
+{"item_id": "CDB-0225", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0225", "tasks": ["t5"]}
+{"item_id": "CDB-0226", "level": 1, "payload": {"t1b": {"segments": [[0, 975], [1975, 2926], [3926, 4846], [5846, 6763], [7763, 8714], [9714, 10631], [11631, 12606], [13606, 14557]]}}, "seq_id": "Q-CDB-0226", "tasks": ["t1b"]}
+{"item_id": "CDB-0227", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3223], [4223, 5246], [6246, 7446], [8446, 9646], [10646, 11846], [12846, 13793], [14793, 15993]]}}, "seq_id": "Q-CDB-0227", "tasks": ["t1b"]}
+{"item_id": "CDB-0228", "level": 3, "payload": {"t3": {"copy_A": [0, 1940], "copy_B": [2940, 4880], "observed": [5880, 7820]}}, "seq_id": "Q-CDB-0228", "tasks": ["t3"]}
+{"item_id": "CDB-0229", "level": 3, "payload": {"t3": {"copy_A": [0, 1680], "copy_B": [2680, 4360], "observed": [5360, 7040]}}, "seq_id": "Q-CDB-0229", "tasks": ["t3"]}
+{"item_id": "CDB-0230", "level": 2, "payload": {"t2": {"query": [3614, 4516], "window": [0, 9859]}}, "seq_id": "Q-CDB-0230", "tasks": ["t2"]}
+{"item_id": "CDB-0231", "level": 1, "payload": {"t1a": {"a": [0, 914], "b": [1914, 2828]}}, "seq_id": "Q-CDB-0231", "tasks": ["t1a"]}
+{"item_id": "CDB-0232", "level": 1, "payload": {"t1a": {"a": [0, 1110], "b": [2110, 3220]}}, "seq_id": "Q-CDB-0232", "tasks": ["t1a"]}
+{"item_id": "CDB-0233", "level": 6, "payload": {"t6": {"candidate_motifs": ["AAGAG", "ACAAG", "GAAAG", "AAAAG"], "window": [0, 3218]}}, "seq_id": "Q-CDB-0233", "tasks": ["t6"]}
+{"item_id": "CDB-0234", "level": 3, "payload": {"t3": {"copy_A": [0, 1625], "copy_B": [2625, 4250], "observed": [5250, 6875]}}, "seq_id": "Q-CDB-0234", "tasks": ["t3"]}
+{"item_id": "CDB-0235", "level": 2, "payload": {"t2": {"query": [2222, 3272], "window": [0, 11406]}}, "seq_id": "Q-CDB-0235", "tasks": ["t2"]}
+{"item_id": "CDB-0236", "level": 3, "payload": {"t3": {"copy_A": [0, 1961], "copy_B": [2961, 4922], "observed": [5922, 7883]}}, "seq_id": "Q-CDB-0236", "tasks": ["t3"]}
+{"item_id": "CDB-0237", "level": 3, "payload": {"t3": {"copy_A": [0, 1752], "copy_B": [2752, 4504], "observed": [5504, 7256]}}, "seq_id": "Q-CDB-0237", "tasks": ["t3"]}
+{"item_id": "CDB-0238", "level": 1, "payload": {"t1b": {"segments": [[0, 1127], [2127, 3254], [4254, 5195], [6195, 7140], [8140, 9339], [10339, 11538], [12538, 13479], [14479, 15679]]}}, "seq_id": "Q-CDB-0238", "tasks": ["t1b"]}
+{"item_id": "CDB-0239", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0239", "tasks": ["t5"]}
+{"item_id": "CDB-0240", "level": 3, "payload": {"t3": {"copy_A": [0, 2076], "copy_B": [3076, 5152], "observed": [6152, 8228]}}, "seq_id": "Q-CDB-0240", "tasks": ["t3"]}
+{"item_id": "CDB-0241", "level": 3, "payload": {"t3": {"copy_A": [0, 1589], "copy_B": [2589, 4178], "observed": [5178, 6767]}}, "seq_id": "Q-CDB-0241", "tasks": ["t3"]}
+{"item_id": "CDB-0242", "level": 1, "payload": {"t1a": {"a": [0, 1002], "b": [2002, 3004]}}, "seq_id": "Q-CDB-0242", "tasks": ["t1a"]}
+{"item_id": "CDB-0243", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0243", "tasks": ["t5"]}
+{"item_id": "CDB-0244", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0244", "tasks": ["t5"]}
+{"item_id": "CDB-0245", "level": 6, "payload": {"t6": {"candidate_motifs": ["CGG", "GGG", "AGG", "CAG"], "window": [0, 3140]}}, "seq_id": "Q-CDB-0245", "tasks": ["t6"]}
+{"item_id": "CDB-0246", "level": 6, "payload": {"t6": {"candidate_motifs": ["ATTCA", "CTTCT", "ATTAT", "ATTCT"], "window": [0, 3331]}}, "seq_id": "Q-CDB-0246", "tasks": ["t6"]}
+{"item_id": "CDB-0247", "level": 2, "payload": {"t2": {"query": [2394, 3272], "window": [0, 11716]}}, "seq_id": "Q-CDB-0247", "tasks": ["t2"]}
+{"item_id": "CDB-0248", "level": 2, "payload": {"t2": {"query": [789, 1828], "window": [0, 7685]}}, "seq_id": "Q-CDB-0248", "tasks": ["t2"]}
+{"item_id": "CDB-0249", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0249", "tasks": ["t5"]}
+{"item_id": "CDB-0250", "level": 3, "payload": {"t3": {"copy_A": [0, 1799], "copy_B": [2799, 4598], "observed": [5598, 7397]}}, "seq_id": "Q-CDB-0250", "tasks": ["t3"]}
+{"item_id": "CDB-0251", "level": 1, "payload": {"t1a": {"a": [0, 1329], "b": [2329, 3658]}}, "seq_id": "Q-CDB-0251", "tasks": ["t1a"]}
+{"item_id": "CDB-0252", "level": 3, "payload": {"t3": {"copy_A": [0, 2071], "copy_B": [3071, 5142], "observed": [6142, 8213]}}, "seq_id": "Q-CDB-0252", "tasks": ["t3"]}
+{"item_id": "CDB-0253", "level": 1, "payload": {"t1a": {"a": [0, 1371], "b": [2371, 3742]}}, "seq_id": "Q-CDB-0253", "tasks": ["t1a"]}
+{"item_id": "CDB-0254", "level": 1, "payload": {"t1a": {"a": [0, 1155], "b": [2155, 3310]}}, "seq_id": "Q-CDB-0254", "tasks": ["t1a"]}
+{"item_id": "CDB-0255", "level": 2, "payload": {"t2": {"query": [7103, 8138], "window": [0, 8947]}}, "seq_id": "Q-CDB-0255", "tasks": ["t2"]}
+{"item_id": "CDB-0256", "level": 1, "payload": {"t1b": {"segments": [[0, 929], [1929, 2842], [3842, 5042], [6042, 6955], [7955, 9155], [10155, 11168], [12168, 13368], [14368, 15381]]}}, "seq_id": "Q-CDB-0256", "tasks": ["t1b"]}
+{"item_id": "CDB-0257", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0257", "tasks": ["t5"]}
+{"item_id": "CDB-0258", "level": 1, "payload": {"t1b": {"segments": [[0, 1161], [2161, 3361], [4361, 5561], [6561, 7496], [8496, 9696], [10696, 11896], [12896, 13846], [14846, 15781]]}}, "seq_id": "Q-CDB-0258", "tasks": ["t1b"]}
+{"item_id": "CDB-0259", "level": 1, "payload": {"t1b": {"segments": [[0, 1032], [2032, 3182], [4182, 5214], [6214, 7364], [8364, 9459], [10459, 11659], [12659, 13754], [14754, 15849]]}}, "seq_id": "Q-CDB-0259", "tasks": ["t1b"]}
+{"item_id": "CDB-0260", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0260", "tasks": ["t5"]}
+{"item_id": "CDB-0261", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3400], [4400, 5543], [6543, 7531], [8531, 9731], [10731, 11719], [12719, 13707], [14707, 15850]]}}, "seq_id": "Q-CDB-0261", "tasks": ["t1b"]}
+{"item_id": "CDB-0262", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0262", "tasks": ["t5"]}
+{"item_id": "CDB-0263", "level": 1, "payload": {"t1a": {"a": [0, 880], "b": [1880, 2760]}}, "seq_id": "Q-CDB-0263", "tasks": ["t1a"]}
+{"item_id": "CDB-0264", "level": 1, "payload": {"t1b": {"segments": [[0, 988], [1988, 2923], [3923, 4862], [5862, 6830], [7830, 8818], [9818, 10806], [11806, 12745], [13745, 14713]]}}, "seq_id": "Q-CDB-0264", "tasks": ["t1b"]}
+{"item_id": "CDB-0265", "level": 6, "payload": {"t6": {"candidate_motifs": ["CGCGTGGCGGGG", "CGCGGGGAGGGG", "CGCGGGGCGGGG", "CGCGGAGCGGGG"], "window": [0, 3370]}}, "seq_id": "Q-CDB-0265", "tasks": ["t6"]}
+{"item_id": "CDB-0266", "level": 3, "payload": {"t3": {"copy_A": [0, 1986], "copy_B": [2986, 4972], "observed": [5972, 7958]}}, "seq_id": "Q-CDB-0266", "tasks": ["t3"]}
+{"item_id": "CDB-0267", "level": 3, "payload": {"t3": {"copy_A": [0, 1658], "copy_B": [2658, 4316], "observed": [5316, 6974]}}, "seq_id": "Q-CDB-0267", "tasks": ["t3"]}
+{"item_id": "CDB-0268", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0268", "tasks": ["t5"]}
+{"item_id": "CDB-0269", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0269", "tasks": ["t5"]}
+{"item_id": "CDB-0270", "level": 1, "payload": {"t1a": {"a": [0, 1155], "b": [2155, 3310]}}, "seq_id": "Q-CDB-0270", "tasks": ["t1a"]}
+{"item_id": "CDB-0271", "level": 6, "payload": {"t6": {"candidate_motifs": ["GAA", "TAA", "GTA", "CAA"], "window": [0, 3185]}}, "seq_id": "Q-CDB-0271", "tasks": ["t6"]}
+{"item_id": "CDB-0272", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0272", "tasks": ["t5"]}
+{"item_id": "CDB-0273", "level": 1, "payload": {"t1b": {"segments": [[0, 773], [1773, 2611], [3611, 4384], [5384, 6584], [7584, 8784], [9784, 10772], [11772, 12760], [13760, 14960]]}}, "seq_id": "Q-CDB-0273", "tasks": ["t1b"]}
+{"item_id": "CDB-0274", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGCCCC", "GGCCCT", "GGCCCA", "GTCCCC"], "window": [0, 3386]}}, "seq_id": "Q-CDB-0274", "tasks": ["t6"]}
+{"item_id": "CDB-0275", "level": 2, "payload": {"t2": {"query": [7256, 8271], "window": [0, 12495]}}, "seq_id": "Q-CDB-0275", "tasks": ["t2"]}
+{"item_id": "CDB-0276", "level": 1, "payload": {"t1a": {"a": [0, 1708], "b": [2708, 4416]}}, "seq_id": "Q-CDB-0276", "tasks": ["t1a"]}
+{"item_id": "CDB-0277", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0277", "tasks": ["t5"]}
+{"item_id": "CDB-0278", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0278", "tasks": ["t5"]}
+{"item_id": "CDB-0279", "level": 1, "payload": {"t1a": {"a": [0, 960], "b": [1960, 2920]}}, "seq_id": "Q-CDB-0279", "tasks": ["t1a"]}
+{"item_id": "CDB-0280", "level": 1, "payload": {"t1a": {"a": [0, 1357], "b": [2357, 3714]}}, "seq_id": "Q-CDB-0280", "tasks": ["t1a"]}
+{"item_id": "CDB-0281", "level": 6, "payload": {"t6": {"candidate_motifs": ["TAATA", "TAAAA", "AAAAA", "TTAAA"], "window": [0, 3475]}}, "seq_id": "Q-CDB-0281", "tasks": ["t6"]}
+{"item_id": "CDB-0282", "level": 1, "payload": {"t1b": {"segments": [[0, 1195], [2195, 2949], [3949, 4931], [5931, 6865], [7865, 8799], [9799, 10924], [11924, 12678], [13678, 14803]]}}, "seq_id": "Q-CDB-0282", "tasks": ["t1b"]}
+{"item_id": "CDB-0283", "level": 1, "payload": {"t1a": {"a": [0, 940], "b": [1940, 2880]}}, "seq_id": "Q-CDB-0283", "tasks": ["t1a"]}
+{"item_id": "CDB-0284", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAG", "CAT", "GAG", "AAG"], "window": [0, 3168]}}, "seq_id": "Q-CDB-0284", "tasks": ["t6"]}
+{"item_id": "CDB-0285", "level": 2, "payload": {"t2": {"query": [3686, 4582], "window": [0, 8706]}}, "seq_id": "Q-CDB-0285", "tasks": ["t2"]}
+{"item_id": "CDB-0286", "level": 2, "payload": {"t2": {"query": [10381, 11393], "window": [0, 12214]}}, "seq_id": "Q-CDB-0286", "tasks": ["t2"]}
+{"item_id": "CDB-0287", "level": 2, "payload": {"t2": {"query": [3779, 4665], "window": [0, 6492]}}, "seq_id": "Q-CDB-0287", "tasks": ["t2"]}
+{"item_id": "CDB-0288", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0288", "tasks": ["t1a"]}
+{"item_id": "CDB-0289", "level": 6, "payload": {"t6": {"candidate_motifs": ["ACC", "GTC", "GCC", "GCT"], "window": [0, 3242]}}, "seq_id": "Q-CDB-0289", "tasks": ["t6"]}
+{"item_id": "CDB-0290", "level": 1, "payload": {"t1b": {"segments": [[0, 853], [1853, 3053], [4053, 5253], [6253, 7453], [8453, 9306], [10306, 11506], [12506, 13706], [14706, 15906]]}}, "seq_id": "Q-CDB-0290", "tasks": ["t1b"]}
+{"item_id": "CDB-0291", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0291", "tasks": ["t5"]}
+{"item_id": "CDB-0292", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0292", "tasks": ["t1a"]}
+{"item_id": "CDB-0293", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0293", "tasks": ["t1a"]}
+{"item_id": "CDB-0294", "level": 1, "payload": {"t1a": {"a": [0, 1944], "b": [2944, 4888]}}, "seq_id": "Q-CDB-0294", "tasks": ["t1a"]}
+{"item_id": "CDB-0295", "level": 2, "payload": {"t2": {"query": [873, 1922], "window": [0, 11246]}}, "seq_id": "Q-CDB-0295", "tasks": ["t2"]}
+{"item_id": "CDB-0296", "level": 1, "payload": {"t1a": {"a": [0, 1210], "b": [2210, 3420]}}, "seq_id": "Q-CDB-0296", "tasks": ["t1a"]}
+{"item_id": "CDB-0297", "level": 1, "payload": {"t1a": {"a": [0, 1378], "b": [2378, 3756]}}, "seq_id": "Q-CDB-0297", "tasks": ["t1a"]}
+{"item_id": "CDB-0298", "level": 2, "payload": {"t2": {"query": [2482, 3532], "window": [0, 12993]}}, "seq_id": "Q-CDB-0298", "tasks": ["t2"]}
+{"item_id": "CDB-0299", "level": 1, "payload": {"t1b": {"segments": [[0, 896], [1896, 2790], [3790, 4990], [5990, 6886], [7886, 9086], [10086, 10980], [11980, 13180], [14180, 15076]]}}, "seq_id": "Q-CDB-0299", "tasks": ["t1b"]}
+{"item_id": "CDB-0300", "level": 3, "payload": {"t3": {"copy_A": [0, 2039], "copy_B": [3039, 5078], "observed": [6078, 8117]}}, "seq_id": "Q-CDB-0300", "tasks": ["t3"]}
+{"item_id": "CDB-0301", "level": 6, "payload": {"t6": {"candidate_motifs": ["CCC", "ACC", "GCC", "GCT"], "window": [0, 3079]}}, "seq_id": "Q-CDB-0301", "tasks": ["t6"]}
+{"item_id": "CDB-0302", "level": 3, "payload": {"t3": {"copy_A": [0, 1585], "copy_B": [2585, 4170], "observed": [5170, 6755]}}, "seq_id": "Q-CDB-0302", "tasks": ["t3"]}
+{"item_id": "CDB-0303", "level": 1, "payload": {"t1b": {"segments": [[0, 908], [1908, 2663], [3663, 4414], [5414, 6223], [7223, 8132], [9132, 10040], [11040, 11849], [12849, 13604]]}}, "seq_id": "Q-CDB-0303", "tasks": ["t1b"]}
+{"item_id": "CDB-0304", "level": 3, "payload": {"t3": {"copy_A": [0, 1711], "copy_B": [2711, 4422], "observed": [5422, 7133]}}, "seq_id": "Q-CDB-0304", "tasks": ["t3"]}
+{"item_id": "CDB-0305", "level": 3, "payload": {"t3": {"copy_A": [0, 1581], "copy_B": [2581, 4162], "observed": [5162, 6743]}}, "seq_id": "Q-CDB-0305", "tasks": ["t3"]}
+{"item_id": "CDB-0306", "level": 1, "payload": {"t1a": {"a": [0, 934], "b": [1934, 2868]}}, "seq_id": "Q-CDB-0306", "tasks": ["t1a"]}
+{"item_id": "CDB-0307", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0307", "tasks": ["t5"]}
+{"item_id": "CDB-0308", "level": 2, "payload": {"t2": {"query": [6789, 7839], "window": [0, 8712]}}, "seq_id": "Q-CDB-0308", "tasks": ["t2"]}
+{"item_id": "CDB-0309", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGT", "GTC", "GGG", "GGC"], "window": [0, 3148]}}, "seq_id": "Q-CDB-0309", "tasks": ["t6"]}
+{"item_id": "CDB-0310", "level": 1, "payload": {"t1b": {"segments": [[0, 923], [1923, 2752], [3752, 4581], [5581, 6532], [7532, 8483], [9483, 10434], [11434, 12243], [13243, 14052]]}}, "seq_id": "Q-CDB-0310", "tasks": ["t1b"]}
+{"item_id": "CDB-0311", "level": 1, "payload": {"t1a": {"a": [0, 1009], "b": [2009, 3018]}}, "seq_id": "Q-CDB-0311", "tasks": ["t1a"]}
+{"item_id": "CDB-0312", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0312", "tasks": ["t5"]}
+{"item_id": "CDB-0313", "level": 1, "payload": {"t1a": {"a": [0, 1623], "b": [2623, 4246]}}, "seq_id": "Q-CDB-0313", "tasks": ["t1a"]}
+{"item_id": "CDB-0314", "level": 3, "payload": {"t3": {"copy_A": [0, 1955], "copy_B": [2955, 4910], "observed": [5910, 7865]}}, "seq_id": "Q-CDB-0314", "tasks": ["t3"]}
+{"item_id": "CDB-0315", "level": 3, "payload": {"t3": {"copy_A": [0, 1891], "copy_B": [2891, 4782], "observed": [5782, 7673]}}, "seq_id": "Q-CDB-0315", "tasks": ["t3"]}
+{"item_id": "CDB-0316", "level": 2, "payload": {"t2": {"query": [2496, 3543], "window": [0, 12178]}}, "seq_id": "Q-CDB-0316", "tasks": ["t2"]}
+{"item_id": "CDB-0317", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0317", "tasks": ["t5"]}
+{"item_id": "CDB-0318", "level": 2, "payload": {"t2": {"query": [724, 1774], "window": [0, 12538]}}, "seq_id": "Q-CDB-0318", "tasks": ["t2"]}
+{"item_id": "CDB-0319", "level": 6, "payload": {"t6": {"candidate_motifs": ["CGG", "TAG", "CAG", "AAG"], "window": [0, 3129]}}, "seq_id": "Q-CDB-0319", "tasks": ["t6"]}
+{"item_id": "CDB-0320", "level": 3, "payload": {"t3": {"copy_A": [0, 2009], "copy_B": [3009, 5018], "observed": [6018, 8027]}}, "seq_id": "Q-CDB-0320", "tasks": ["t3"]}
+{"item_id": "CDB-0321", "level": 2, "payload": {"t2": {"query": [2548, 3598], "window": [0, 6099]}}, "seq_id": "Q-CDB-0321", "tasks": ["t2"]}
+{"item_id": "CDB-0322", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0322", "tasks": ["t5"]}
+{"item_id": "CDB-0323", "level": 3, "payload": {"t3": {"copy_A": [0, 1983], "copy_B": [2983, 4966], "observed": [5966, 7949]}}, "seq_id": "Q-CDB-0323", "tasks": ["t3"]}
+{"item_id": "CDB-0324", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0324", "tasks": ["t5"]}
+{"item_id": "CDB-0325", "level": 3, "payload": {"t3": {"copy_A": [0, 1595], "copy_B": [2595, 4190], "observed": [5190, 6785]}}, "seq_id": "Q-CDB-0325", "tasks": ["t3"]}
+{"item_id": "CDB-0326", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0326", "tasks": ["t5"]}
+{"item_id": "CDB-0327", "level": 6, "payload": {"t6": {"candidate_motifs": ["AAAAA", "AATAA", "AATCA", "ACTAA"], "window": [0, 3309]}}, "seq_id": "Q-CDB-0327", "tasks": ["t6"]}
+{"item_id": "CDB-0328", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGCCCC", "GGTCCC", "GCCCCC", "AGCCCC"], "window": [0, 3250]}}, "seq_id": "Q-CDB-0328", "tasks": ["t6"]}
+{"item_id": "CDB-0329", "level": 3, "payload": {"t3": {"copy_A": [0, 1434], "copy_B": [2434, 3868], "observed": [4868, 6302]}}, "seq_id": "Q-CDB-0329", "tasks": ["t3"]}
+{"item_id": "CDB-0330", "level": 2, "payload": {"t2": {"query": [7088, 8138], "window": [0, 10629]}}, "seq_id": "Q-CDB-0330", "tasks": ["t2"]}
+{"item_id": "CDB-0331", "level": 6, "payload": {"t6": {"candidate_motifs": ["CGCGGGGCGGGA", "CTCGGGGCGGGG", "CGCTGGGCGGGG", "CGCGGGGCGGGG"], "window": [0, 3273]}}, "seq_id": "Q-CDB-0331", "tasks": ["t6"]}
+{"item_id": "CDB-0332", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0332", "tasks": ["t5"]}
+{"item_id": "CDB-0333", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0333", "tasks": ["t5"]}
+{"item_id": "CDB-0334", "level": 3, "payload": {"t3": {"copy_A": [0, 1859], "copy_B": [2859, 4718], "observed": [5718, 7577]}}, "seq_id": "Q-CDB-0334", "tasks": ["t3"]}
+{"item_id": "CDB-0335", "level": 6, "payload": {"t6": {"candidate_motifs": ["TAG", "CAT", "CAG", "CGG"], "window": [0, 3166]}}, "seq_id": "Q-CDB-0335", "tasks": ["t6"]}
+{"item_id": "CDB-0336", "level": 1, "payload": {"t1a": {"a": [0, 1028], "b": [2028, 3056]}}, "seq_id": "Q-CDB-0336", "tasks": ["t1a"]}
+{"item_id": "CDB-0337", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0337", "tasks": ["t1a"]}
+{"item_id": "CDB-0338", "level": 3, "payload": {"t3": {"copy_A": [0, 1505], "copy_B": [2505, 4010], "observed": [5010, 6515]}}, "seq_id": "Q-CDB-0338", "tasks": ["t3"]}
+{"item_id": "CDB-0339", "level": 3, "payload": {"t3": {"copy_A": [0, 1700], "copy_B": [2700, 4400], "observed": [5400, 7100]}}, "seq_id": "Q-CDB-0339", "tasks": ["t3"]}
+{"item_id": "CDB-0340", "level": 1, "payload": {"t1a": {"a": [0, 1531], "b": [2531, 4062]}}, "seq_id": "Q-CDB-0340", "tasks": ["t1a"]}
+{"item_id": "CDB-0341", "level": 1, "payload": {"t1a": {"a": [0, 1557], "b": [2557, 4114]}}, "seq_id": "Q-CDB-0341", "tasks": ["t1a"]}
+{"item_id": "CDB-0342", "level": 2, "payload": {"t2": {"query": [4371, 5421], "window": [0, 9821]}}, "seq_id": "Q-CDB-0342", "tasks": ["t2"]}
+{"item_id": "CDB-0343", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGCCTG", "GGGCTG", "GGCGTG", "GGCCGG"], "window": [0, 3336]}}, "seq_id": "Q-CDB-0343", "tasks": ["t6"]}
+{"item_id": "CDB-0344", "level": 1, "payload": {"t1a": {"a": [0, 1592], "b": [2592, 4184]}}, "seq_id": "Q-CDB-0344", "tasks": ["t1a"]}
+{"item_id": "CDB-0345", "level": 2, "payload": {"t2": {"query": [572, 1622], "window": [0, 5777]}}, "seq_id": "Q-CDB-0345", "tasks": ["t2"]}
+{"item_id": "CDB-0346", "level": 1, "payload": {"t1a": {"a": [0, 1028], "b": [2028, 3056]}}, "seq_id": "Q-CDB-0346", "tasks": ["t1a"]}
+{"item_id": "CDB-0347", "level": 3, "payload": {"t3": {"copy_A": [0, 1470], "copy_B": [2470, 3940], "observed": [4940, 6410]}}, "seq_id": "Q-CDB-0347", "tasks": ["t3"]}
+{"item_id": "CDB-0348", "level": 6, "payload": {"t6": {"candidate_motifs": ["AGG", "CGT", "CGG", "CTG"], "window": [0, 3095]}}, "seq_id": "Q-CDB-0348", "tasks": ["t6"]}
+{"item_id": "CDB-0349", "level": 1, "payload": {"t1a": {"a": [0, 1128], "b": [2128, 3256]}}, "seq_id": "Q-CDB-0349", "tasks": ["t1a"]}
+{"item_id": "CDB-0350", "level": 2, "payload": {"t2": {"query": [8534, 9581], "window": [0, 10316]}}, "seq_id": "Q-CDB-0350", "tasks": ["t2"]}
+{"item_id": "CDB-0351", "level": 3, "payload": {"t3": {"copy_A": [0, 1919], "copy_B": [2919, 4838], "observed": [5838, 7757]}}, "seq_id": "Q-CDB-0351", "tasks": ["t3"]}
+{"item_id": "CDB-0352", "level": 1, "payload": {"t1b": {"segments": [[0, 1180], [2180, 3342], [4342, 5522], [6522, 7722], [8722, 9922], [10922, 12122], [13122, 14048], [15048, 16210]]}}, "seq_id": "Q-CDB-0352", "tasks": ["t1b"]}
+{"item_id": "CDB-0353", "level": 1, "payload": {"t1b": {"segments": [[0, 1162], [2162, 3137], [4137, 5112], [6112, 7009], [8009, 8864], [9864, 11026], [12026, 12881], [13881, 14742]]}}, "seq_id": "Q-CDB-0353", "tasks": ["t1b"]}
+{"item_id": "CDB-0354", "level": 2, "payload": {"t2": {"query": [5804, 6844], "window": [0, 8900]}}, "seq_id": "Q-CDB-0354", "tasks": ["t2"]}
+{"item_id": "CDB-0355", "level": 2, "payload": {"t2": {"query": [5448, 6490], "window": [0, 8306]}}, "seq_id": "Q-CDB-0355", "tasks": ["t2"]}
+{"item_id": "CDB-0356", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0356", "tasks": ["t5"]}
+{"item_id": "CDB-0357", "level": 2, "payload": {"t2": {"query": [5269, 6203], "window": [0, 8302]}}, "seq_id": "Q-CDB-0357", "tasks": ["t2"]}
+{"item_id": "CDB-0358", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0358", "tasks": ["t5"]}
+{"item_id": "CDB-0359", "level": 6, "payload": {"t6": {"candidate_motifs": ["ATG", "CGG", "CTG", "CTT"], "window": [0, 3165]}}, "seq_id": "Q-CDB-0359", "tasks": ["t6"]}
+{"item_id": "CDB-0360", "level": 3, "payload": {"t3": {"copy_A": [0, 1654], "copy_B": [2654, 4308], "observed": [5308, 6962]}}, "seq_id": "Q-CDB-0360", "tasks": ["t3"]}
+{"item_id": "CDB-0361", "level": 2, "payload": {"t2": {"query": [3866, 4911], "window": [0, 9635]}}, "seq_id": "Q-CDB-0361", "tasks": ["t2"]}
+{"item_id": "CDB-0362", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0362", "tasks": ["t5"]}
+{"item_id": "CDB-0363", "level": 1, "payload": {"t1a": {"a": [0, 1458], "b": [2458, 3916]}}, "seq_id": "Q-CDB-0363", "tasks": ["t1a"]}
+{"item_id": "CDB-0364", "level": 2, "payload": {"t2": {"query": [5889, 6939], "window": [0, 13430]}}, "seq_id": "Q-CDB-0364", "tasks": ["t2"]}
+{"item_id": "CDB-0365", "level": 3, "payload": {"t3": {"copy_A": [0, 1495], "copy_B": [2495, 3990], "observed": [4990, 6485]}}, "seq_id": "Q-CDB-0365", "tasks": ["t3"]}
+{"item_id": "CDB-0366", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0366", "tasks": ["t5"]}
+{"item_id": "CDB-0367", "level": 6, "payload": {"t6": {"candidate_motifs": ["AAAAG", "AAAAC", "AACAG", "ATAAG"], "window": [0, 3283]}}, "seq_id": "Q-CDB-0367", "tasks": ["t6"]}
+{"item_id": "CDB-0368", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGTGGTGGATGGGGGCAGCCTCAT", "GGTGGAGGCTGGGGGCAGCCTCAT", "GGTGGTGGCTGGGGGCAGCCTCAT", "GGTGGTGGCTGGGGGCCGCCTCAT"], "window": [0, 4534]}}, "seq_id": "Q-CDB-0368", "tasks": ["t6"]}
+{"item_id": "CDB-0369", "level": 1, "payload": {"t1b": {"segments": [[0, 928], [1928, 2822], [3822, 4737], [5737, 6652], [7652, 8774], [9774, 10668], [11668, 12807], [13807, 14946]]}}, "seq_id": "Q-CDB-0369", "tasks": ["t1b"]}
+{"item_id": "CDB-0370", "level": 3, "payload": {"t3": {"copy_A": [0, 1470], "copy_B": [2470, 3940], "observed": [4940, 6410]}}, "seq_id": "Q-CDB-0370", "tasks": ["t3"]}
+{"item_id": "CDB-0371", "level": 3, "payload": {"t3": {"copy_A": [0, 2298], "copy_B": [3298, 5596], "observed": [6596, 8894]}}, "seq_id": "Q-CDB-0371", "tasks": ["t3"]}
+{"item_id": "CDB-0372", "level": 1, "payload": {"t1b": {"segments": [[0, 751], [1751, 2508], [3508, 4373], [5373, 6573], [7573, 8438], [9438, 10189], [11189, 12389], [13389, 14589]]}}, "seq_id": "Q-CDB-0372", "tasks": ["t1b"]}
+{"item_id": "CDB-0373", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0373", "tasks": ["t5"]}
+{"item_id": "CDB-0374", "level": 1, "payload": {"t1b": {"segments": [[0, 751], [1751, 2502], [3502, 4702], [5702, 6902], [7902, 9102], [10102, 10859], [11859, 13059], [14059, 15259]]}}, "seq_id": "Q-CDB-0374", "tasks": ["t1b"]}
+{"item_id": "CDB-0375", "level": 3, "payload": {"t3": {"copy_A": [0, 2635], "copy_B": [3635, 6270], "observed": [7270, 9905]}}, "seq_id": "Q-CDB-0375", "tasks": ["t3"]}
+{"item_id": "CDB-0376", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0376", "tasks": ["t5"]}
+{"item_id": "CDB-0377", "level": 1, "payload": {"t1a": {"a": [0, 1696], "b": [2696, 4392]}}, "seq_id": "Q-CDB-0377", "tasks": ["t1a"]}
+{"item_id": "CDB-0378", "level": 1, "payload": {"t1b": {"segments": [[0, 971], [1971, 2786], [3786, 4601], [5601, 6352], [7352, 8109], [9109, 9934], [10934, 11905], [12905, 13656]]}}, "seq_id": "Q-CDB-0378", "tasks": ["t1b"]}
+{"item_id": "CDB-0379", "level": 3, "payload": {"t3": {"copy_A": [0, 1863], "copy_B": [2863, 4726], "observed": [5726, 7589]}}, "seq_id": "Q-CDB-0379", "tasks": ["t3"]}
+{"item_id": "CDB-0380", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0380", "tasks": ["t5"]}
+{"item_id": "CDB-0381", "level": 2, "payload": {"t2": {"query": [899, 1948], "window": [0, 12535]}}, "seq_id": "Q-CDB-0381", "tasks": ["t2"]}
+{"item_id": "CDB-0382", "level": 1, "payload": {"t1a": {"a": [0, 1058], "b": [2058, 3116]}}, "seq_id": "Q-CDB-0382", "tasks": ["t1a"]}
+{"item_id": "CDB-0383", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0383", "tasks": ["t5"]}
+{"item_id": "CDB-0384", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0384", "tasks": ["t5"]}
+{"item_id": "CDB-0385", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAT", "CCG", "CAA", "CAG"], "window": [0, 3082]}}, "seq_id": "Q-CDB-0385", "tasks": ["t6"]}
+{"item_id": "CDB-0386", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0386", "tasks": ["t5"]}
+{"item_id": "CDB-0387", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3400], [4400, 5600], [6600, 7800], [8800, 10000], [11000, 12200], [13200, 14400], [15400, 16600]]}}, "seq_id": "Q-CDB-0387", "tasks": ["t1b"]}
+{"item_id": "CDB-0388", "level": 1, "payload": {"t1b": {"segments": [[0, 773], [1773, 2934], [3934, 4707], [5707, 6857], [7857, 9018], [10018, 11218], [12218, 13057], [14057, 15207]]}}, "seq_id": "Q-CDB-0388", "tasks": ["t1b"]}
+{"item_id": "CDB-0389", "level": 1, "payload": {"t1a": {"a": [0, 1350], "b": [2350, 3700]}}, "seq_id": "Q-CDB-0389", "tasks": ["t1a"]}
+{"item_id": "CDB-0390", "level": 2, "payload": {"t2": {"query": [2229, 3134], "window": [0, 7146]}}, "seq_id": "Q-CDB-0390", "tasks": ["t2"]}
+{"item_id": "CDB-0391", "level": 3, "payload": {"t3": {"copy_A": [0, 1707], "copy_B": [2707, 4414], "observed": [5414, 7121]}}, "seq_id": "Q-CDB-0391", "tasks": ["t3"]}
+{"item_id": "CDB-0392", "level": 1, "payload": {"t1a": {"a": [0, 1257], "b": [2257, 3514]}}, "seq_id": "Q-CDB-0392", "tasks": ["t1a"]}
+{"item_id": "CDB-0393", "level": 3, "payload": {"t3": {"copy_A": [0, 1530], "copy_B": [2530, 4060], "observed": [5060, 6590]}}, "seq_id": "Q-CDB-0393", "tasks": ["t3"]}
+{"item_id": "CDB-0394", "level": 6, "payload": {"t6": {"candidate_motifs": ["GAGG", "CAGT", "CAGG", "CACG"], "window": [0, 3302]}}, "seq_id": "Q-CDB-0394", "tasks": ["t6"]}
+{"item_id": "CDB-0395", "level": 3, "payload": {"t3": {"copy_A": [0, 1499], "copy_B": [2499, 3998], "observed": [4998, 6497]}}, "seq_id": "Q-CDB-0395", "tasks": ["t3"]}
+{"item_id": "CDB-0396", "level": 1, "payload": {"t1a": {"a": [0, 1194], "b": [2194, 3388]}}, "seq_id": "Q-CDB-0396", "tasks": ["t1a"]}
+{"item_id": "CDB-0397", "level": 3, "payload": {"t3": {"copy_A": [0, 1922], "copy_B": [2922, 4844], "observed": [5844, 7766]}}, "seq_id": "Q-CDB-0397", "tasks": ["t3"]}
+{"item_id": "CDB-0398", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3110], [4110, 4999], [5999, 6888], [7888, 8811], [9811, 11011], [12011, 13211], [14211, 15121]]}}, "seq_id": "Q-CDB-0398", "tasks": ["t1b"]}
+{"item_id": "CDB-0399", "level": 3, "payload": {"t3": {"copy_A": [0, 1463], "copy_B": [2463, 3926], "observed": [4926, 6389]}}, "seq_id": "Q-CDB-0399", "tasks": ["t3"]}
+{"item_id": "CDB-0400", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3347], [4347, 5486], [6486, 7412], [8412, 9534], [10534, 11681], [12681, 13820], [14820, 15746]]}}, "seq_id": "Q-CDB-0400", "tasks": ["t1b"]}
+{"item_id": "CDB-0401", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0401", "tasks": ["t5"]}
+{"item_id": "CDB-0402", "level": 3, "payload": {"t3": {"copy_A": [0, 1543], "copy_B": [2543, 4086], "observed": [5086, 6629]}}, "seq_id": "Q-CDB-0402", "tasks": ["t3"]}
+{"item_id": "CDB-0403", "level": 3, "payload": {"t3": {"copy_A": [0, 1754], "copy_B": [2754, 4508], "observed": [5508, 7262]}}, "seq_id": "Q-CDB-0403", "tasks": ["t3"]}
+{"item_id": "CDB-0404", "level": 3, "payload": {"t3": {"copy_A": [0, 1793], "copy_B": [2793, 4586], "observed": [5586, 7379]}}, "seq_id": "Q-CDB-0404", "tasks": ["t3"]}
+{"item_id": "CDB-0405", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0405", "tasks": ["t5"]}
+{"item_id": "CDB-0406", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0406", "tasks": ["t1a"]}
+{"item_id": "CDB-0407", "level": 3, "payload": {"t3": {"copy_A": [0, 1763], "copy_B": [2763, 4526], "observed": [5526, 7289]}}, "seq_id": "Q-CDB-0407", "tasks": ["t3"]}
+{"item_id": "CDB-0408", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGCCCC", "GGCCTC", "GGCCGC", "AGCCCC"], "window": [0, 3174]}}, "seq_id": "Q-CDB-0408", "tasks": ["t6"]}
+{"item_id": "CDB-0409", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0409", "tasks": ["t5"]}
+{"item_id": "CDB-0410", "level": 3, "payload": {"t3": {"copy_A": [0, 1853], "copy_B": [2853, 4706], "observed": [5706, 7559]}}, "seq_id": "Q-CDB-0410", "tasks": ["t3"]}
+{"item_id": "CDB-0411", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGC", "TGC", "GAC", "GGG"], "window": [0, 3146]}}, "seq_id": "Q-CDB-0411", "tasks": ["t6"]}
+{"item_id": "CDB-0412", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0412", "tasks": ["t5"]}
+{"item_id": "CDB-0413", "level": 2, "payload": {"t2": {"query": [607, 1648], "window": [0, 12083]}}, "seq_id": "Q-CDB-0413", "tasks": ["t2"]}
+{"item_id": "CDB-0414", "level": 6, "payload": {"t6": {"candidate_motifs": ["GTG", "CCG", "CTG", "ATG"], "window": [0, 3166]}}, "seq_id": "Q-CDB-0414", "tasks": ["t6"]}
+{"item_id": "CDB-0415", "level": 1, "payload": {"t1b": {"segments": [[0, 865], [1865, 3065], [4065, 4931], [5931, 6796], [7796, 8996], [9996, 11196], [12196, 13396], [14396, 15596]]}}, "seq_id": "Q-CDB-0415", "tasks": ["t1b"]}
+{"item_id": "CDB-0416", "level": 2, "payload": {"t2": {"query": [832, 1882], "window": [0, 10708]}}, "seq_id": "Q-CDB-0416", "tasks": ["t2"]}
+{"item_id": "CDB-0417", "level": 3, "payload": {"t3": {"copy_A": [0, 1847], "copy_B": [2847, 4694], "observed": [5694, 7541]}}, "seq_id": "Q-CDB-0417", "tasks": ["t3"]}
+{"item_id": "CDB-0418", "level": 3, "payload": {"t3": {"copy_A": [0, 1575], "copy_B": [2575, 4150], "observed": [5150, 6725]}}, "seq_id": "Q-CDB-0418", "tasks": ["t3"]}
+{"item_id": "CDB-0419", "level": 3, "payload": {"t3": {"copy_A": [0, 1799], "copy_B": [2799, 4598], "observed": [5598, 7397]}}, "seq_id": "Q-CDB-0419", "tasks": ["t3"]}
+{"item_id": "CDB-0420", "level": 3, "payload": {"t3": {"copy_A": [0, 1454], "copy_B": [2454, 3908], "observed": [4908, 6362]}}, "seq_id": "Q-CDB-0420", "tasks": ["t3"]}
+{"item_id": "CDB-0421", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0421", "tasks": ["t5"]}
+{"item_id": "CDB-0422", "level": 3, "payload": {"t3": {"copy_A": [0, 1523], "copy_B": [2523, 4046], "observed": [5046, 6569]}}, "seq_id": "Q-CDB-0422", "tasks": ["t3"]}
+{"item_id": "CDB-0423", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0423", "tasks": ["t1a"]}
+{"item_id": "CDB-0424", "level": 3, "payload": {"t3": {"copy_A": [0, 1517], "copy_B": [2517, 4034], "observed": [5034, 6551]}}, "seq_id": "Q-CDB-0424", "tasks": ["t3"]}
+{"item_id": "CDB-0425", "level": 1, "payload": {"t1b": {"segments": [[0, 940], [1940, 2801], [3801, 4616], [5616, 6556], [7556, 8371], [9371, 10232], [11232, 12057], [13057, 13918]]}}, "seq_id": "Q-CDB-0425", "tasks": ["t1b"]}
+{"item_id": "CDB-0426", "level": 2, "payload": {"t2": {"query": [4362, 5412], "window": [0, 6035]}}, "seq_id": "Q-CDB-0426", "tasks": ["t2"]}
+{"item_id": "CDB-0427", "level": 1, "payload": {"t1a": {"a": [0, 1812], "b": [2812, 4624]}}, "seq_id": "Q-CDB-0427", "tasks": ["t1a"]}
+{"item_id": "CDB-0428", "level": 3, "payload": {"t3": {"copy_A": [0, 1658], "copy_B": [2658, 4316], "observed": [5316, 6974]}}, "seq_id": "Q-CDB-0428", "tasks": ["t3"]}
+{"item_id": "CDB-0429", "level": 1, "payload": {"t1a": {"a": [0, 1944], "b": [2944, 4888]}}, "seq_id": "Q-CDB-0429", "tasks": ["t1a"]}
+{"item_id": "CDB-0430", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTT", "CTG", "TTG", "CTA"], "window": [0, 3064]}}, "seq_id": "Q-CDB-0430", "tasks": ["t6"]}
+{"item_id": "CDB-0431", "level": 2, "payload": {"t2": {"query": [5324, 6374], "window": [0, 8739]}}, "seq_id": "Q-CDB-0431", "tasks": ["t2"]}
+{"item_id": "CDB-0432", "level": 6, "payload": {"t6": {"candidate_motifs": ["GAA", "AAA", "CAA", "GGA"], "window": [0, 3240]}}, "seq_id": "Q-CDB-0432", "tasks": ["t6"]}
+{"item_id": "CDB-0433", "level": 3, "payload": {"t3": {"copy_A": [0, 2077], "copy_B": [3077, 5154], "observed": [6154, 8231]}}, "seq_id": "Q-CDB-0433", "tasks": ["t3"]}
+{"item_id": "CDB-0434", "level": 2, "payload": {"t2": {"query": [2599, 3649], "window": [0, 10695]}}, "seq_id": "Q-CDB-0434", "tasks": ["t2"]}
+{"item_id": "CDB-0435", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0435", "tasks": ["t1a"]}
+{"item_id": "CDB-0436", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0436", "tasks": ["t5"]}
+{"item_id": "CDB-0437", "level": 6, "payload": {"t6": {"candidate_motifs": ["CGG", "CAG", "AAG", "CAA"], "window": [0, 3136]}}, "seq_id": "Q-CDB-0437", "tasks": ["t6"]}
+{"item_id": "CDB-0438", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0438", "tasks": ["t5"]}
+{"item_id": "CDB-0439", "level": 3, "payload": {"t3": {"copy_A": [0, 3157], "copy_B": [4157, 7314], "observed": [8314, 11471]}}, "seq_id": "Q-CDB-0439", "tasks": ["t3"]}
+{"item_id": "CDB-0440", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTTCT", "GTTCT", "ATTCT", "ATTCG"], "window": [0, 3176]}}, "seq_id": "Q-CDB-0440", "tasks": ["t6"]}
+{"item_id": "CDB-0441", "level": 1, "payload": {"t1a": {"a": [0, 1216], "b": [2216, 3432]}}, "seq_id": "Q-CDB-0441", "tasks": ["t1a"]}
+{"item_id": "CDB-0442", "level": 1, "payload": {"t1a": {"a": [0, 910], "b": [1910, 2820]}}, "seq_id": "Q-CDB-0442", "tasks": ["t1a"]}
+{"item_id": "CDB-0443", "level": 6, "payload": {"t6": {"candidate_motifs": ["GACCTG", "CGCCTG", "GGCCGG", "GGCCTG"], "window": [0, 3194]}}, "seq_id": "Q-CDB-0443", "tasks": ["t6"]}
+{"item_id": "CDB-0444", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAGC", "CAGG", "GAGG", "CATG"], "window": [0, 3265]}}, "seq_id": "Q-CDB-0444", "tasks": ["t6"]}
+{"item_id": "CDB-0445", "level": 1, "payload": {"t1b": {"segments": [[0, 917], [1917, 2837], [3837, 4770], [5770, 6703], [7703, 8620], [9620, 10820], [11820, 12753], [13753, 14953]]}}, "seq_id": "Q-CDB-0445", "tasks": ["t1b"]}
+{"item_id": "CDB-0446", "level": 1, "payload": {"t1a": {"a": [0, 1323], "b": [2323, 3646]}}, "seq_id": "Q-CDB-0446", "tasks": ["t1a"]}
+{"item_id": "CDB-0447", "level": 1, "payload": {"t1a": {"a": [0, 1400], "b": [2400, 3800]}}, "seq_id": "Q-CDB-0447", "tasks": ["t1a"]}
+{"item_id": "CDB-0448", "level": 2, "payload": {"t2": {"query": [587, 1635], "window": [0, 10405]}}, "seq_id": "Q-CDB-0448", "tasks": ["t2"]}
+{"item_id": "CDB-0449", "level": 2, "payload": {"t2": {"query": [5185, 6085], "window": [0, 9922]}}, "seq_id": "Q-CDB-0449", "tasks": ["t2"]}
+{"item_id": "CDB-0450", "level": 2, "payload": {"t2": {"query": [690, 1735], "window": [0, 9816]}}, "seq_id": "Q-CDB-0450", "tasks": ["t2"]}
+{"item_id": "CDB-0451", "level": 2, "payload": {"t2": {"query": [7384, 8314], "window": [0, 10289]}}, "seq_id": "Q-CDB-0451", "tasks": ["t2"]}
+{"item_id": "CDB-0452", "level": 1, "payload": {"t1b": {"segments": [[0, 1123], [2123, 3246], [4246, 4919], [5919, 7046], [8046, 8719], [9719, 10658], [11658, 12425], [13425, 14552]]}}, "seq_id": "Q-CDB-0452", "tasks": ["t1b"]}
+{"item_id": "CDB-0453", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0453", "tasks": ["t1a"]}
+{"item_id": "CDB-0454", "level": 1, "payload": {"t1b": {"segments": [[0, 675], [1675, 2875], [3875, 4550], [5550, 6750], [7750, 8950], [9950, 11150], [12150, 13350], [14350, 15550]]}}, "seq_id": "Q-CDB-0454", "tasks": ["t1b"]}
+{"item_id": "CDB-0455", "level": 1, "payload": {"t1a": {"a": [0, 1480], "b": [2480, 3960]}}, "seq_id": "Q-CDB-0455", "tasks": ["t1a"]}
+{"item_id": "CDB-0456", "level": 2, "payload": {"t2": {"query": [1677, 2724], "window": [0, 10471]}}, "seq_id": "Q-CDB-0456", "tasks": ["t2"]}
+{"item_id": "CDB-0457", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0457", "tasks": ["t5"]}
+{"item_id": "CDB-0458", "level": 2, "payload": {"t2": {"query": [6598, 7522], "window": [0, 9602]}}, "seq_id": "Q-CDB-0458", "tasks": ["t2"]}
+{"item_id": "CDB-0459", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0459", "tasks": ["t5"]}
+{"item_id": "CDB-0460", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3094], [4094, 5294], [6294, 7494], [8494, 9388], [10388, 11588], [12588, 13482], [14482, 15682]]}}, "seq_id": "Q-CDB-0460", "tasks": ["t1b"]}
+{"item_id": "CDB-0461", "level": 1, "payload": {"t1b": {"segments": [[0, 943], [1943, 2851], [3851, 5051], [6051, 7251], [8251, 9451], [10451, 11359], [12359, 13268], [14268, 15211]]}}, "seq_id": "Q-CDB-0461", "tasks": ["t1b"]}
+{"item_id": "CDB-0462", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0462", "tasks": ["t5"]}
+{"item_id": "CDB-0463", "level": 6, "payload": {"t6": {"candidate_motifs": ["AATAA", "AGTAA", "AACAA", "ATTAA"], "window": [0, 3110]}}, "seq_id": "Q-CDB-0463", "tasks": ["t6"]}
+{"item_id": "CDB-0464", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTC", "TTG", "CTG", "CTT"], "window": [0, 3158]}}, "seq_id": "Q-CDB-0464", "tasks": ["t6"]}
+{"item_id": "CDB-0465", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0465", "tasks": ["t5"]}
+{"item_id": "CDB-0466", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0466", "tasks": ["t5"]}
+{"item_id": "CDB-0467", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAC", "CAT", "CAA", "CAG"], "window": [0, 3131]}}, "seq_id": "Q-CDB-0467", "tasks": ["t6"]}
+{"item_id": "CDB-0468", "level": 1, "payload": {"t1a": {"a": [0, 1395], "b": [2395, 3790]}}, "seq_id": "Q-CDB-0468", "tasks": ["t1a"]}
+{"item_id": "CDB-0469", "level": 3, "payload": {"t3": {"copy_A": [0, 2498], "copy_B": [3498, 5996], "observed": [6996, 9494]}}, "seq_id": "Q-CDB-0469", "tasks": ["t3"]}
+{"item_id": "CDB-0470", "level": 3, "payload": {"t3": {"copy_A": [0, 1819], "copy_B": [2819, 4638], "observed": [5638, 7457]}}, "seq_id": "Q-CDB-0470", "tasks": ["t3"]}
+{"item_id": "CDB-0471", "level": 3, "payload": {"t3": {"copy_A": [0, 2224], "copy_B": [3224, 5448], "observed": [6448, 8672]}}, "seq_id": "Q-CDB-0471", "tasks": ["t3"]}
+{"item_id": "CDB-0472", "level": 1, "payload": {"t1a": {"a": [0, 1018], "b": [2018, 3036]}}, "seq_id": "Q-CDB-0472", "tasks": ["t1a"]}
+{"item_id": "CDB-0473", "level": 1, "payload": {"t1b": {"segments": [[0, 933], [1933, 3133], [4133, 5066], [6066, 7266], [8266, 9466], [10466, 11666], [12666, 13866], [14866, 16066]]}}, "seq_id": "Q-CDB-0473", "tasks": ["t1b"]}
+{"item_id": "CDB-0474", "level": 2, "payload": {"t2": {"query": [5476, 6506], "window": [0, 7280]}}, "seq_id": "Q-CDB-0474", "tasks": ["t2"]}
+{"item_id": "CDB-0475", "level": 3, "payload": {"t3": {"copy_A": [0, 1727], "copy_B": [2727, 4454], "observed": [5454, 7181]}}, "seq_id": "Q-CDB-0475", "tasks": ["t3"]}
+{"item_id": "CDB-0476", "level": 3, "payload": {"t3": {"copy_A": [0, 3372], "copy_B": [4372, 7744], "observed": [8744, 12116]}}, "seq_id": "Q-CDB-0476", "tasks": ["t3"]}
+{"item_id": "CDB-0477", "level": 3, "payload": {"t3": {"copy_A": [0, 1952], "copy_B": [2952, 4904], "observed": [5904, 7856]}}, "seq_id": "Q-CDB-0477", "tasks": ["t3"]}
+{"item_id": "CDB-0478", "level": 3, "payload": {"t3": {"copy_A": [0, 1689], "copy_B": [2689, 4378], "observed": [5378, 7067]}}, "seq_id": "Q-CDB-0478", "tasks": ["t3"]}
+{"item_id": "CDB-0479", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0479", "tasks": ["t5"]}
+{"item_id": "CDB-0480", "level": 1, "payload": {"t1b": {"segments": [[0, 855], [1855, 2716], [3716, 4574], [5574, 6525], [7525, 8476], [9476, 10427], [11427, 12285], [13285, 14140]]}}, "seq_id": "Q-CDB-0480", "tasks": ["t1b"]}
+{"item_id": "CDB-0481", "level": 2, "payload": {"t2": {"query": [3711, 4760], "window": [0, 9512]}}, "seq_id": "Q-CDB-0481", "tasks": ["t2"]}
+{"item_id": "CDB-0482", "level": 1, "payload": {"t1a": {"a": [0, 1350], "b": [2350, 3700]}}, "seq_id": "Q-CDB-0482", "tasks": ["t1a"]}
+{"item_id": "CDB-0483", "level": 6, "payload": {"t6": {"candidate_motifs": ["AAG", "CAT", "CAG", "CCG"], "window": [0, 3121]}}, "seq_id": "Q-CDB-0483", "tasks": ["t6"]}
+{"item_id": "CDB-0484", "level": 1, "payload": {"t1b": {"segments": [[0, 1023], [2023, 3223], [4223, 5423], [6423, 7446], [8446, 9469], [10469, 11357], [12357, 13557], [14557, 15445]]}}, "seq_id": "Q-CDB-0484", "tasks": ["t1b"]}
+{"item_id": "CDB-0485", "level": 6, "payload": {"t6": {"candidate_motifs": ["GGA", "GAT", "GAA", "GCA"], "window": [0, 3157]}}, "seq_id": "Q-CDB-0485", "tasks": ["t6"]}
+{"item_id": "CDB-0486", "level": 3, "payload": {"t3": {"copy_A": [0, 1543], "copy_B": [2543, 4086], "observed": [5086, 6629]}}, "seq_id": "Q-CDB-0486", "tasks": ["t3"]}
+{"item_id": "CDB-0487", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0487", "tasks": ["t1a"]}
+{"item_id": "CDB-0488", "level": 3, "payload": {"t3": {"copy_A": [0, 1942], "copy_B": [2942, 4884], "observed": [5884, 7826]}}, "seq_id": "Q-CDB-0488", "tasks": ["t3"]}
+{"item_id": "CDB-0489", "level": 1, "payload": {"t1a": {"a": [0, 1900], "b": [2900, 4800]}}, "seq_id": "Q-CDB-0489", "tasks": ["t1a"]}
+{"item_id": "CDB-0490", "level": 2, "payload": {"t2": {"query": [2519, 3567], "window": [0, 6192]}}, "seq_id": "Q-CDB-0490", "tasks": ["t2"]}
+{"item_id": "CDB-0491", "level": 1, "payload": {"t1a": {"a": [0, 1696], "b": [2696, 4392]}}, "seq_id": "Q-CDB-0491", "tasks": ["t1a"]}
+{"item_id": "CDB-0492", "level": 1, "payload": {"t1a": {"a": [0, 1398], "b": [2398, 3796]}}, "seq_id": "Q-CDB-0492", "tasks": ["t1a"]}
+{"item_id": "CDB-0493", "level": 3, "payload": {"t3": {"copy_A": [0, 2026], "copy_B": [3026, 5052], "observed": [6052, 8078]}}, "seq_id": "Q-CDB-0493", "tasks": ["t3"]}
+{"item_id": "CDB-0494", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAA", "GAA", "GAT", "TAA"], "window": [0, 3185]}}, "seq_id": "Q-CDB-0494", "tasks": ["t6"]}
+{"item_id": "CDB-0495", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0495", "tasks": ["t5"]}
+{"item_id": "CDB-0496", "level": 1, "payload": {"t1b": {"segments": [[0, 898], [1898, 3098], [4098, 4994], [5994, 6890], [7890, 9090], [10090, 11290], [12290, 13188], [14188, 15084]]}}, "seq_id": "Q-CDB-0496", "tasks": ["t1b"]}
+{"item_id": "CDB-0497", "level": 3, "payload": {"t3": {"copy_A": [0, 1900], "copy_B": [2900, 4800], "observed": [5800, 7700]}}, "seq_id": "Q-CDB-0497", "tasks": ["t3"]}
+{"item_id": "CDB-0498", "level": 2, "payload": {"t2": {"query": [10588, 11623], "window": [0, 13574]}}, "seq_id": "Q-CDB-0498", "tasks": ["t2"]}
+{"item_id": "CDB-0499", "level": 2, "payload": {"t2": {"query": [739, 1776], "window": [0, 7174]}}, "seq_id": "Q-CDB-0499", "tasks": ["t2"]}
+{"item_id": "CDB-0500", "level": 2, "payload": {"t2": {"query": [7437, 8487], "window": [0, 12796]}}, "seq_id": "Q-CDB-0500", "tasks": ["t2"]}
+{"item_id": "CDB-0501", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0501", "tasks": ["t5"]}
+{"item_id": "CDB-0502", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0502", "tasks": ["t5"]}
+{"item_id": "CDB-0503", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0503", "tasks": ["t5"]}
+{"item_id": "CDB-0504", "level": 6, "payload": {"t6": {"candidate_motifs": ["ATG", "CTC", "CGG", "CTG"], "window": [0, 3240]}}, "seq_id": "Q-CDB-0504", "tasks": ["t6"]}
+{"item_id": "CDB-0505", "level": 1, "payload": {"t1a": {"a": [0, 1275], "b": [2275, 3550]}}, "seq_id": "Q-CDB-0505", "tasks": ["t1a"]}
+{"item_id": "CDB-0506", "level": 2, "payload": {"t2": {"query": [2054, 2971], "window": [0, 8152]}}, "seq_id": "Q-CDB-0506", "tasks": ["t2"]}
+{"item_id": "CDB-0507", "level": 2, "payload": {"t2": {"query": [740, 1788], "window": [0, 9161]}}, "seq_id": "Q-CDB-0507", "tasks": ["t2"]}
+{"item_id": "CDB-0508", "level": 6, "payload": {"t6": {"candidate_motifs": ["CTG", "CTA", "CCG", "GTG"], "window": [0, 3118]}}, "seq_id": "Q-CDB-0508", "tasks": ["t6"]}
+{"item_id": "CDB-0509", "level": 1, "payload": {"t1a": {"a": [0, 1307], "b": [2307, 3614]}}, "seq_id": "Q-CDB-0509", "tasks": ["t1a"]}
+{"item_id": "CDB-0510", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0510", "tasks": ["t1a"]}
+{"item_id": "CDB-0511", "level": 2, "payload": {"t2": {"query": [9049, 10060], "window": [0, 10674]}}, "seq_id": "Q-CDB-0511", "tasks": ["t2"]}
+{"item_id": "CDB-0512", "level": 1, "payload": {"t1a": {"a": [0, 982], "b": [1982, 2964]}}, "seq_id": "Q-CDB-0512", "tasks": ["t1a"]}
+{"item_id": "CDB-0513", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 2954], [3954, 4708], [5708, 6908], [7908, 9108], [10108, 10862], [11862, 13062], [14062, 15262]]}}, "seq_id": "Q-CDB-0513", "tasks": ["t1b"]}
+{"item_id": "CDB-0514", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0514", "tasks": ["t5"]}
+{"item_id": "CDB-0515", "level": 3, "payload": {"t3": {"copy_A": [0, 1585], "copy_B": [2585, 4170], "observed": [5170, 6755]}}, "seq_id": "Q-CDB-0515", "tasks": ["t3"]}
+{"item_id": "CDB-0516", "level": 2, "payload": {"t2": {"query": [2327, 3249], "window": [0, 7031]}}, "seq_id": "Q-CDB-0516", "tasks": ["t2"]}
+{"item_id": "CDB-0517", "level": 6, "payload": {"t6": {"candidate_motifs": ["GAA", "GTA", "TAA", "CAA"], "window": [0, 3126]}}, "seq_id": "Q-CDB-0517", "tasks": ["t6"]}
+{"item_id": "CDB-0518", "level": 1, "payload": {"t1a": {"a": [0, 1023], "b": [2023, 3046]}}, "seq_id": "Q-CDB-0518", "tasks": ["t1a"]}
+{"item_id": "CDB-0519", "level": 1, "payload": {"t1a": {"a": [0, 1009], "b": [2009, 3018]}}, "seq_id": "Q-CDB-0519", "tasks": ["t1a"]}
+{"item_id": "CDB-0520", "level": 1, "payload": {"t1a": {"a": [0, 1359], "b": [2359, 3718]}}, "seq_id": "Q-CDB-0520", "tasks": ["t1a"]}
+{"item_id": "CDB-0521", "level": 3, "payload": {"t3": {"copy_A": [0, 1538], "copy_B": [2538, 4076], "observed": [5076, 6614]}}, "seq_id": "Q-CDB-0521", "tasks": ["t3"]}
+{"item_id": "CDB-0522", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3227], [4227, 5427], [6427, 7326], [8326, 9342], [10342, 11241], [12241, 13257], [14257, 15284]]}}, "seq_id": "Q-CDB-0522", "tasks": ["t1b"]}
+{"item_id": "CDB-0523", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0523", "tasks": ["t5"]}
+{"item_id": "CDB-0524", "level": 2, "payload": {"t2": {"query": [4719, 5661], "window": [0, 7954]}}, "seq_id": "Q-CDB-0524", "tasks": ["t2"]}
+{"item_id": "CDB-0525", "level": 2, "payload": {"t2": {"query": [6608, 7514], "window": [0, 8184]}}, "seq_id": "Q-CDB-0525", "tasks": ["t2"]}
+{"item_id": "CDB-0526", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0526", "tasks": ["t5"]}
+{"item_id": "CDB-0527", "level": 1, "payload": {"t1b": {"segments": [[0, 1198], [2198, 3027], [4027, 4971], [5971, 6915], [7915, 8744], [9744, 10582], [11582, 12780], [13780, 14980]]}}, "seq_id": "Q-CDB-0527", "tasks": ["t1b"]}
+{"item_id": "CDB-0528", "level": 1, "payload": {"t1b": {"segments": [[0, 1200], [2200, 3400], [4400, 5600], [6600, 7351], [8351, 9551], [10551, 11308], [12308, 13508], [14508, 15259]]}}, "seq_id": "Q-CDB-0528", "tasks": ["t1b"]}
+{"item_id": "CDB-0529", "level": 1, "payload": {"t1a": {"a": [0, 1593], "b": [2593, 4186]}}, "seq_id": "Q-CDB-0529", "tasks": ["t1a"]}
+{"item_id": "CDB-0530", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0530", "tasks": ["t5"]}
+{"item_id": "CDB-0531", "level": 2, "payload": {"t2": {"query": [5069, 6119], "window": [0, 8542]}}, "seq_id": "Q-CDB-0531", "tasks": ["t2"]}
+{"item_id": "CDB-0532", "level": 6, "payload": {"t6": {"candidate_motifs": ["GTG", "CCG", "CTA", "CTG"], "window": [0, 3111]}}, "seq_id": "Q-CDB-0532", "tasks": ["t6"]}
+{"item_id": "CDB-0533", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0533", "tasks": ["t5"]}
+{"item_id": "CDB-0534", "level": 1, "payload": {"t1b": {"segments": [[0, 988], [1988, 2976], [3976, 4964], [5964, 6976], [7976, 9176], [10176, 11376], [12376, 13576], [14576, 15776]]}}, "seq_id": "Q-CDB-0534", "tasks": ["t1b"]}
+{"item_id": "CDB-0535", "level": 1, "payload": {"t1b": {"segments": [[0, 919], [1919, 2946], [3946, 4865], [5865, 6881], [7881, 8948], [9948, 10847], [11847, 12746], [13746, 14762]]}}, "seq_id": "Q-CDB-0535", "tasks": ["t1b"]}
+{"item_id": "CDB-0536", "level": 3, "payload": {"t3": {"copy_A": [0, 1371], "copy_B": [2371, 3742], "observed": [4742, 6113]}}, "seq_id": "Q-CDB-0536", "tasks": ["t3"]}
+{"item_id": "CDB-0537", "level": 1, "payload": {"t1b": {"segments": [[0, 933], [1933, 3133], [4133, 5073], [6073, 7273], [8273, 9472], [10472, 11672], [12672, 13612], [14612, 15811]]}}, "seq_id": "Q-CDB-0537", "tasks": ["t1b"]}
+{"item_id": "CDB-0538", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0538", "tasks": ["t5"]}
+{"item_id": "CDB-0539", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0539", "tasks": ["t5"]}
+{"item_id": "CDB-0540", "level": 1, "payload": {"t1a": {"a": [0, 1656], "b": [2656, 4312]}}, "seq_id": "Q-CDB-0540", "tasks": ["t1a"]}
+{"item_id": "CDB-0541", "level": 3, "payload": {"t3": {"copy_A": [0, 2582], "copy_B": [3582, 6164], "observed": [7164, 9746]}}, "seq_id": "Q-CDB-0541", "tasks": ["t3"]}
+{"item_id": "CDB-0542", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0542", "tasks": ["t5"]}
+{"item_id": "CDB-0543", "level": 3, "payload": {"t3": {"copy_A": [0, 2235], "copy_B": [3235, 5470], "observed": [6470, 8705]}}, "seq_id": "Q-CDB-0543", "tasks": ["t3"]}
+{"item_id": "CDB-0544", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAGG", "CATG", "CAAG", "CAGT"], "window": [0, 3328]}}, "seq_id": "Q-CDB-0544", "tasks": ["t6"]}
+{"item_id": "CDB-0545", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0545", "tasks": ["t5"]}
+{"item_id": "CDB-0546", "level": 1, "payload": {"t1a": {"a": [0, 909], "b": [1909, 2818]}}, "seq_id": "Q-CDB-0546", "tasks": ["t1a"]}
+{"item_id": "CDB-0547", "level": 1, "payload": {"t1a": {"a": [0, 1900], "b": [2900, 4800]}}, "seq_id": "Q-CDB-0547", "tasks": ["t1a"]}
+{"item_id": "CDB-0548", "level": 2, "payload": {"t2": {"query": [2584, 3633], "window": [0, 10122]}}, "seq_id": "Q-CDB-0548", "tasks": ["t2"]}
+{"item_id": "CDB-0549", "level": 2, "payload": {"t2": {"query": [7176, 8226], "window": [0, 8990]}}, "seq_id": "Q-CDB-0549", "tasks": ["t2"]}
+{"item_id": "CDB-0550", "level": 6, "payload": {"t6": {"candidate_motifs": ["CAG", "AAG", "CCG", "CAA"], "window": [0, 3162]}}, "seq_id": "Q-CDB-0550", "tasks": ["t6"]}
+{"item_id": "CDB-0551", "level": 6, "payload": {"t6": {"candidate_motifs": ["AATAC", "AATAG", "AATAA", "GATAA"], "window": [0, 3534]}}, "seq_id": "Q-CDB-0551", "tasks": ["t6"]}
+{"item_id": "CDB-0552", "level": 6, "payload": {"t6": {"candidate_motifs": ["GTC", "GGG", "TGC", "GGC"], "window": [0, 3079]}}, "seq_id": "Q-CDB-0552", "tasks": ["t6"]}
+{"item_id": "CDB-0553", "level": 2, "payload": {"t2": {"query": [5422, 6468], "window": [0, 10026]}}, "seq_id": "Q-CDB-0553", "tasks": ["t2"]}
+{"item_id": "CDB-0554", "level": 5, "payload": {"t5": {"candidates": [[5000, 9000], [10000, 14000], [15000, 19000], [20000, 24000], [25000, 29000], [30000, 34000], [35000, 39000], [40000, 44000]], "child": [0, 4000]}}, "seq_id": "Q-CDB-0554", "tasks": ["t5"]}
+{"item_id": "CDB-0555", "level": 1, "payload": {"t1a": {"a": [0, 928], "b": [1928, 2856]}}, "seq_id": "Q-CDB-0555", "tasks": ["t1a"]}

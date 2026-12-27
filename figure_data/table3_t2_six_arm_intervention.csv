@@ -1,0 +1,9 @@
+Arm,Coordinate source and downstream PSV caller across all 100 GRCh38-derived T2 windows,Exact bounds,Mean err. (bp),PSV F1 (± 2 bp),PSV F1 (0 bp),Exact FP,Exact FN
+A,True simulated copy intervals + global Needleman–Wunsch (NW) PSV caller,100.0%,0.00,0.9607,0.9602,159,159
+B,Semi-global alignment intervals + global NW PSV caller,81.0%,0.04,0.9602,0.9598,161,161
+C1,GPT-6.3-Astra raw JSON intervals + Astra directly generated JSON PSV calls,16.0%,2.57,0.8333,0.6890,"1,239","1,246"
+C2,GPT-6.3-Astra raw JSON intervals + direct coordinate-frame slice (no secondary NW),16.0%,2.57,0.2720,0.2420,"3,032","3,032"
+C3,GPT-6.3-Astra raw JSON intervals + secondary global NW caller (no boundary edit),16.0%,2.57,0.9540,0.9535,186,186
+D,Astra intervals + ± 30-bp local semi-global boundary refinement + global NW,78.0%,0.52,0.9602,0.9598,161,161
+E0,Synthetic +1 to +40 bp non-query shift + direct coordinate-frame slice (no NW),0.0%,0.76–30.5,0.122–0.105,0.056–0.066,"3,776–3,735","3,770–3,729"
+E1,Synthetic +1 to +40 bp non-query shift + secondary global NW caller,0.0%,0.76–30.5,0.959–0.876,0.959–0.875,166–495,166–504

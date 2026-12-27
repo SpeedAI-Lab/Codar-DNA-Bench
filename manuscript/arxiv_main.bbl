@@ -1,0 +1,207 @@
+\begin{thebibliography}{33}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
+
+\bibitem[{Benjamini and Hochberg(1995)}]{benjamini1995fdr}
+Benjamini Y, Hochberg Y (1995) Controlling the false discovery rate: a
+  practical and powerful approach to multiple testing. Journal of the Royal
+  Statistical Society: Series B (Methodological) 57(1):289--300.
+  \doi{10.1111/j.2517-6161.1995.tb02031.x}
+
+\bibitem[{Benson(1999)}]{benson1999trf}
+Benson G (1999) Tandem repeats finder: a program to analyze {DNA} sequences.
+  Nucleic Acids Research 27(2):573--580. \doi{10.1093/nar/27.2.573}
+
+\bibitem[{Brixi et~al.(2026)Brixi, Durrant, Ku, Poli, Brockman, Chang,
+  Gonzalez, King, Li, Merchant et~al.}]{brixi2026evo2}
+Brixi G, Durrant MG, Ku J, et~al (2026) Genome modelling and design across all
+  domains of life with {Evo 2}. Nature 652(8112):1349--1361.
+  \doi{10.1038/s41586-026-10176-5}
+
+\bibitem[{Byrska-Bishop et~al.(2022)Byrska-Bishop, Evani, Zhao, Basile, Abel,
+  Regier, Corvelo, Clarke, Musunuri, Nagulapalli
+  et~al.}]{byrskabishop20221000g}
+Byrska-Bishop M, Evani US, Zhao X, et~al (2022) High-coverage whole-genome
+  sequencing of the expanded 1000 {Genomes Project} cohort including 602 trios.
+  Cell 185:3426--3440. \doi{10.1016/j.cell.2022.08.004}
+
+\bibitem[{Carvalho and Lupski(2016)}]{carvalho2016mechanisms}
+Carvalho CMB, Lupski JR (2016) Mechanisms underlying structural variant
+  formation in genomic disorders. Nature Reviews Genetics 17:224--238.
+  \doi{10.1038/nrg.2015.25}
+
+\bibitem[{Chen et~al.(2007)Chen, Cooper, Chuzhanova, F{\'e}rec, and
+  Patrinos}]{chen2007geneconversion}
+Chen JM, Cooper DN, Chuzhanova N, et~al (2007) Gene conversion: mechanisms,
+  evolution and human disease. Nature Reviews Genetics 8:762--775.
+  \doi{10.1038/nrg2193}
+
+\bibitem[{Cortese et~al.(2019)Cortese, Simone, Sullivan, Vandrovcova, Tariq,
+  Yau, Humphrey, Jaunmuktane, Sivakumar et~al.}]{cortese2019rfc1}
+Cortese A, Simone R, Sullivan R, et~al (2019) Biallelic expansion of an
+  intronic repeat in {RFC1} is a common cause of late-onset ataxia. Nature
+  Genetics 51(4):649--658. \doi{10.1038/s41588-019-0372-4}
+
+\bibitem[{Dalla-Torre et~al.(2025)Dalla-Torre, Gonzalez, Mendoza-Revilla,
+  Lopez~Carranza, Grzywaczewski, Oteri, Dallago, Trop, de~Almeida, Sirelkhatim
+  et~al.}]{dallatorre2025nt}
+Dalla-Torre H, Gonzalez L, Mendoza-Revilla J, et~al (2025) {Nucleotide
+  Transformer}: building and evaluating robust foundation models for human
+  genomics. Nature Methods 22:287--297. \doi{10.1038/s41592-024-02523-z}
+
+\bibitem[{Ebbert et~al.(2019)Ebbert, Jensen, Jansen-West, Sens, Reddy, Ridge,
+  Kauwe, Belzil, Pregent, Carrasquillo, Keene, Larson, Crane, Asmann,
+  Ertekin-Taner, Younkin, Ross, Rademakers, Petrucelli, and
+  Fryer}]{ebbert2019dark}
+Ebbert MTW, Jensen TD, Jansen-West K, et~al (2019) Systematic analysis of dark
+  and camouflaged genes reveals disease-relevant genes hiding in plain sight.
+  Genome Biology 20:97. \doi{10.1186/s13059-019-1707-2}
+
+\bibitem[{Efron and Tibshirani(1993)}]{efron1993bootstrap}
+Efron B, Tibshirani RJ (1993) An Introduction to the Bootstrap. Chapman \& Hall
+  / CRC, New York, NY
+
+\bibitem[{Gebru et~al.(2021)Gebru, Morgenstern, Vecchione, Vaughan, Wallach,
+  Daum{\'e}~III, and Crawford}]{gebru2021datasheets}
+Gebru T, Morgenstern J, Vecchione B, et~al (2021) Datasheets for datasets.
+  Communications of the ACM 64(12):86--92. \doi{10.1145/3458723}
+
+\bibitem[{{Genos Team} et~al.(2025){Genos Team}, Lin, Xie, Ye, Wang
+  et~al.}]{genosteam2026genos}
+{Genos Team}, Lin A, Xie B, et~al (2025) Genos: a human-centric genomic
+  foundation model. GigaScience 14:giaf132. \doi{10.1093/gigascience/giaf132}
+
+\bibitem[{Gre{\v{s}}ov{\'a} et~al.(2023)Gre{\v{s}}ov{\'a}, Martinek,
+  {\v{C}}ech{\'a}k, {\v{S}}ime{\v{c}}ek, and
+  Alexiou}]{gresova2023genomicbenchmarks}
+Gre{\v{s}}ov{\'a} K, Martinek V, {\v{C}}ech{\'a}k D, et~al (2023) Genomic
+  benchmarks: a collection of datasets for genomic sequence classification. BMC
+  Genomic Data 24:25. \doi{10.1186/s12863-023-01123-8}
+
+\bibitem[{Hall and Wilson(1991)}]{hall1991bootstrap}
+Hall P, Wilson SR (1991) Two guidelines for bootstrap hypothesis testing.
+  Biometrics 47(2):757--762. \doi{10.2307/2532163}
+
+\bibitem[{Hiatt et~al.(2025)Hiatt, Weisburd, Dolzhenko, Rubinetti, Avvaru,
+  VanNoy, Kurtas, Rehm, Quinlan, and Dashnow}]{hiatt2025strchive}
+Hiatt L, Weisburd B, Dolzhenko E, et~al (2025) {STRchive}: a dynamic resource
+  detailing population-level and locus-specific insights at tandem repeat
+  disease loci. Genome Medicine 17:29. \doi{10.1186/s13073-025-01454-4}
+
+\bibitem[{Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen}]{hu2022lora}
+Hu EJ, Shen Y, Wallis P, et~al (2022) {LoRA}: Low-rank adaptation of large
+  language models. In: International Conference on Learning Representations
+  (ICLR), \doi{10.48550/arXiv.2106.09685}
+
+\bibitem[{Lakich et~al.(1993)Lakich, Kazazian, Antonarakis, and
+  Gitschier}]{lakich1993inversions}
+Lakich D, Kazazian HH Jr., Antonarakis SE, et~al (1993) Inversions disrupting
+  the factor {VIII} gene are a common cause of severe haemophilia {A}. Nature
+  Genetics 5(3):236--241. \doi{10.1038/ng1193-236}
+
+\bibitem[{Laurent et~al.(2024)Laurent, Janizek, Ruzo, Hinks, Hammerling,
+  Narayanan, Ponnapati, White, and Rodriques}]{laurent2024labbench}
+Laurent JM, Janizek JD, Ruzo M, et~al (2024) {LAB-bench}: Measuring
+  capabilities of language models for biology research. arXiv preprint
+  {arXiv:2407.10362}. \doi{10.48550/arXiv.2407.10362}
+
+\bibitem[{Li and Stephens(2003)}]{li2003stephens}
+Li N, Stephens M (2003) Modeling linkage disequilibrium and identifying
+  recombination hotspots using single-nucleotide polymorphism data. Genetics
+  165(4):2213--2233. \doi{10.1093/genetics/165.4.2213}
+
+\bibitem[{Long et~al.(2026)Long, Hou, Feng, Su, Yang, Xie, and
+  Zhang}]{long2026genomeqa}
+Long W, Hou Y, Feng J, et~al (2026) {GenomeQA}: Benchmarking general large
+  language models for genome sequence understanding. In: Proceedings of the
+  64th Annual Meeting of the Association for Computational Linguistics (Volume
+  1: Long Papers), pp 35771--35792
+
+\bibitem[{Mandelker et~al.(2016)Mandelker, Schmidt, Ankala, McDonald~Gibson,
+  Bowser, Sharma, Duffy, Hegde, Santani, Lebo, and
+  Funke}]{mandelker2016homologous}
+Mandelker D, Schmidt RJ, Ankala A, et~al (2016) Navigating highly homologous
+  genes in a molecular diagnostic setting: a resource for clinical
+  next-generation sequencing. Genetics in Medicine 18:1282--1289.
+  \doi{10.1038/gim.2016.58}
+
+\bibitem[{Marin et~al.(2024)Marin, Teufel, Horlacher, Madsen, Pultz, Winther,
+  and Boomsma}]{marin2024bend}
+Marin FI, Teufel F, Horlacher M, et~al (2024) {BEND}: Benchmarking {DNA}
+  language models on biologically meaningful tasks. In: International
+  Conference on Learning Representations (ICLR), pp 15246--15281,
+  \doi{10.48550/arXiv.2311.12570}
+
+\bibitem[{Nguyen et~al.(2024)Nguyen, Poli, Durrant, Kang, Katrekar, Li, Bartie,
+  Thomas, King, Brixi et~al.}]{nguyen2024evo}
+Nguyen E, Poli M, Durrant MG, et~al (2024) Sequence modeling and design from
+  molecular to genome scale with {Evo}. Science 386(6723):eado9336.
+  \doi{10.1126/science.ado9336}
+
+\bibitem[{Nurk et~al.(2022)Nurk, Koren, Rhie, Rautiainen, Bzikadze, Mikheenko,
+  Vollger, Altemose, Uralsky, Gershman et~al.}]{nurk2022complete}
+Nurk S, Koren S, Rhie A, et~al (2022) The complete sequence of a human genome.
+  Science 376:44--53. \doi{10.1126/science.abj6987}
+
+\bibitem[{Patel et~al.(2024)Patel, Singhal, Wang, Pampari, Kasowski, and
+  Kundaje}]{patel2024darteval}
+Patel A, Singhal A, Wang A, et~al (2024) {DART-Eval}: A comprehensive {DNA}
+  language model evaluation benchmark on regulatory {DNA}. In: Advances in
+  Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks
+  Track, pp 62024--62061, \doi{10.48550/arXiv.2412.05430}
+
+\bibitem[{Salazar et~al.(2020)Salazar, Liang, Nguyen, and
+  Kirchhoff}]{salazar2020mlm}
+Salazar J, Liang D, Nguyen TQ, et~al (2020) Masked language model scoring. In:
+  Proceedings of the 58th Annual Meeting of the Association for Computational
+  Linguistics (ACL), pp 2699--2712, \doi{10.18653/v1/2020.acl-main.240}
+
+\bibitem[{Schiff et~al.(2024)Schiff, Kao, Gokaslan, Dao, Gu, and
+  Kuleshov}]{schiff2024caduceus}
+Schiff Y, Kao CH, Gokaslan A, et~al (2024) {Caduceus}: Bi-directional
+  equivariant long-range {DNA} sequence modeling. In: Proceedings of the 41st
+  International Conference on Machine Learning (ICML), pp 43632--43648,
+  \doi{10.48550/arXiv.2403.03234}
+
+\bibitem[{{\v{S}}o{\v{s}}i{\'c} and {\v{S}}iki{\'c}(2017)}]{sosic2017edlib}
+{\v{S}}o{\v{s}}i{\'c} M, {\v{S}}iki{\'c} M (2017) Edlib: a {C/C++} library for
+  fast, exact sequence alignment using edit distance. Bioinformatics
+  33(9):1394--1395. \doi{10.1093/bioinformatics/btw753}
+
+\bibitem[{Strachan and Read(2019)}]{strachan2019hmg}
+Strachan T, Read AP (2019) Human Molecular Genetics, 5th edn. Garland Science /
+  CRC Press, Boca Raton, FL
+
+\bibitem[{Vrzalov{\'a} et~al.(2011)Vrzalov{\'a}, Hrub{\'a}, S{\v
+  t}ahlov{\'a}~Hrabincov{\'a}, Vr{\'a}belov{\'a}, Votava, Kolou{\v s}kov{\'a},
+  and Fajkusov{\'a}}]{vrzalova2011chimeric}
+Vrzalov{\'a} Z, Hrub{\'a} Z, S{\v t}ahlov{\'a}~Hrabincov{\'a} E, et~al (2011)
+  Chimeric {CYP21A1P/CYP21A2} genes identified in {Czech} patients with
+  congenital adrenal hyperplasia. European Journal of Medical Genetics
+  54(2):112--117. \doi{10.1016/j.ejmg.2010.10.005}
+
+\bibitem[{Wagner et~al.(2022)Wagner, Olson, Harris, McDaniel, Cheng,
+  Fungtammasan, Hwang, Gupta, Wenger, Rowell, Khan, Farek, Zhu, Pisupati,
+  Mahmoud, Xiao, Yoo, Sahraeian, Miller, J{\"a}ger et~al.}]{wagner2022cmrg}
+Wagner J, Olson ND, Harris L, et~al (2022) Curated variation benchmarks for
+  challenging medically relevant autosomal genes. Nature Biotechnology
+  40:672--680. \doi{10.1038/s41587-021-01158-1}
+
+\bibitem[{Wu et~al.(2025)Wu, Li, Li, Fu, Feng, Ye, Xiong, and
+  Wang}]{wu2025generator}
+Wu W, Li Q, Li M, et~al (2025) {GENERator}: A long-context generative genomic
+  foundation model. arXiv preprint {arXiv:2502.07272}.
+  \doi{10.48550/arXiv.2502.07272}
+
+\bibitem[{Yrigollen et~al.(2012)Yrigollen, Durbin-Johnson, Gane, Nelson,
+  Hagerman, Hagerman, and Tassone}]{yrigollen2012agg}
+Yrigollen CM, Durbin-Johnson B, Gane L, et~al (2012) {AGG} interruptions within
+  the maternal {FMR1} gene reduce the risk of offspring with fragile {X}
+  syndrome. Genetics in Medicine 14:729--736. \doi{10.1038/gim.2012.34}
+
+\end{thebibliography}

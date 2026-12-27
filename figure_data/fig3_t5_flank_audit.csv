@@ -1,0 +1,7 @@
+method,fixed_t5_score,fixed_ends_pct,fixed_iou,var_t5_score,var_ends_pct,var_iou
+Length-only rule,39.12,81.33,0.978,13.63,0.0,0.144
+Cyclic DP,77.68,76.0,0.961,76.33,76.0,0.943
+Caduceus-PS (calib.),25.22,32.0,0.668,28.56,26.67,0.567
+Caduceus-PS (fixed),19.53,20.0,0.543,24.35,18.67,0.535
+Evo 2 7B (calib.),33.95,4.0,0.573,32.01,6.67,0.563
+Evo 2 40B (fixed),27.59,4.0,0.385,22.33,0.0,0.36

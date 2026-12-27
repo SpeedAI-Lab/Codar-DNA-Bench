@@ -1,0 +1,697 @@
+% !TeX program = pdflatex
+% pdfLaTeX + BibTeX.
+\let\standardbibstyle\bibliographystyle
+\renewcommand{\bibliographystyle}[1]{\standardbibstyle{codar-basic}}
+\documentclass[pdflatex,iicol,sn-basic]{sn-jnl}
+\usepackage{iftex}
+\ifTUTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage{mathptmx}\renewcommand{\ttdefault}{lmtt}
+\fi
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,pdflscape,etoolbox,xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{\usepackage{url}}
+\IfFileExists{enumitem.sty}{\usepackage{enumitem}\setlist[itemize]{leftmargin=1.25em,topsep=4pt,itemsep=2pt,parsep=0pt}}{}
+\definecolor{refblue}{HTML}{1C2865}
+\hypersetup{citecolor=refblue,urlcolor=refblue,linkcolor=refblue}
+\setcitestyle{round,aysep={,},citesep={;}}
+\setlength{\heavyrulewidth}{.7pt}\setlength{\lightrulewidth}{.4pt}
+\setlength{\aboverulesep}{.38ex}\setlength{\belowrulesep}{.48ex}
+\raggedbottom\urlstyle{same}
+\setlength\emergencystretch{3em}\tolerance=2000
+\renewcommand{\dbltopfraction}{.91}\renewcommand{\dblfloatpagefraction}{.79}\renewcommand{\textfraction}{.08}
+\setcounter{dbltopnumber}{3}\setlength\dblfloatsep{11pt}\setlength\dbltextfloatsep{13pt}
+\setlength\bibsep{3.2pt plus .5pt minus 1.2pt}
+\hypersetup{
+  pdftitle={Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome},
+  pdfauthor={Zhuoxiao Yang, Yifan Fu, Yuen Zeng, Wenhao Fang, Peilin Li, Junye Zhang, Zhangchi Feng, Yangyifei Luo, Yuanlong Yan, Richong Zhang, Jianxin Li},
+  pdfsubject={Bioinformatics and Genomics | Research Preprint},
+  pdfkeywords={DNA language models, Human genome, Paralogous sequences, Copy localization, Haplotype recombination, Tandem repeats, Sequence identifiability}
+}
+
+\newcommand{\lead}[1]{\par\addvspace{4pt}\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\Fig}[1]{Figure~\ref{f:#1}}
+\newcommand{\ValNItems}{555}
+\newcommand{\ValNGlobalLoci}{119}
+\newcommand{\ValNStratClusters}{182}
+\newcommand{\ValTrainRows}{14,141}
+\newcommand{\ValTrainTaskLocus}{4,903}
+\newcommand{\ValTrainGlobalIDs}{3,887}
+\newcommand{\ValTrainPhysLoci}{887}
+\newcommand{\ValTrainSDPhysLoci}{854}
+\newcommand{\ValTrainSynthHap}{3,000}
+\newcommand{\ValStrRealizedTrain}{33}
+\newcommand{\ValStrIntendedTrain}{34}
+\newcommand{\ValStrTest}{25}
+\newcommand{\ValStrReplace}{10}
+\newcommand{\ValPartBSevFive}{7}
+\newcommand{\ValOrigBUC}{17}
+\newcommand{\ValExpBUC}{43}
+\newcommand{\ValExpBUSD}{23}
+\newcommand{\ValExpBULoci}{26}
+\newcommand{\ValNoSeqBlindEq}{24.01}
+\newcommand{\ValNoSeqLeakyRawEq}{47.59}
+\newcommand{\ValNoSeqVoneBnd}{81.33}
+\newcommand{\ValNoSeqVarFlankBnd}{0.00}
+\newcommand{\ValClassVarFlankBnd}{76.00}
+\newcommand{\ValAllAbstainStrict}{0.00}
+\newcommand{\PeftTrainSha}{23f845dd\allowbreak{}4e97fab2\allowbreak{}a2d416b7\allowbreak{}ab63af91\allowbreak{}28040bcd\allowbreak{}0f45559a\allowbreak{}549aeb31\allowbreak{}364108a8}
+\newcommand{\PeftTrainBytes}{17,210,374}
+\newcommand{\PeftKmerMax}{0.04761905}
+\newcommand{\PeftTrainLfive}{1,917}
+\newcommand{\PeftTrainLfour}{2,397}
+\newcommand{\PeftTrainLthree}{2,796}
+\newcommand{\PeftTrainLtwo}{3,196}
+\newcommand{\PeftTrainLone}{3,835}
+\newcommand{\PeftTrainRows}{14,141}
+\newcommand{\PairGptClassDelta}{+0.25}
+\newcommand{\PairGptClassCiS}{$[-2.03,\ +2.46]$}
+\newcommand{\PairGptClassCiG}{$[-2.12,\ +2.56]$}
+\newcommand{\PairFortySevenFixDelta}{-4.54}
+\newcommand{\PairFortySevenFixCiS}{$[-7.36,\ -2.39]$}
+\newcommand{\EqBaseline}{82.52}
+\newcommand{\EqAstra}{82.77}
+\newcommand{\EqSeven}{41.49}
+\newcommand{\EqForty}{36.95}
+\newcommand{\LinkedN}{308}
+\newcommand{\LinkedFix}{+5.75}
+\newcommand{\BootCount}{10,000}
+\newcommand{\NumRedraws}{three}
+\newcommand{\AstraDNA}{30.14}
+\newcommand{\SingleN}{62}
+\newcommand{\MultiN}{38}
+\newcommand{\MatchN}{21}
+\newcommand{\SharedN}{40}
+\newcommand{\MultiModes}{25}
+\newcommand{\ParentsOnly}{13}
+\newcommand{\OverCall}{29}
+\newcommand{\NoSwitch}{45}
+\newcommand{\SingleCross}{45}
+\newcommand{\UniqueMiss}{22}
+\newcommand{\RefBounds}{81}
+\newcommand{\RefPsv}{0.960}
+\newcommand{\RefSingle}{37}
+\newcommand{\RefJoint}{46}
+\newcommand{\RefCompound}{0.467}
+\newcommand{\RefStructure}{0.533}
+\newcommand{\RefOnly}{6}
+\newcommand{\GptBounds}{16}
+\newcommand{\GptPsv}{0.833}
+\newcommand{\GptCompound}{0.067}
+\newcommand{\GptStructure}{0.933}
+\newcommand{\ClassFour}{46.06}
+\newcommand{\CorrectNone}{20}
+\newcommand{\CorrectOnce}{22}
+\newcommand{\MatchOnce}{15}
+\newcommand{\CorrectTwice}{4}
+\newcommand{\MatchTwice}{6}
+\newcommand{\ResidualMiss}{2}
+\newcommand{\BoundaryGap}{65}
+
+\newcommand{\TtwoStrictBase}{92.34}
+\newcommand{\TtwoStrictAstra}{66.44}
+\newcommand{\TtwoStrictHybrid}{91.34}
+\newcommand{\CompStrictTtwoBase}{81.26}
+\newcommand{\CompStrictTtwoAstra}{77.35}
+\newcommand{\CompStrictTtwoDelta}{-3.91}
+\newcommand{\CompPartAudBase}{86.45}
+\newcommand{\CompPartAudAstra}{81.97}
+\newcommand{\CompPartAudDelta}{-4.49}
+\newcommand{\CompTfiveExclBase}{88.65}
+\newcommand{\CompTfiveExclAstra}{82.25}
+\newcommand{\CompTfiveExclDelta}{-6.40}
+\newcommand{\CompAuditedSubBase}{84.52}
+\newcommand{\CompAuditedSubAstra}{77.67}
+\newcommand{\CompAuditedSubDelta}{-6.85}
+\newcommand{\TfourIdentPct}{58.2\%}
+\newcommand{\TfourCompatJointPct}{72.0\%}
+
+\graphicspath{{../figures/}{figures/}{./}}
+\usepackage{microtype}
+\usepackage{bookmark,flushend}
+\usepackage{ragged2e}
+\clubpenalty=9000\widowpenalty=9000\displaywidowpenalty=9000
+\newcommand{\codepath}[1]{{\normalfont\ttfamily\hyphenchar\font=-1 #1}}
+\begin{document}
+\makeatletter
+\def\Titlefont{\reset@font\fontsize{14.2bp}{16.2bp}\bfseries\selectfont\raggedcenter}
+\def\Authorfont{\reset@font\fontsize{10.6bp}{13.4bp}\bfseries\selectfont\raggedcenter}
+\def\addressfont{\reset@font\fontsize{8.9bp}{12.3bp}\selectfont\raggedcenter}
+\def\au@and{\hskip.77em plus .04em\relax}
+\renewcommand{\@@address}[2][]{\g@addto@macro\auaddress{\stepcounter{affn}\xdef\@currentlabel{\theaffn}\jmkLabel{\theaffn}\mbox{\textsuperscript{#1}#2}\hskip1em plus .1em\relax}}
+\def\abstractfont{\reset@font\fontsize{9.3bp}{11.1bp}\selectfont\leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil}
+\def\abstracthead#1#2{{\centering\bfseries\fontsize{11bp}{13bp}\selectfont #2\par}\vspace{5pt}\noindent}
+\def\keywordfont{\reset@font\fontsize{8.4bp}{9.8bp}\selectfont\parindent=0pt\leftskip=0pt\rightskip=0pt plus 1fil\parfillskip=0pt plus 1fil}
+\def\figurename{Figure}
+\def\fnum@figure{\textbf{\figurename\space\thefigure}}
+\def\fnum@table{\textbf{\tablename\space\thetable}}
+\long\def\@makecaption#1#2{\par\vskip5pt\begingroup\normalfont\fontsize{8.4bp}{10.0bp}\selectfont\leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil\parindent=0pt\noindent #1: #2\par\endgroup}
+\patchcmd{\@maketitle}{\vskip36pt}{\vskip11pt}{}{}
+\patchcmd{\@maketitle}{\vskip20pt}{\vskip6pt}{}{}
+\patchcmd{\@maketitle}{\vskip20pt}{\vskip11pt}{}{}
+\patchcmd{\@maketitle}{\vskip7pt}{\vskip6pt}{}{}
+\def\sectionfont{\reset@font\fontsize{11.5bp}{13.3bp}\bfseries\selectfont\raggedright}
+\def\subsectionfont{\reset@font\fontsize{10.2bp}{11.9bp}\bfseries\selectfont\raggedright}
+\def\bibfont{\reset@font\fontsize{8.8bp}{10.4bp}\selectfont}
+\setlength{\textfloatsep}{11pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\def\andname{and}
+\setlength{\parindent}{1em}
+\patchcmd{\@maketitle}{\vskip21pt}{\vskip2pt}{}{}
+\patchcmd{\@maketitle}{\vskip24pt}{\vskip3pt}{}{}
+\patchcmd{\@maketitle}{\vskip24pt}{\vskip10pt}{}{}
+\patchcmd{\@maketitle}{Corresponding author(s). E-mail(s):}{Corresponding authors:}{}{}
+\makeatother
+
+\title[Codar-DNA-Bench]{Codar-DNA-Bench: systematic evaluation of DNA language models\\on homologous and repetitive regions of the human genome}
+
+\author[1]{\fnm{Zhuoxiao} \sur{Yang}}
+\author*[2]{\fnm{Yifan} \sur{Fu}}\email{\href{mailto:yf_pumc@163.com}{\texttt{yf\_pumc@163.com}}}
+\author[1,6]{\fnm{Yuen} \sur{Zeng}}
+\author[2]{\fnm{Wenhao} \sur{Fang}}
+\author[3]{\fnm{Peilin} \sur{Li}}
+\author[4]{\fnm{Junye} \sur{Zhang}}
+\author[1,5]{\fnm{Zhangchi} \sur{Feng}}
+\author*[1]{\fnm{Yangyifei} \sur{Luo}}\email{\href{mailto:luoyangyifei@speedai.com}{\texttt{luoyangyifei@speedai.com}}}
+\author[7,8]{\fnm{Yuanlong} \sur{Yan}}
+\author[5]{\fnm{Richong} \sur{Zhang}}
+\author*[5]{\fnm{Jianxin} \sur{Li}}\email{\href{mailto:lijx@buaa.edu.cn}{\texttt{lijx@buaa.edu.cn}}}\renewcommand{\corrauthemail}{\href{mailto:yf_pumc@163.com}{\texttt{yf\_pumc@163.com}}; \href{mailto:luoyangyifei@speedai.com}{\texttt{luoyangyifei@speedai.com}}; \href{mailto:lijx@buaa.edu.cn}{\texttt{lijx@buaa.edu.cn}}}
+
+\affil[1]{\orgname{SpeedAI}}
+\affil[2]{\orgname{Peking Union Medical College Hospital}}
+\affil[3]{\orgname{Tsinghua University}}
+\affil[4]{\orgname{Peking University}}
+\affil[5]{\orgname{Beihang University}}
+\affil[6]{\orgname{Air Force Medical University}}
+\affil[7]{\orgname{The First People's Hospital of Yunnan Province}}
+\affil[8]{\orgname{Kunming University of Science and Technology}}
+
+\abstract{\textbf{Background:} Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences.
+
+\textbf{Results:} We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41--42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the models recovered all copy boundaries exactly in any of 100 windows. Alignment did so in 81. After decoder calibration, Evo~2 40B scored 4.18 points below Evo~2 7B (95\% confidence interval for 40B minus 7B $[-6.49, -1.82]$). PEFT LoRA increased Original All-5 from 41.49 to 46.88 for Evo~2 7B. In exploratory comparisons under mixed output budgets, some general-purpose models scored highly on individual tasks. Fixed flanks allowed a length-only rule to locate repeats. For 38 of 100 simulated offspring, multiple histories yielded the same sequence before noise was added.
+
+\textbf{Conclusions:} Recognizing related sequences did not ensure accurate localization or variant calling. Codar-DNA-Bench measures these capabilities separately and identifies cases in which the sequence cannot uniquely determine the answer.}
+
+\keywords{DNA language models, Human genome, Paralogous sequences, Copy localization, Haplotype recombination, Tandem repeats, Sequence identifiability}
+\maketitle\suppressfloats[t]\setlength{\rightskip}{0pt plus 1.4em}
+
+\section{Background}\label{sec:background}
+
+Two copies of a human gene can differ at only a few positions. A sequencing read may therefore reveal a variant without establishing which copy carries it. Assigning the variant to the wrong gene can produce a false positive in one gene and a missed call in another \citep{strachan2019hmg,mandelker2016homologous,ebbert2019dark}. Excluding such regions avoids some ambiguous calls but leaves medically relevant genes unevaluated. Long reads and assemblies that distinguish the two parental copies of each chromosome have helped close this gap \citep{nurk2022complete}. In HG002, \citet{wagner2022cmrg} established variant benchmarks for 273 of 395 challenging autosomal genes previously excluded from Genome in a Bottle reference sets. They also showed that erroneous duplications in the reference genome could lead to missed variants with both short and long reads.
+
+The same sequence similarity that complicates variant detection can also contribute to disease. Genes that descend from a common ancestral gene through duplication are called paralogs. Recombination between similar DNA sequences at different positions can change the structure of a gene \citep{strachan2019hmg,chen2007geneconversion,carvalho2016mechanisms}. For example, patients with 21-hydroxylase deficiency can carry a chimeric gene containing parts of both \textit{CYP21A1P} and \textit{CYP21A2} \citep{vrzalova2011chimeric}. At the \textit{F8} locus, recombination between a sequence in intron 22 and a related sequence outside the gene can invert the intervening DNA, disrupt \textit{F8} and cause severe hemophilia A \citep{lakich1993inversions}. In both cases, the order and orientation of the sequences help distinguish the rearranged allele from the reference allele.
+
+When copies of a short sequence occur consecutively, they form a tandem repeat. Here, the order of nucleotides within the repeat can matter as much as its length. For maternal \textit{FMR1} premutation alleles of a given length, AGG interruptions in a CGG repeat can reduce the risk of expansion to a full mutation in the next generation \citep{yrigollen2012agg}. At \textit{RFC1}, biallelic expansion of an AAGGG repeat can cause late-onset ataxia. The expanded allele differs from the reference AAAAG repeat in both sequence and length \citep{cortese2019rfc1}. A method that reports only the total length of an array would miss these distinctions.
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.1}{9.9}\selectfont\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}m{31mm}>{\raggedright\arraybackslash}X*{2}{>{\centering\arraybackslash}m{23mm}}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Benchmark & Primary evaluation focus & \shortstack{Paralogous \&\\repeat disease loci} & \shortstack{Exact copy bounds\\\& PSV alleles} & Flank shortcut \& origin identifiability audits \\
+\midrule
+Genomic Benchmarks \citep{gresova2023genomicbenchmarks} & Functional classification of short genomic elements & No & No & No \\
+Nucleotide Transformer \citep{dallatorre2025nt} & Transfer learning across regulatory and splice sites & No & No & No \\
+BEND \citep{marin2024bend} & Multi-task representation evaluation on genome annotations & Partial & No & No \\
+DART-Eval \citep{patel2024darteval} & Regulatory DNA activity and motif perturbation & No & No & Sequence counterfactuals \\
+Evo \& Evo~2 \citep{nguyen2024evo,brixi2026evo2} & Cross-species sequence modeling and zero-shot fitness & No & No & No \\
+LAB-Bench \citep{laurent2024labbench} & Literature, protocol, and biological sequence QA & No & No & Abstention distractors \\
+GenomeQA \citep{long2026genomeqa} & General-LLM question answering on genomic annotations & Partial & No & No \\
+\midrule
+\textbf{Codar-DNA-Bench} & \textbf{Nucleotide-level resolution \& evaluation auditing in homologous DNA} & \textbf{Yes (T1--T5)} & \textbf{Yes} & \textbf{Yes} \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{Scope of genomic benchmarks and evaluation audits.} The columns distinguish the loci covered, the resolution of the required output and the controls used to assess shortcuts or ambiguous origins. PSV, paralogous sequence variant.}\label{t:1}
+\endgroup
+\end{table*}
+
+These examples raise a basic question for DNA language models: can they distinguish, locate and compare closely related sequences within the same region of the human genome? Pretrained models estimate nucleotide or sequence probabilities in a range of genomic contexts \citep{nguyen2024evo,dallatorre2025nt,schiff2024caduceus,wu2025generator,genosteam2026genos,brixi2026evo2}. Genomic Benchmarks \citep{gresova2023genomicbenchmarks}, Nucleotide Transformer \citep{dallatorre2025nt}, BEND \citep{marin2024bend} and DART-Eval \citep{patel2024darteval} assess aspects of genome annotation, classification and regulatory activity. Even a task scored at individual bases need not require a model to locate every copy in a region and report the nucleotide differences between copies. None of the earlier evaluations in Table~\ref{t:1} jointly requires both outputs for human paralogs.
+
+Testing these abilities requires more than adding repetitive sequences to a test set. A method might locate a repeat without reading the bases if the surrounding sequences always have the same length. Conversely, two different recombination events might produce identical sequences. In the first case a high score need not reflect sequence analysis. In the second a low score need not reflect a wrong interpretation of the sequence.
+
+We developed \textbf{Codar-DNA-Bench} to measure these abilities and to distinguish errors in model predictions from ambiguity in the tasks (\Fig{design}). We evaluated six pretrained DNA language models against task-specific algorithms. We examined whether performance varied with model size, decoder calibration or low-rank adaptation (LoRA) of Evo~2 7B. General-purpose large language models (LLMs) provided an exploratory comparison \citep{laurent2024labbench,long2026genomeqa}. We then asked which conclusions persisted when we varied the information available to a method or the criteria for a correct answer.
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure1.pdf}
+\par\caption{\textbf{Design of Codar-DNA-Bench.} \textbf{A}, Human reference sequences, phased haplotypes and curated repeat loci provide the starting material for five controlled tasks. Counts refer to test items, not independent loci. \textbf{B}, We evaluated six DNA models using likelihood-based decoding. Task-specific algorithms served as references. The nine general-purpose LLMs returned structured answers directly. \textbf{C}, Schematic examples of three checks: distinguishing copy boundaries from internal variants (T2), identifying alternative histories compatible with a noiseless haplotype (T4) and testing length cues by varying repeat flanks (T5). PSVs, paralogous sequence variants; LoRA, low-rank adaptation.}\label{f:design}
+\end{figure*}
+
+\section{Results}\label{sec:results}
+
+\subsection{Design of Codar-DNA-Bench}\label{sec:design}
+
+ when several sequences could account for the same observation (\Fig{design}A; Table~\ref{t:2}). The \ValNItems{} test items represent \ValNGlobalLoci{} distinct source identifiers, corresponding to \ValNStratClusters{} task--source pairs. Each task specifies what the method receives, what it must predict and which alternatives it must distinguish.
+
+\lead{Distinguishing related sequences (T1)} We used fragments of human paralogs from GRCh38 (700--3,000\,bp). To test whether a method recognized similarity along the length of a fragment, T1a paired collinear paralogs, in which corresponding regions occur in the same order, and contrasted them with partial chimeras and controls made by shuffling 24-bp blocks. T1b extended the comparison from pairs to groups: the method had to cluster fragments by gene family while excluding unrelated controls.
+
+\lead{Locating individual copies (T2)} Grouping fragments does not require finding their boundaries. In T2, each method received a query sequence and a longer sequence containing 3--6 complete copies interspersed with truncated copies. Across 100 windows, the task required methods to locate 450 complete copies and identify paralogous sequence variants (PSVs), the nucleotide differences that distinguish the copies \citep{mandelker2016homologous,wagner2022cmrg}. We scored the number of copies, their boundaries and the PSV calls separately.
+
+\lead{Recognizing changes in sequence structure (T3)} Human paralogs with 80--99.2\% nucleotide identity provide a setting in which recombination can alter gene structure \citep{chen2007geneconversion,carvalho2016mechanisms,strachan2019hmg}. T3 asked methods to distinguish deletions, duplications, inversions and gene conversion, the nonreciprocal transfer of sequence information between homologous DNA sequences. Controls contained clusters of errors without a rearrangement. Where several breakpoint positions produced the same sequence, we represented them by an equivalent breakpoint interval (EBI). We reserved 21 human genes and their paralog clusters for testing, including \textit{CYP21A2} in the RCCX region and the intron 22 homologs at \textit{F8} (\textit{F8A1--3}).
+
+\lead{Tracing the origin of a sequence (T4)} A haplotype is the combination of alleles at a set of loci on one chromosome. Crossing over can bring together alleles from different parental haplotypes. To test whether a method could trace the origin of each part of a simulated offspring haplotype \citep{li2003stephens}, we selected eight disjoint 4-kb windows and nonoverlapping donor sets from high-coverage phased 1000 Genomes Project trios \citep{byrskabishop20221000g}. Each item supplied eight candidate parental haplotypes derived from these data. We simulated zero, one or two crossovers (two: $\mathrm{A}\!\to\!\mathrm{B}\!\to\!\mathrm{A}$), then introduced 1.0--1.5\% substitution noise. The task required the crossover mode, the parental haplotypes in order and the positions of any switches between them.
+
+\lead{Resolving tandem repeats (T5)} A short motif can recur within an array and in the flanking sequence. We therefore asked methods to identify the motif, locate the array, describe its composition and count copies of the primary motif. STRchive catalogs repeat expansions associated with more than 50 inherited neurological and neuromuscular disorders \citep{hiatt2025strchive}. The \ValStrTest{} test loci included trinucleotide (\textit{HTT}, \textit{FMR1}, \textit{AFF2}, \textit{DMPK}, \textit{FXN}, \textit{AR}, \textit{ATXN1/2/3/7/8OS}, \textit{ATN1}, \textit{FGF14}, \textit{TBP}, \textit{NOTCH2NLC}), tetranucleotide (\textit{CNBP}), pentanucleotide (\textit{ATXN10}, \textit{RFC1}, \textit{BEAN1}, \textit{DAB1}, \textit{SAMD12}), hexanucleotide (\textit{C9orf72}, \textit{NOP56}), 12-bp (\textit{CSTB}), and 24-bp (\textit{PRNP}) repeats.
+
+To test whether methods could identify departures from an uninterrupted repeat, we simulated pure ($n=15$), interrupted ($n=30$) and compound ($n=30$) arrays with additional repeats in the flanking sequences. We withheld seven motifs (21 items) from training. The simulated arrays use GRCh38 repeat units and do not represent confirmed pathogenic expansions. At four test loci, the reference motif differs from the disease-associated motif (\textit{RFC1}, \textit{BEAN1}, \textit{DAB1}, \textit{SAMD12}; Supplementary Table~S8).
+
+\lead{Separating training and test sequences} Because related fragments can occur in different items, we screened for both shared sources and sequence similarity. The training summary reports \ValTrainRows{} records from \ValTrainGlobalIDs{} sources for adaptation, calibration and homology screening (Supplementary Table~S1). All retained training records had 20-mer containment $<0.05$ against the 62,218 test 20-mers. No representative training--test pair reached $75\%$ global identity on either strand (median 51.1\%, maximum 73.9\%; Supplementary Table~S1). Local matches remained: the expanded screen flagged \ValExpBUC{} items from \ValExpBULoci{} sources. Removing direct hits left 512 of \ValNItems{} items. Excluding every item linked to a flagged source left \LinkedN{} (the main Methods). Source linkage alone does not establish leakage.
+
+\begin{table*}[!tp]\centering
+\begingroup\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.3}{10.0}\selectfont\setlength{\tabcolsep}{3.6pt}\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}>{\centering\arraybackslash}m{7mm}>{\centering\arraybackslash}m{9mm}>{\raggedright\arraybackslash}m{0.15\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}m{0.27\textwidth}@{}}
+\toprule
+Task & $N$ & Biological target & Genomic locus construction and negative controls & Original scoring and sensitivity analyses \\
+\midrule
+\textbf{T1} & 160 & Paralog discrimination \& clustering &
+T1a ($n=100$): 50 collinear GRCh38 paralog pairs (80--95.5\% identity), 25 partial chimeras, 25 block-shuffled decoys. T1b ($n=60$): 8 fragments (3 families + 2 decoys). &
+Original: clipped Gini, Brier skill, group F1 ($\mathrm{IoU}\ge 0.85$), ARI. Audit: code-verified blind sequence prompts \& randomized \texttt{items\_blind} release. \\
+\addlinespace[3pt]
+\textbf{T2} & 100 & Paralogous copy bounds \& PSVs &
+Query copy plus GRCh38-derived synthetic multi-copy window ($\mathrm{CN}\in\{3,4,5,6\}$, 25 each, 450 total copies), 0.5\% non-query substitutions, and 1--2 truncated decoys. &
+Original: macro exact CN, tolerant exponential edge ($\tau=80$\,bp), PSV F1 ($\pm 2$\,bp). Audit: $0\text{--}80$\,bp tolerance sweep (exact-boundary T2 at $0$\,bp) \& 6-arm PSV intervention. \\
+\addlinespace[3pt]
+\textbf{T3} & 120 & Homology-mediated rearrangements &
+Two paralogous copies (A, B) and observed window (180--260\,bp flanks): 35 conversions, 25 deletions, 25 duplications, 15 inversions, and 20 clustered-error controls. &
+5-class macro F1, joint event+donor accuracy, equivalent breakpoint interval (EBI) overlap hit rate ($n=100$ positives), interval compactness. \\
+\addlinespace[3pt]
+\textbf{T4} & 100 & Phased haplotype recombination &
+Eight candidate 4-kb phased 1000 Genomes haplotypes per item (1.0--1.5\% offspring noise): 20 non-recombinant, 50 single-crossover, and 30 double-crossover ($\mathrm{A}\!\to\!\mathrm{B}\!\to\!\mathrm{A}$) offspring. &
+Original: simulator-log mode+ordered parents, EBI switch score, Brier skill. Audit: noiseless sequence-compatibility T4 \& dual Brier-target check. \\
+\addlinespace[3pt]
+\textbf{T5} & 75 & Pathogenic-locus tandem repeats &
+GRCh38 motifs across 25 STRchive disease loci (15 pure, 30 interrupted, 30 compound; 7 withheld motifs), 4 candidate motifs, indel noise, and 9--15 copy flanking distractor. &
+Original: canonical motif, composition, ends $\pm 1$ motif under fixed 1,500-bp flanks, primary-tract count. Audit: randomized 450--2,200-bp flanks \& sub-tract junction audit. \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\caption{\textbf{Biological tasks, controls and scoring rules.} The five tracks comprise \ValNItems{} items and 18 scored components. The last column distinguishes the original scores from diagnostic controls and alternative scoring rules. CN, copy number; IoU, intersection over union; ARI, adjusted Rand index; PSV, paralogous sequence variant.}\label{t:2}
+\end{table*}
+
+\subsection{Performance of DNA language models across the five tasks}\label{sec:profiles}
+
+We first applied fixed rules to convert each model's sequence likelihoods into task predictions (\Fig{design}B). With these rules, the six pretrained DNA models scored 9.41--42.42 on Original All-5, the equally weighted mean of the five task scores on a 100-point scale. The task-specific algorithms scored \EqBaseline{} (Supplementary Table~S9). GENERator-3B had the highest composite among the pretrained DNA models (42.42), but its performance differed sharply across tasks. It scored 63.15 on rearrangements (T3), compared with 56.05 on paralog discrimination and clustering (T1) and 25.97 on tandem repeats (T5).
+
+Performance also varied within a task. On T1a, GENERator-3B distinguished collinear paralogs from decoys with an area under the receiver operating characteristic curve (AUROC) of 0.853. Its group F1 for clustering fragments by family on T1b was 0.561. On T3, its macro F1 for event classification was 0.619, whereas the task-specific algorithms reached 0.979 (Supplementary Table~S4).
+
+Both T1 tasks supplied the fragments to be compared. In T2, the models first had to find the copies in a longer sequence before they could compare the bases at corresponding positions.
+
+\subsection{Recognizing a sequence does not ensure accurate localization}\label{sec:finding1_copies}
+
+None of the six pretrained DNA models with fixed decoding recovered all copy boundaries exactly in any of the 100 T2 windows. Semi-global alignment recovered every boundary in \RefBounds/100 windows (\Fig{copies}a,b). Correct copy counts were more common than exact intervals. Evo~2 7B and 40B achieved macro copy-number accuracies of 0.600 and 0.530, respectively, with exponential edge scores of 0.650 and 0.608 and PSV F1 scores of 0.130 and 0.103. Their mean PSV recall values of 0.129 and 0.102 correspond to missed fractions of 87.1\% and 89.8\%, respectively (Supplementary Table~S4).
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure2.pdf}
+\par\caption{\textbf{Copy counting and nucleotide-level accuracy in T2.} The 100 synthetic windows derived from GRCh38 contain 450 reference copies. \textbf{a}, Each line connects macro exact copy-number accuracy (open circle) and PSV F1 at $\pm 2$\,bp (filled circle) for one of nine systems. \textbf{b}, Semi-global alignment and GPT-6.3-Astra compared by copy count, exponential edge score ($\tau=80$\,bp), PSV F1 ($\pm 2$\,bp), exact recovery of all copies (81/100 versus 16/100 windows), original T2 and exact-boundary T2 (92.34 versus 66.44). \textbf{c}, Query positions 0--110\,bp in T2-0034 (archive key \texttt{L2-0034}). Shading marks the region enlarged in \textbf{d}. \textbf{d}, Alignment of copies 1--3 at positions 27--34\,bp. Astra called \texttt{A/G} at the invariant position 30 (\texttt{G/G/G}) and \texttt{G/T} at position 31 (\texttt{A/A/T}).}\label{f:copies}
+\end{figure*}
+
+The difference in localization persisted when we relaxed the endpoint criterion. At a tolerance of 10\,bp, none of the six DNA models recovered every copy in a window, whereas alignment recovered all copies even at 2\,bp (\Fig{psv_hybrid}c). Alignment also achieved a PSV F1 of 0.960 at $\pm 2$\,bp (Supplementary Table~S4).
+
+\lead{Boundaries and internal variants} Errors in PSV calls could arise from extracting the wrong interval or from comparing the bases within an interval. To separate the two, we examined predictions from a general-purpose model, GPT-6.3-Astra (Astra). It returned the correct copy count in all 100 windows, as did alignment. Its exponential edge score was 0.973, yet it recovered all boundaries exactly in only \GptBounds/100 windows (\Fig{copies}b). Even where the intervals were correct, the internal calls could be wrong. In T2-0034, the model reported a difference at a position shared by all three copies and reported the wrong alleles at the adjacent PSV (\Fig{copies}c,d; Supplementary Table~S6).
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.1}{9.9}\selectfont\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\textwidth}{@{}>{\centering\arraybackslash}m{7mm}>{\raggedright\arraybackslash}m{55mm}*{6}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Arm & Coordinate source and downstream PSV caller across all 100 GRCh38-derived T2 windows & \shortstack{Exact\\bounds} & \shortstack{Mean\\err.\ (bp)} & \shortstack{PSV F1\\($\pm 2$\,bp)} & \shortstack{PSV F1\\($0$\,bp)} & \shortstack{Exact\\FP} & \shortstack{Exact\\FN} \\
+\midrule
+A & True simulated copy intervals + global Needleman--Wunsch (NW) PSV caller & 100.0\% & 0.00 & 0.9607 & 0.9602 & 159 & 159 \\
+B & Semi-global alignment intervals + global NW PSV caller & 81.0\% & 0.04 & 0.9602 & 0.9598 & 161 & 161 \\
+C1 & GPT-6.3-Astra raw JSON intervals + Astra directly generated JSON PSV calls & 16.0\% & 2.57 & 0.8333 & 0.6890 & 1,239 & 1,246 \\
+C2 & GPT-6.3-Astra raw JSON intervals + direct coordinate-frame slice (no secondary NW) & 16.0\% & 2.57 & 0.2720 & 0.2420 & 3,032 & 3,032 \\
+\textbf{C3} & \textbf{GPT-6.3-Astra raw JSON intervals + secondary global NW caller (no boundary edit)} & \textbf{16.0\%} & \textbf{2.57} & \textbf{0.9540} & \textbf{0.9535} & \textbf{186} & \textbf{186} \\
+\textbf{D} & \textbf{Astra intervals + $\pm 30$-bp local semi-global boundary refinement + global NW} & \textbf{78.0\%} & \textbf{0.52} & \textbf{0.9602} & \textbf{0.9598} & \textbf{161} & \textbf{161} \\
+\midrule
+E0 & Synthetic $+1$ to $+40$\,bp non-query shift + direct coordinate-frame slice (no NW) & 0.0\% & 0.76--30.5 & 0.122--0.105 & 0.056--0.066 & 3,776--3,735 & 3,770--3,729 \\
+E1 & Synthetic $+1$ to $+40$\,bp non-query shift + secondary global NW caller & 0.0\% & 0.76--30.5 & 0.959--0.876 & 0.959--0.875 & 166--495 & 166--504 \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{PSV calling and boundary perturbation in T2.} Arms A--D and the synthetic shifts (E0, E1) used the same 100 windows, each with at most 40 reference PSV sites. Exact bounds require every endpoint to match. Exact FP and FN are totals of false positives and false negatives at $0$\,bp. At $\pm 2$\,bp, E1 had 164--490 false positives. Ambiguous indel placement in gapped alignments could account for residual errors in A (159 false positives). Bold marks C3 and D. Paired entries for E0 and E1 give the results at +1 and +40 bp, not the extrema.}\label{t:psv_arms}
+\endgroup
+\end{table*}
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure3.pdf}
+\par\caption{\textbf{Effects of realignment and endpoint tolerance on T2.} \textbf{a}, Exact recovery of every copy (percentage of 100 windows) and exact-position PSV F1 ($\times 100$) for A, B, C1, C2, C3 and D (Table~\ref{t:psv_arms}). Global realignment alone (C3) accounted for 1,053 of the 1,078 fewer false positives in D than in C1 (97.7\%). Local refinement ($\pm 30$\,bp; D) increased exact recovery from 16\% to 78\%. \textbf{b}, Exact-position PSV F1 ($\times 100$) after shifting non-query copies by $\Delta \in \{0,1,2,5,10,20,40\}$\,bp on a linear scale. \textbf{c}, Recovery of all copies (solid) and mean per-copy recovery with equal weights for the 100 windows (dashed). Pooled rates at zero tolerance use 450 copies. \textbf{d}, Composite score differences (Astra minus algorithms) for Revised All-5 with all-copy or mean per-copy scoring and for Revised T1--T4. The ribbon shows pointwise 95\% bootstrap intervals for All-5 with all-copy scoring (182 clusters). In \textbf{c} and \textbf{d}, the eight tolerances $k \in \{0,1,2,5,10,20,40,80\}$\,bp are equally spaced for clarity at $0\text{--}5$\,bp. Tests are exploratory and pointwise.}\label{f:psv_hybrid}
+\end{figure*}
+
+In a six-arm comparison (Table~\ref{t:psv_arms}), realigning the extracted sequences without changing Astra's intervals increased exact-position PSV F1 from 0.6890 to 0.9535. Adding local refinement raised the fraction of windows with exact boundaries from 16.0\% to 78.0\% (\Fig{psv_hybrid}a,b). With synthetic shifts, the effect of a displaced endpoint on PSV calling depended on the alignment step. These interventions used Astra's intervals, not predictions from the six DNA models.
+
+The difference in composite scores between Astra and the algorithms also depended on the endpoint tolerance and on whether we weighted windows or individual copies equally (\Fig{psv_hybrid}d; Supplementary Section~G). We next asked whether the same distinction held for short, adjacent copies of a repeat motif.
+
+\lead{Repeat identity and extent} On T5, Evo~2 7B and 40B achieved canonical-motif accuracies of 0.693 and 0.613, respectively, but located both ends within one motif unit in only 2.67\% and 4.00\% of items (Supplementary Table~S4). Cyclic dynamic programming reached 76.00\% boundary accuracy (\Fig{repeats}a; Table~\ref{t:3}).
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.2}{10.0}\selectfont\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}m{54mm}*{6}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Method & \multicolumn{3}{c}{Fixed flanks (1,500\,bp each side)} & \multicolumn{3}{c}{Variable flanks (450--2,200\,bp, random distractors)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & T5 score & Ends $\le 1$ motif (\%) & Span IoU & T5 score & Ends $\le 1$ motif (\%) & Span IoU \\
+\midrule
+Length-only rule (zero nucleotides read) & 39.12 & 81.33 & 0.978 & 13.63 & 0.00 & 0.144 \\
+Cyclic dynamic programming (algorithm) & \textbf{77.68} & \textbf{76.00} & \textbf{0.961} & \textbf{76.33} & \textbf{76.00} & \textbf{0.943} \\
+Evo~2 7B (11-param training-calibrated) & 33.95 & 4.00 & 0.573 & 32.01 & 6.67 & 0.563 \\
+Evo~2 7B (fixed decoder) & 28.92 & 2.67 & 0.512 & 26.93 & 2.67 & 0.446 \\
+Evo~2 40B (fixed decoder) & 27.59 & 4.00 & 0.385 & 22.33 & 0.00 & 0.360 \\
+Caduceus-PS (11-param training-calibrated) & 25.22 & 32.00 & 0.668 & 28.56 & 26.67 & 0.567 \\
+Caduceus-PS (fixed decoder) & 19.53 & 20.00 & 0.543 & 24.35 & 18.67 & 0.535 \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{Repeat localization with fixed or variable flanks.} Each design included the same 25 disease-associated STRchive loci ($n=75$ items per design). Flank lengths were fixed at 1,500\,bp or sampled independently from 450 to 2,200\,bp. Both ends had to fall within one motif unit. DNA models used fixed or training-calibrated decoders (11 parameters). Bold marks the highest value among sequence-based methods in each column.}\label{t:3}
+\endgroup
+\end{table*}
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure4.pdf}
+\par\caption{\textbf{Repeat boundaries and the structure of compound arrays.} \textbf{a}, Percentage of T5 items ($n=75$ per design) with both repeat ends localized within $\pm 1$ motif unit under fixed 1,500-bp flanks versus randomized 450--2,200-bp flanks. \textbf{b}, Mean scores for composition and primary-motif copy count in pure ($n=15$), interrupted ($n=30$), and compound ($n=30$) simulated arrays for cyclic dynamic programming and GPT-6.3-Astra. \textbf{c}, Simulated compound repeat at the \textit{AFF2} locus (item T5-0002, key \texttt{L6-0002}). The 236-bp reference span $[1503, 1739)$ joins a 210-bp primary tract annotated as 70 copies of \texttt{CCG} $[1503, 1713)$ (dark bar) with an adjacent 26-bp \texttt{TCG} secondary sub-tract $[1713, 1739)$ (eight \texttt{TCG} triplets plus a 2-bp \texttt{TC} terminal fragment, amber bar). For the predicted 238-bp span $[1502, 1740)$, cyclic dynamic programming reported 70 primary-motif copies whereas GPT-6.3-Astra reported 79. The latter matches the rounded count for the entire span ($\mathrm{round}(238/3) = 79$).}\label{f:repeats}
+\end{figure*}
+
+Even a correctly located array can contain more than one motif. For these compound arrays, we compared the composition score with the score for counting copies of the primary motif (\Fig{repeats}b). Cyclic dynamic programming locates the primary tract, scans adjacent sequence for a secondary motif and refines the copy count within $\pm 3$ copies of the initial junction estimate. On the 30 compound arrays it scored \RefStructure{} for composition and \RefCompound{} for primary-motif count. Astra scored \GptStructure{} for composition but only \GptCompound{} for count, overestimating the primary count in \OverCall{} of 30 items.
+
+The simulated \textit{AFF2} array illustrates why the distinction matters (T5-0002; \Fig{repeats}c). Its 236-bp reference interval $[1503, 1739)$ contains a 210-bp primary tract annotated as 70 copies of \texttt{CCG} and a 26-bp secondary tract. Evo~2 40B extended 98\,bp into the left flank, predicting $[1405, 1752)$ and 116 copies. Dynamic programming and Astra returned the same 238-bp interval, $[1502, 1740)$, but reported 70 and 79 copies, respectively. The latter is consistent with counting across both tracts ($\mathrm{round}(238/3) = 79$), but does not establish how Astra obtained the count. The v1.1 prompt did not specify whether to count the primary tract alone or the entire array.
+
+\lead{Parental haplotypes and crossover sites} For a compound repeat, identifying a change in motif helps locate the junction between two tracts. For a recombinant haplotype, only sites at which the candidate parents differ can distinguish one parental contribution from another. Both Evo~2 models recovered the recorded crossover mode and ordered parental haplotypes in 42 of 100 items. The Li--Stephens copying model recovered 46 of 100 (Supplementary Table~S5) and scored \ClassFour{} on T4. It recovered the correct combination in \CorrectNone/20 offspring without a crossover, \CorrectOnce/50 with one and \CorrectTwice/30 with two. It predicted no crossover for \NoSwitch{} of the 80 simulated recombinants (\Fig{recomb}a). Whether the sequence uniquely specified the recorded parents and mode was a separate question, which we examined by rescoring the same predictions.
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure5.pdf}
+\par\caption{\textbf{Sequence compatibility in simulated recombination.} T4 includes 100 simulated offspring. Uniqueness refers to the mode and ordered parental pair, not a unique cut position. \textbf{a}, Crossover counts predicted by the Li--Stephens model for zero- ($n=20$), single- ($n=50$), and double-crossover ($n=30$) offspring. The 45 recombinants assigned zero crossovers comprise offspring identical to an intact parent before noise was added ($n=21$, hatched) and other missed recombinants ($n=24$). \textbf{b}, T4 score (0--100) under original simulator-history scoring versus noiseless sequence-compatible scoring across six selected systems. \textbf{c}, Divergence profile and local nucleotide alignment (positions 1,045--1,051) for T4-0002 (\texttt{L5-0002}). Candidate haplotypes H0 (\texttt{ATGGGAG}) and H1 (\texttt{ATGAGAG}) differ solely at position 1,048. The fallback rule placed the cut at $c = 1048$ (switch EBI $[0, 1048]$). Any $H_0\!\to\!H_1$ crossover at $c \in [1, 1048]$ produces a sequence identical to intact H1 across all 4,000\,bp. The EBI includes position 0 at the start of the window. The two curves coincide before the single-nucleotide polymorphism (SNP).}\label{f:recomb}
+\end{figure*}
+
+\subsection{Effects of model size and decoder calibration}\label{sec:dnamodels}
+
+Errors in copy localization could reflect the likelihoods assigned by the DNA models, the rules used to convert those likelihoods into coordinates, or both. We compared models of different sizes within the same family under fixed decoding and then calibrated each decoder on the training split. \Fig{audited}a places the fixed-decoder results alongside the prompted systems. Tables~\ref{t:audit} and~\ref{t:llm} compare models and complete outputs. Table~\ref{t:dna} reports all five original track scores under fixed and calibrated decoding, and Table~\ref{t:sensitivity} separates the sensitivity analyses.
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure6.pdf}
+\par\caption{\textbf{DNA model scores under original and sensitivity scoring.} \textbf{a}, Original All-5 (Orig.), Revised All-5 (Rev.) and complete task scores across 16 systems. T2 exact uses exact-copy boundaries; T4 compatible accepts sequence-compatible histories. Valid LLM output counts are shown in parentheses. \textbf{b}, Paired differences from task-specific algorithms, with 95\% confidence intervals based on 182 task--source clusters (squares) or 119 unified sources (circles). \textbf{c}, Original scores across all 555 items (filled circles) and conditional scores on valid outputs (open circles) for the nine general-purpose LLMs. Concentric markers for Astra indicate identical values.}\label{f:audited}
+\end{figure*}
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.0}{9.8}\selectfont\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.20}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}m{27mm}*{4}{>{\centering\arraybackslash}X}*{2}{>{\centering\arraybackslash}m{31mm}@{}}}
+\toprule
+Evaluation & $N$ & Alg. & Model & $\Delta$ & \shortstack[l]{Stratified 95\% CI\\and $p$} & \shortstack[l]{Unified 95\% CI\\and $p$} \\
+\midrule
+Original All-5 & 555 & 82.52 & 82.77 & +0.25 & [-2.03,+2.46], p=0.828 & [-2.12,+2.56], p=0.833 \\
+Common-valid subset & 272 & 88.18 & 86.66 & -1.52 & [-4.10,+1.05], p=0.245 & [-6.41,+2.40], p=0.530 \\
+Exact-boundary T2 & 555 & 81.26 & 77.35 & -3.91 & [-6.26,-1.66], p=0.0010 & [-6.41,-1.56], p=0.0027 \\
+Revised T2/T4 All-5 & 555 & 86.45 & 81.97 & -4.49 & [-6.92,-2.14], p=0.0002 & [-7.13,-2.02], p=0.0005 \\
+Revised without T5 & 480 & 88.65 & 82.25 & -6.40 & [-8.84,-4.10], p=0.0001 & [-9.17,-3.86], p=0.0001 \\
+Revised without T1 & 395 & 84.52 & 77.67 & -6.85 & [-9.84,-4.03], p=0.0001 & [-10.10,-3.78], p=0.0002 \\
+\midrule
+Hybrid D: All-5 & 555 & 86.45 & 86.95 & +0.49 & [-1.83,+2.82], p=0.685 & [-1.98,+2.90], p=0.690 \\
+Hybrid D: without T5 & 480 & 88.65 & 88.48 & -0.17 & [-2.47,+2.09], p=0.882 & [-2.63,+2.21], p=0.881 \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{Model contrasts under alternative scoring rules.} Differences are model minus algorithm scores before rounding. Exact-boundary T2 changes only that track; Revised T2/T4 changes both tracks. The common-valid subset contains 272 items answered by Astra, Claude, Kimi and GLM; Claude scored 54.32 and Kimi 41.26. Confidence intervals use 182 task--source clusters or 119 unified sources and 10,000 paired draws. Equivalence margins and tolerance-wise tests were evaluated after the primary analysis. The unified interval for the common-valid subset uses the same 119-source resampling restricted to those 272 items.}\label{t:audit}
+\endgroup
+\end{table*}
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{7.8}{9.6}\selectfont\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.20}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}m{32mm}*{7}{>{\centering\arraybackslash}X}@{}}
+\toprule
+System & \shortstack[c]{Valid\\$n$ (\%)} & \shortstack[c]{Original\\All-5} & T1 & T2 & T3 & T4 & T5 \\
+\midrule
+Task-specific algorithms & 555 (100\%) & 82.52 & 94.20 & 98.66 & 96.01 & 46.06 & 77.68 \\
+GPT-6.3-Astra & 555 (100.0\%) & 82.77 & 99.15 & 93.54 & 96.38 & 43.94 & 80.83 \\
+Claude-Opus-5.5 & 496 (89.4\%) & 47.75 & 79.71 & 39.61 & 59.77 & 19.33 & 40.31 \\
+Kimi-K3.1-Pro & 430 (77.5\%) & 41.13 & 71.43 & 0.41 & 71.94 & 25.12 & 36.74 \\
+Qwen4-Max & 276 (49.7\%) & 34.61 & 92.22 & 0.00 & 70.13 & 10.70 & 0.00 \\
+GLM-5.4 & 314 (56.6\%) & 30.04 & 80.97 & 3.25 & 37.53 & 0.00 & 28.44 \\
+MiniMax-M4 & 168 (30.3\%) & 20.98 & 90.17 & 0.00 & 13.72 & 1.00 & 0.00 \\
+DS Flash-1214 & 139 (25.0\%) & 15.52 & 67.29 & 0.00 & 10.30 & 0.00 & 0.00 \\
+DS Flash & 116 (20.9\%) & 13.14 & 58.93 & 0.00 & 6.75 & 0.00 & 0.00 \\
+HY4 & 2 (0.4\%) & 0.20 & 0.98 & 0.00 & 0.00 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{General-purpose model outputs and complete original task scores.} Valid counts are parseable answers among 555 items. All-5, T1--T5 and the composite use the original scoring definitions; alternative scoring and task-design analyses are reported separately in Tables~\ref{t:audit} and~\ref{t:sensitivity} and Supplementary Table~S9. Model-specific output reasons, token use and unresolved-length counts are documented in the supplementary protocol audit.}\label{t:llm}
+\endgroup
+\end{table*}
+
+With fixed decoding, the difference between Evo~2 40B and 7B was $\PairFortySevenFixDelta{}$ points (36.95 versus 41.49; 95\% confidence interval (CI) \PairFortySevenFixCiS{}, $p = 0.0005$, $q = 0.0012$; Table~\ref{t:dna}). Genos-10B (9.41) also scored below Genos-1.2B (13.08). After training-set calibration, Original All-5 scores ranged from 8.26 to 40.74, all below the score of the task-specific algorithms.
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.2}{10.0}\selectfont\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}m{35mm}*{7}{>{\centering\arraybackslash}X}@{}}
+\toprule
+System & Decoder & All-5 & T1 & T2 & T3 & T4 & T5 \\
+\midrule
+Task-specific algorithms & Fixed & 82.52 & 94.20 & 98.66 & 96.01 & 46.06 & 77.68 \\
+\addlinespace[1.5pt]
+GENERator-3B & Fixed & 42.42 & 56.05 & 42.01 & 63.15 & 24.90 & 25.97 \\
+GENERator-3B & Calibrated & 38.37 & 24.31 & 41.98 & 73.00 & 25.59 & 26.99 \\
+\addlinespace[1.5pt]
+Evo~2 7B & Fixed & 41.49 & 32.07 & 45.99 & 64.90 & 35.59 & 28.92 \\
+Evo~2 7B & Calibrated & 40.74 & 14.11 & 46.77 & 78.11 & 30.76 & 33.95 \\
+\addlinespace[1.5pt]
+Evo~2 40B & Fixed & 36.95 & 17.79 & 41.37 & 62.60 & 35.43 & 27.59 \\
+Evo~2 40B & Calibrated & 36.56 & 4.88 & 40.30 & 79.68 & 29.18 & 28.77 \\
+\addlinespace[1.5pt]
+Genos-1.2B & Fixed & 13.08 & 19.38 & 11.92 & 11.52 & 0.78 & 21.77 \\
+Genos-1.2B & Calibrated & 14.19 & 22.85 & 20.12 & 5.28 & 1.18 & 21.51 \\
+\addlinespace[1.5pt]
+Caduceus-PS & Fixed & 11.85 & 17.17 & 11.37 & 9.76 & 1.42 & 19.53 \\
+Caduceus-PS & Calibrated & 12.09 & 9.77 & 14.81 & 9.99 & 0.67 & 25.22 \\
+\addlinespace[1.5pt]
+Genos-10B & Fixed & 9.41 & 7.76 & 11.26 & 9.54 & 2.60 & 15.88 \\
+Genos-10B & Calibrated & 8.26 & 0.65 & 12.48 & 9.05 & 2.92 & 16.18 \\
+\addlinespace[1.5pt]
+\midrule
+Evo~2 7B + PEFT LoRA & Fixed & 46.88 & 52.78 & 45.71 & 67.91 & 37.53 & 30.49 \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{DNA model task scores under fixed and calibrated decoding.} All entries use Original All-5 scoring. Calibrated decoders were fitted on the training split without changing backbone weights. The PEFT row updates Evo 2 7B weights and uses the same fixed decoder as its base model; all five task scores are reported.}\label{t:dna}
+\endgroup
+\end{table*}
+
+\begin{table*}[!tp]\centering
+\begingroup
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\fontsize{8.2}{10.0}\selectfont\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}m{31mm}*{5}{>{\centering\arraybackslash}X}@{}}
+\toprule
+System & \shortstack[c]{T2\\exact boundaries} & \shortstack[c]{T4\\sequence-compatible} & \shortstack[c]{All-5\\rescored T2/T4} & \shortstack[c]{T5\\randomized flanks} & \shortstack[c]{All-5\\randomized-flank T5} \\
+\midrule
+Task-specific algorithms & 92.34 & 72.05 & 86.45 & 76.33 & 82.25 \\
+GENERator-3B & 21.33 & 35.03 & 40.31 & 25.61 & 42.34 \\
+Evo~2 7B & 24.32 & 57.33 & 41.51 & 26.93 & 41.10 \\
+Evo~2 40B & 21.09 & 56.32 & 37.08 & 22.33 & 35.90 \\
+Genos-1.2B & 3.58 & 1.69 & 11.59 & 25.20 & 13.76 \\
+Caduceus-PS & 3.41 & 3.49 & 10.67 & 24.35 & 12.81 \\
+Genos-10B & 3.35 & 2.60 & 7.82 & 18.53 & 9.94 \\
+\bottomrule
+\end{tabularx}
+\par\caption{\textbf{Sensitivity of DNA model scores to alternative task definitions and flank lengths.} The first three columns change the T2 boundary rule to require exact endpoints and the T4 rule to accept any sequence-compatible history; the last two replace only T5 with the randomized-flank control. T1 and T3 keep their original definitions throughout and are therefore not repeated. All values use fixed decoders; the six pretrained models and the algorithm reference are shown.}\label{t:sensitivity}
+\endgroup
+\end{table*}
+
+\newpage
+Fitting 11 decoder parameters per model on the training split improved T3 scores for Evo~2 40B (62.60 to 79.68, $+17.08$ points, $q = 0.0006$) and Evo~2 7B (64.90 to 78.11, $+13.21$). In contrast, the T1 scores reported in Table~\ref{t:dna} declined for both models and for GENERator-3B, Caduceus-PS and Genos-10B. Genos-1.2B showed the opposite pattern: T1 improved while T3 declined. For Caduceus-PS, T5 boundary accuracy rose from 20.00\% to 32.00\% with fixed flanks and reached 26.67\% with variable flanks (Table~\ref{t:3}).
+
+After calibration, Evo~2 40B still scored $4.18$ points below Evo~2 7B (36.56 versus 40.74, 95\% CI for 40B minus 7B $[-6.49, -1.82]$, $q = 0.0012$). The difference was $2.63$ points on the 308 items retained after source-level exclusion (37.45 versus 40.08; Table~\ref{t:dna}).
+
+\begin{figure*}[!tp]\centering
+\includegraphics[width=\textwidth]{Figure7.pdf}
+\par\caption{\textbf{PEFT adaptation of Evo 2 7B and repeat-likelihood contrast. \textbf{a}, Original All-5 before and after standard PEFT LoRA. \textbf{b}, T5 repeat-tract NLL (open circles) versus flanking NLL (filled circles, nats/base) across five pretrained DNA models; $\Delta\mathrm{NLL}=\mathrm{NLL}_{\mathrm{flank}}-\mathrm{NLL}_{\mathrm{repeat}}$. \textbf{c}, Per-track PEFT minus base scores for Evo 2 7B, including the complete T5 result.}}\label{f:peft}
+\end{figure*}
+
+\newpage
+\lead{Likelihoods within and outside repeats} Both Evo~2 models achieved an AUROC of 1.000 on synthetic random-DNA copying pairs at 13.5\% divergence. To examine how they distinguished human repeats from their surroundings, we compared the likelihoods assigned to repeat tracts and flanking sequences. On T5, mean negative log-likelihood (NLL) per base within repeats was similar for Evo~2 7B ($0.3450$\,nats) and Evo~2 40B ($0.3491$\,nats). Their mean flanking NLL was $1.0677$ and $0.9799$\,nats per base, respectively (\Fig{peft}b; Supplementary Table~S10).
+
+The within-model contrast ($\Delta\mathrm{NLL} = \mathrm{NLL}_{\mathrm{flank}} - \mathrm{NLL}_{\mathrm{repeat}}$) was therefore $0.7227$ and $0.6308$\,nats per base, respectively. The corresponding flank-to-repeat ratios were $3.09\times$ and $2.81\times$. The proportion of flanking bases with 21-bp smoothed NLL $<0.65$ was 17.63\% and 25.13\%, respectively. The contrast was also smaller for Genos-10B ($0.4213$\,nats/base) than for Genos-1.2B ($0.6368$\,nats/base).
+
+We also examined the likelihoods assigned to longer homologous fragments. On T1a, the conditional NLL gain for GRCh38 paralogs relative to block-shuffled prefixes was $0.4321$\,nats/base for Evo~2 7B and $0.2183$\,nats/base for 40B (AUROC $0.654 \to 0.430$).
+
+\subsection{PEFT adaptation of Evo~2 7B}\label{sec:lora}
+
+Calibration changed decoder parameters rather than pretrained weights. Standard PEFT LoRA then updated Evo~2 7B while its fixed decoder was held constant (Supplementary Section~D). Original All-5 increased from 41.49 to 46.88 (+5.39 points). The complete task scores were T1 52.78, T2 45.71, T3 67.91, T4 37.53 and T5 30.49 (Table~\ref{t:dna}).
+
+Most of the composite gain arose on T1 (+20.71 points). The remaining task changes were -0.28 on T2, +3.01 on T3, +1.94 on T4 and +1.57 on T5 (\Fig{peft}a,c). Table~\ref{t:sensitivity} retains the base-model sensitivity analyses separately; it does not mix uncomputed PEFT conditions into the adapted-model result.
+
+\subsection{Direct structured generation by general-purpose language models}\label{sec:general}
+
+We next compared likelihood-based decoding with direct structured generation. Nine general-purpose LLMs were asked to return JSON predictions for each item, providing a direct counterpart to the separate likelihood decoders used for the DNA models. The archived calls used different output budgets, so the comparison focuses on task completion and task scores under the recorded protocol.
+
+Astra answered all 555 items and scored 82.77 on Original All-5, compared with 82.52 for the task-specific algorithms. It scored 99.15 on T1 and 96.38 on T3, while Qwen4-Max scored 92.22 on T1. Astra also remained competitive on T5 (80.83), although exact T2 localization separated it from alignment (Tables~\ref{t:audit} and~\ref{t:llm}; \Fig{copies}b).
+
+Output completion distinguished the systems as strongly as task accuracy. Of 4,995 model--item records, 2,496 yielded parseable outputs and 2,499 were unresolved length truncations. Conditional scores on the valid outputs therefore describe different item subsets, whereas Original All-5 assigns zero credit to unresolved answers (\Fig{audited}c). The complete T5 scores and model-level output counts are provided alongside T1--T4 in Table~\ref{t:llm}.
+
+\subsection{Task design and scoring change the interpretation of performance}\label{sec:audited_benchmark}
+
+\lead{Sequence-independent cues} We first examined whether the test inputs contained clues that did not require comparing nucleotides. In a file-level control, a rule using only sequence lengths and JSON metadata scored \ValNoSeqLeakyRawEq{} across the five tasks when T1a identifiers and headers were intact. Randomizing identifiers and removing locus and subtask fields reduced the score to \ValNoSeqBlindEq{}. Without metadata, the rule still predicted the correct copy number in 69\% of T2 items, although its PSV F1 was 0.000.
+
+The T5 design made length particularly informative because it placed 1,500\,bp on either side of each repeat before adding indel noise. Given only the total length $L$, the rule predicted the interval $[1500,\max(1560,L-1500))$. Both ends fell within one motif unit of the reference in 61 of 75 items (\ValNoSeqVoneBnd\%; mean span IoU 0.978), more often than with cyclic dynamic programming (\ValClassVarFlankBnd\%; Table~\ref{t:3}; \Fig{repeats}a).
+
+We regenerated items at the same 25 loci, sampling each flank independently from 450 to 2,200\,bp and randomizing distractor positions. Boundary accuracy for the length-only rule fell to \ValNoSeqVarFlankBnd\% (span IoU 0.144), and its T5 score fell from 39.12 to 13.63. Cyclic dynamic programming retained \ValClassVarFlankBnd\% boundary accuracy (T5 scores 77.68 and 76.33). We completed this control for the remaining three open-weight models using the same 75 items and fixed decoder: variable-flank T5 scores were 25.61 for GENERator-3B, 25.20 for Genos-1.2B and 18.53 for Genos-10B (Table~\ref{t:sensitivity}). Among the open-weight models, boundary accuracy did not exceed 32.0\% even after calibration. Calibrated Caduceus-PS reached 32.00\% with fixed flanks and 26.67\% with variable flanks. This control identifies a shortcut available in the original design, not the strategy used by any particular model.
+
+\lead{Histories compatible with the offspring sequence} Whereas window length alone could reveal the answer in T5, the entire sequence might not determine the answer in T4. We reconstructed the sequence of each 4,000-bp offspring haplotype before the simulated substitutions. For each candidate explanation, we considered the triple consisting of the crossover mode and the ordered parental haplotypes. We counted equivalent cuts within an EBI only once for a given triple. Of 100 offspring, \SingleN{} had a unique triple and \MultiN{} had multiple triples. Of the latter, \MultiModes{} admitted more than one crossover mode and \ParentsOnly{} admitted different ordered parents for the same mode. A unique triple need not specify a unique breakpoint.
+
+In T4-0002 (\Fig{recomb}c), H0 and H1 differed only at position 1,048: H0 carried \texttt{G}, whereas H1 and the offspring carried \texttt{A}. The generator used the fallback cut $c = 1048$ (EBI $[0, 1048]$). Every cut $c \in [1, 1048]$ would produce the same 4,000-bp sequence as intact H1, although the generator did not sample all these positions.
+
+Of the 80 simulated recombinants, \MatchOnce{} single-crossover and \MatchTwice{} double-crossover offspring matched an intact candidate at every base before noise was added. These \MatchN{} items were among the 45 apparent misses (\Fig{recomb}a) and overlap the multiple-triple category. The other 59 recombinants required at least one crossover. Both Li--Stephens and Astra selected a sequence-identical intact parent in all \MatchN{} cases but received 0/\MatchN{} for joint recovery and no switch credit under the original rules (Supplementary Table~S5).
+
+When we credited any compatible triple, joint recovery for Evo~2 7B and 40B increased from 42.0\% to 68.0\% and 67.0\%, respectively without changing a prediction. 
+
+The full T4 score, which also incorporates switch localization and confidence, rose from 35.59 to 57.33 ($+21.74$) for Evo~2 7B and from 35.43 to 56.32 ($+20.89$) for Evo~2 40B. Li--Stephens improved from 46.06 to 72.05 ($+25.99$). Retaining the original Brier target still raised its score to 63.39. Supplementary Section~G gives the corresponding LLM comparisons.
+
+In leave-one-window-out (LOWO) analyses of the eight 4-kb 1000 Genomes windows, compatible-history T4 scores ranged from 68.24 to 75.92 for Li--Stephens (joint recovery 68.2--75.9\%) and 64.35 to 69.54 for Astra (joint recovery 68.2--75.0\%). Excluding the 21 recombinants identical to intact candidates left 20 non-recombinants and 59 other recombinants. For Li--Stephens, joint recovery against the simulator log rose from 46.0\% to \TfourIdentPct{} (46/79). There were still 24 missed crossovers. Among single-crossover items, joint recovery was 5/25 when the candidates differed at $<8$ sites and 17/25 at $\ge 8$ sites.
+
+\lead{Consequences for the five-task comparison} We combined the T2 and T4 checks to assess their effect on the overall comparison. Requiring exact boundaries removes partial credit, whereas allowing compatible histories gives credit for answers the simulator did not record. Relative to the primary Original All-5 score, the post hoc composite \textbf{Revised All-5} ($N=555$) replaces the T2 boundary component with exact recovery (\textbf{exact-boundary T2}) and scores T4 against compatible histories (\textbf{compatible-history T4}). It retains T1, T3 and fixed-flank T5 for all 16 systems. \textbf{Revised T1--T4} ($N=480$) asks whether the comparison persists without the repeat task. It is distinct from the variable-flank control, which was unavailable for commercial LLMs. \textbf{Revised T2--T5} ($N=395$) tests sensitivity to the paralog discrimination and clustering task.
+
+For Evo~2 7B, requiring exact boundaries lowered T2 from 45.99 to 24.32, while crediting compatible histories raised T4 from 35.59 to 57.33. Its composite barely changed (41.49 to 41.51) (\Fig{audited}a; Supplementary Table~S9). Across all six DNA models, Revised All-5 scores ranged from 7.82 to 41.51, compared with \CompPartAudBase{} for the algorithms.
+
+The same scoring changes altered the comparison between an exploratory LLM and the algorithms (\Fig{audited}b). The difference between Astra and the algorithms shifted from $+0.25$ points on Original All-5 (95\% CI $[-2.03, +2.46]$, $p=0.828$) to $-4.49$ points on Revised All-5 (95\% CI $[-6.92, -2.14]$, $p=0.0002$) under task-stratified resampling. A post hoc equivalence analysis using two one-sided tests (TOST) did not establish equivalence under original scoring. The T2 boundary criterion accounted for 87.8\% of this shift (Supplementary Section~G).
+
+For the DNA models, the overall gap persisted under both scoring rules. The sensitivity results therefore describe the frozen base-model predictions rather than a separate PEFT evaluation.
+
+\section{Discussion}\label{sec:discussion}
+
+A model can recognize two fragments as members of the same gene family yet fail to locate them when they occur together in a longer sequence. GENERator-3B illustrates the distinction: it discriminated paralogs from controls on T1a (AUROC 0.853), but its PSV F1 on T2 was 0.020. On T5 it identified the canonical repeat motif in 61.3\% of items but did not locate both ends within one motif unit in any item. The six DNA models differed in their scores, but none located every copy exactly within a single T2 window under fixed decoding.
+
+These results place a limit on what can be inferred from functional prediction alone. A classifier may assign the same label to two related fragments even if it cannot tell them apart. By contrast, assigning a variant to its genomic location requires retaining the differences between the fragments. For applications in which the identity of the copy matters, sequence comparison and localization are therefore basic capabilities to measure alongside functional prediction.
+
+\subsection{Why the location of a sequence difference matters}\label{sec:sol1}
+
+At a locus such as \textit{CYP21A2}, the interpretation of a nucleotide change depends on whether it lies in the functional gene, in the related \textit{CYP21A1P} sequence or in a chimeric allele \citep{mandelker2016homologous,vrzalova2011chimeric}. An incorrect assignment could obscure a change relevant to 21-hydroxylase deficiency. At \textit{F8}, identifying the homologous sequences without resolving their orientation could miss an inversion that disrupts the gene \citep{lakich1993inversions}. These examples explain why T2 and T3 distinguish the identity of a sequence from its position and orientation.
+
+A similar distinction arises within a tandem repeat. Counting bases across a compound array can overestimate the number of copies of the primary motif, as the simulated \textit{AFF2} example illustrates (\Fig{repeats}c). More generally, a length estimate alone cannot indicate whether a CGG tract in \textit{FMR1} contains AGG interruptions or which motif has expanded at \textit{RFC1} \citep{yrigollen2012agg,cortese2019rfc1}. The medical relevance of these distinctions motivated the choice of tasks. Our simulations do not measure diagnostic accuracy or predict disease risk.
+
+\subsection{What changed with model size and task-specific training}\label{sec:adaptation}
+
+The localization results concern each model together with its decoder. Calibration allowed us to change the decision thresholds without changing the pretrained weights. For both Evo~2 models, calibration improved rearrangement scores but lowered the reported scores for paralog discrimination and clustering. Thresholds estimated on one set of gene families may not transfer equally well to another, although the observed trade-off does not establish why the scores changed.
+
+Calibration also left an overall difference of $-4.18$ points between Evo~2 40B and 7B. In the repeat task, the larger model assigned similar likelihoods to the repeat itself but higher likelihoods to the flanking sequence. The resulting contrast was smaller ($0.6308$ versus $0.7227$\,nats/base; \Fig{peft}b). A decoder that relies on this contrast may have difficulty locating repeat boundaries. This observation concerns T5 alone and cannot establish the cause of the overall difference. Local base composition, familiarity with the reference sequence and differences in likelihood scale could all affect the contrast. Composition-matched Markov shuffles and nonhuman flanks would help distinguish these explanations.
+
+PEFT LoRA updated Evo~2 7B while its decoder remained fixed, separating weight adaptation from decoder calibration (Table~\ref{t:dna}; Supplementary Section~D). The result shows that targeted adaptation can improve the composite score without a specialized coordinate head.
+
+\subsection{Separating model architecture from training data}\label{sec:sol3}
+
+The exploratory LLM results suggest one reason to examine how a model produces its answer. A prompted model can return a count, a set of intervals and a list of variants directly. The DNA models instead supplied likelihoods from which a separate procedure inferred each output. A model could encode a difference between copies without producing a peak that crosses the chosen threshold. Conversely, a generated answer can give the correct count while reporting incorrect positions. Neither observation identifies the internal mechanism that produced the answer.
+
+The T2 intervention demonstrates the importance of the output procedure. With the proposed intervals held fixed, global realignment accounted for 97.7\% of the reduction in false positives between C1 and D (Table~\ref{t:psv_arms}; \Fig{psv_hybrid}a,b). Local refinement then improved the endpoints. The intervention used a general-purpose model, so its effect on DNA model predictions is unknown. Differences in prompts, tokenization, objectives and inference budgets also preclude attributing the observed scores to architecture alone.
+
+One way to distinguish these explanations would be to hold the human reference sequences and computing budget fixed while varying the information available on either side of a nucleotide. Comparing unidirectional and bidirectional models with the same downstream readout would help separate the effect of context from that of decoding. A related question is whether retaining information across distant parts of a chromosome improves comparisons between copies. An improvement in sequence likelihood alone would not answer that question. The relevant outcomes are the recovered boundaries and the variants that distinguish the copies.
+
+A complementary comparison would hold the model fixed and vary the training sequences. At a fixed token budget, broader sampling across species might reduce exposure to human copies that differ at only a few positions. Homologs from other species might also help distinguish conserved sites from variable ones. Within humans, repeated sampling of a reference assembly provides different information from sampling the same loci across many individuals. Comparing these sources separately from the use of allele frequencies as training targets would help distinguish the effects of sequence diversity and supervision. Our benchmark results do not establish that multispecies training helps or harms the resolution of human paralogs.
+
+\subsection{Interpreting changes in benchmark scores}\label{sec:sol2}
+
+For either comparison, the component scores matter because two scoring changes can offset each other. Requiring exact boundaries lowered the T2 score for Evo~2 7B, whereas allowing all compatible histories raised its T4 score. The composite scarcely changed (\Fig{audited}a). In T2, the appropriate tolerance depends on whether an application needs an approximate position or the complete sequence. The pointwise results in \Fig{psv_hybrid}c,d do not establish a general cutoff. Comparisons intended to establish equivalence should specify margins in advance and report sensitivity to the resampling unit.
+
+Some ambiguities require a change to the task rather than the score. Excluding T5 measures the influence of the entire task, whereas varying flank lengths tests whether a method can locate repeats when length cues change. Separate counts for adjacent motifs would clarify what to report for a compound array. For T4, the ambiguity is inherent in the simulated sequences: even before noise is added, several histories can yield the same haplotype. The frequency of such cases depends on the generator, candidate parents and window length. It is not an estimate for human populations.
+
+\subsection{From controlled sequences to human genomes}\label{sec:sol4}
+
+Using human sequence contexts made it possible to vary individual features while retaining known copy boundaries and recombination histories. The test cases included \textit{CYP21A2}/RCCX, \textit{F8}/\textit{F8A1--3}, phased haplotypes from 1000 Genomes trios and 25 STRchive loci. Testing whether the observed error patterns extend to independently assembled haplotypes would require a different source of reference answers. Assemblies such as those used to benchmark HG002 \citep{wagner2022cmrg,nurk2022complete} offer a way to examine related loci including \textit{SMN1}/\textit{SMN2}, \textit{CYP2D6}/\textit{CYP2D7}, \textit{PMS2}/\textit{PMS2CL} and \textit{STRC}/\textit{STRCP1}.
+
+\subsection{Limitations}\label{sec:limitations}
+
+The archived commercial runs predated the variable-flank control ($n=75$). The original archive covered the algorithm and selected DNA-model decoder conditions (Table~\ref{t:3}); for this revision we added post hoc fixed-decoder evaluations of the three remaining pretrained models on the unchanged items (Table~\ref{t:sensitivity}). Revised All-5 therefore retains fixed flanks for all systems. Budget differences and 2,499 unresolved truncations among 4,995 model--item records also limit comparisons of the reasoning LLMs. Provider logs do not substitute for independent replay of closed endpoints, and valid-only scores select for successful responses.
+
+The audited composites, tolerance sweep and TOST margins of $\pm 1.0$ and $\pm 2.0$ points were post hoc, not preregistered. T4 drew on only eight 4-kb windows, so leave-one-window-out checks address sensitivity within a small panel. The PEFT result covers one rank-16 configuration on a synthetic training archive, without a dedicated coordinate head. It does not separate adapter-rank or training-duration effects, and its transfer to other fine-tuning distributions remains to be tested.
+
+\section{Conclusions}\label{sec:conclusions}
+
+Codar-DNA-Bench evaluates the ability to distinguish, locate and compare related human DNA sequences. Under the decoding conditions tested, the six DNA models could recognize some sequence relationships without reliably recovering the boundaries and nucleotide differences of individual copies. Calibration and adaptation improved selected outcomes but did not close the overall gap with task-specific algorithms. By reporting these outcomes separately, the benchmark can show whether a change in model design or training improves sequence resolution, even when aggregate scores change little.
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Locus selection, data partitioning and homology screening}\label{sec:methods_splits}
+
+\lead{Training and test partitions for archived calibration} We partitioned sequences before fitting the archived decoders or adapters. The historical training summary lists \ValTrainRows{} records and \ValTrainTaskLocus{} task--source pairs. Its \ValTrainGlobalIDs{} source identifiers represent \ValTrainSDPhysLoci{} GRCh38 homologous blocks, \ValStrRealizedTrain{} STRchive repeat loci and \ValTrainSynthHap{} synthetic haplotype windows. We separated those training records from the \ValNItems{} test items by gene, paralog cluster, Ensembl accession, 1000 Genomes window and phased donor. We withheld 21 genes, including \textit{CYP21A2}/RCCX and \textit{F8}/\textit{F8A1--3}, and seven repeat motifs associated with \textit{ATXN10}, \textit{C9orf72}, \textit{CNBP}, \textit{CSTB}, \textit{NOP56}, \textit{PRNP}, and \textit{RFC1} (21 test items). This historical partition applies specifically to the frozen calibration and similarity-screening results, not to the newly added PEFT comparison.
+
+\lead{Training input generation for the PEFT comparison} For the Evo~2 7B PEFT experiment, we generated a versioned synthetic training archive with \codepath{build\_\allowbreak{}synthetic\_\allowbreak{}recovery\_\allowbreak{}train.py}. It contains \PeftTrainRows{} unique records across the five objective types (T1--T5: \PeftTrainLone, \PeftTrainLtwo, \PeftTrainLthree, \PeftTrainLfour, \PeftTrainLfive). The records encode homologous and control sequences, multi-copy windows, rearrangements, candidate haplotypes and repeat arrays; they are synthetic training examples rather than recovered human-locus data. The same frozen archive, manifest and executable are provided for reproduction.
+
+We excluded all motifs observed at test repeat loci and screened sequence-bearing training records against both test strands. Sampled 20-bp strides rejected candidates with test 20-mer containment at or above $0.05$ (accepted maximum \PeftKmerMax). The archive hash, byte count, task counts and optimization configuration are stored with the run. Test labels were not used in optimization.
+
+We removed 1,608 records with 20-mer containment at or above 0.05 against the 62,218 test 20-mers (maximum retained, 0.0495). Two rounds of global Needleman--Wunsch alignment on both strands retained sequences with identity $<75\%$, removing 1,155 records across 82 loci ($15{,}296 \to 14{,}845 \to 14{,}141$; Supplementary Table~S1). Of \ValStrIntendedTrain{} intended STRchive training loci, \ValStrRealizedTrain{} contributed items. The coordinate recorded for \textit{NAXE}, a gene on chr1q22, exceeded the length of GRCh38 chromosome 15 (\texttt{chr15:156591766-156591783}; 0 items). Reference and pathogenic motifs differed at \ValStrReplace{}/59 loci, including \textit{RFC1}, \textit{BEAN1}, \textit{DAB1} and \textit{SAMD12} in the test set (Supplementary Table~S8).
+
+\lead{Residual sequence similarity} We used Edlib to screen both strands after filtering \citep{sosic2017edlib} (Supplementary Table~S1). Screen~A aligned all $555 \times 4{,}903 = 2{,}721{,}165$ representative pairs globally ($0/555 \ge 75\%$; median 51.1\%, 95th percentile 68.2\%, maximum 73.9\%). Screen~B aligned all $1{,}768 \times 35{,}156$ unique constituent blocks globally (\ValPartBSevFive{} items $\ge 75\%$, four $\ge 80\%$, maximum 88.86\% on flank block \texttt{s1\_tail}, zero in T4). Screen~C scanned 400-bp windows at block starts, centers, and ends at $\ge 80\%$ semi-global identity plus exact substring checks (zero full duplicates; one 200-bp noncoding spacer in T2-0007, key \texttt{L2-0007}). Screens B and C flagged \ValOrigBUC{} items initially and \ValExpBUC{} items across \ValExpBULoci{} sources under expanded sampling. For the most restrictive sensitivity analysis, we excluded all items from sources linked to expanded hits, whether or not the individual item was flagged. We evaluated the archived calibrations on the remaining \LinkedN{} items.
+
+\lead{Input checks and shortcut controls} We inspected the sequence and task fields supplied by the evaluation scripts (\codepath{eval\_\allowbreak{}general\_\allowbreak{}llms.py}, \codepath{eval\_\allowbreak{}evo2\_\allowbreak{}v1\_\allowbreak{}hard.py}, \codepath{eval\_\allowbreak{}evo2\_\allowbreak{}40b\_\allowbreak{}v1\_\allowbreak{}hard.py}, \codepath{eval\_\allowbreak{}caduceus\_\allowbreak{}v1\_\allowbreak{}hard.py}, and \codepath{eval\_\allowbreak{}extra\_\allowbreak{}dna\_\allowbreak{}models.py}). We checked for \texttt{item\_id} ordinals, \texttt{subtask}, \texttt{locus\_id}, gene symbols and cross-item ordering. The blinded files \codepath{items\_\allowbreak{}blind.jsonl} and \codepath{seqs\_\allowbreak{}blind.fa} use randomized identifiers and omit identifying metadata. We compared a heuristic with access to metadata (\codepath{no\_\allowbreak{}seq\_\allowbreak{}leaky}) with the blinded length-only rule (\codepath{no\_\allowbreak{}seq\_\allowbreak{}blind}). For the variable-flank control, we generated \NumRedraws{} items per STRchive test locus (\ValStrTest{} loci, $n=75$), drawing flank lengths independently from 450 to 2,200\,bp and randomizing distractor positions.
+
+\subsection{DNA language models, adaptation and reference methods}\label{sec:methods_models}
+
+\lead{DNA language models} We evaluated six pretrained models. To obtain task predictions, we applied fixed decoding rules to model-specific likelihoods: single-base conditional log probabilities from Evo~2 (7B, 40B) \citep{brixi2026evo2}; per-base-normalized 6-mer log probabilities from GENERator-3B \citep{wu2025generator}; sliding-window likelihoods on long T2 inputs for Genos-1.2B and Genos-10B \citep{genosteam2026genos}; and 16-bp strided masked pseudo-log-likelihoods \citep{salazar2020mlm} for Caduceus-PS \citep{schiff2024caduceus}.
+
+\lead{Decoder calibration} To distinguish the effect of a decision threshold from that of the underlying likelihoods, we fitted 11 task-decoding parameters per model exclusively on training-split subsets (\codepath{train\_\allowbreak{}calib\_\allowbreak{}base\_\allowbreak{}v1.py}). These included two logistic calibration parameters on T1a, one similarity cutoff on T1b, two peak-detection parameters on T2, four rearrangement/breakpoint thresholds on T3, and two flanking-NLL baseline thresholds on T5. T4 used an argmax copying rule with no free thresholds. We froze the fitted decoders and evaluated them once on the test set. The benchmark comprised 555 test items, with an additional 75 variable-flank T5 items. For the three models added in this revision, we applied the same fixed T5 decoder thresholds (21-bp smoothing cutoff 0.65 and 5-bp snapping cutoff 0.72), generated predictions on the unchanged sequences and scored them with the frozen scorer. The original 555-item submissions were not modified (Table~\ref{t:dna}; Supplementary Table~S10).
+
+\lead{Supervised adaptation with PEFT} We applied standard PEFT BF16 LoRA \citep{hu2022lora} to Evo~2 7B with rank 16, scale 32 and 70 gradient steps. Adapters targeted 133 linear projections (32.64M trainable parameters), leaving the backbone and fixed decoder otherwise unchanged. The five shared objectives were weighted as recorded in the training code. Each step used task batches of 24, 6, 8, 2 and 24 for T1--T5 (475,136 model tokens), with gradient checkpointing across 32 blocks. AdamW used a peak learning rate of $8\times10^{-5}$ and weight decay 0.02. The deterministic sampling configuration is stored in the public run configuration. Evaluation used Original All-5 scoring with the same fixed decoder as the base model; no additional decoder calibration was introduced.
+
+\lead{Task-specific sequence algorithms} We supplied blinded nucleotide sequences to the algorithms. In T1, we used Edlib \citep{sosic2017edlib} to compute the edit distance $d$ on both strands. With $L$ the longer sequence length, we mapped similarity $s = 1 - d/L$ to $[1 + \exp(-(s - 0.72)/0.04)]^{-1}$ in T1a and formed connected components at $s \ge 0.72$ in T1b. In T2, we iterated semi-global alignment and interval masking to locate complete copies, then called PSVs by global Needleman--Wunsch alignment. In T3, windowed match likelihoods and reverse-complement profiles were used to classify rearrangements and locate EBIs.
+
+In T4, a variable-site Li--Stephens copying model \citep{li2003stephens} compared zero-, single-, and double-crossover ($\mathrm{A}\!\to\!\mathrm{B}\!\to\!\mathrm{A}$) paths at substitution rate 0.012 (switch penalties of 8.5 and 14.5 log-likelihood units). In T5, cyclic dynamic programming localized repeat arrays and internal interruptions \citep{benson1999trf}, scanning flanks within $\pm 3$ copies of the initial junction for compound arrays.
+\lead{Exploratory LLM comparisons and output budgets} We queried nine reasoning LLMs (GPT-6.3-Astra, Claude-Opus-5.5, Kimi-K3.1-Pro, Qwen4-Max, GLM-5.4, MiniMax-M4, DeepSeek-V4.1-Flash-1214, DeepSeek-V4.1-Flash, and HY4) separately for each item using structured JSON prompts. The specified settings were \texttt{temperature = 0}, \codepath{reasoning\_\allowbreak{}effort = "low"} and no external code or alignment tools (\texttt{tools = false}). The historical runs used mixed output budgets. We distinguished the protocol ceiling (\codepath{declared\_cap}), the requested maximum (\codepath{max\_\allowbreak{}tokens\_\allowbreak{}used}) and the reported completion count (\codepath{completion\_\allowbreak{}tokens}). A request above the declared ceiling does not imply that the response consumed more than that ceiling.
+
+The 4,995 archived summaries count model--item pairs, not individual requests or retries. Each records the API model identifier, stopping reason, parsing status, prompt, completion and reasoning token counts, and latency. We distinguished normal stops, parseable outputs recovered after a length stop and unresolved truncations (Table~\ref{t:llm}; Supplementary Table~S9). The detailed records and protocol hashes are in \codepath{data/\allowbreak{}audit/\allowbreak{}llm\_\allowbreak{}4995\_\allowbreak{}protocol\_\allowbreak{}audit.jsonl.gz} and \codepath{MODEL\_\allowbreak{}PROVENANCE\_\allowbreak{}AND\_\allowbreak{}AUDIT.md}, respectively. The protocol describes the intended settings, not uniform compliance across historical runs.
+
+\subsection{Original scoring and post hoc sensitivity analyses}\label{sec:methods_scoring}
+
+\lead{Original All-5} Reference answers and original scores follow the archived generator (\codepath{build\_\allowbreak{}bench\_\allowbreak{}v1\_\allowbreak{}hard.py}) and scorer (\codepath{score\_\allowbreak{}v1\_\allowbreak{}hard.py} with the v1.1 strict wrapper). We checked the scoring files against \texttt{SHA256SUMS.txt}. Original All-5 (Equal) is 100 times the unweighted mean of the five track scores. Each track averages its components on a $[0,1]$ scale (18 components in total; Table~\ref{t:2}). Geo uses a within-track geometric mean with a $10^{-4}$ floor and omits T1b ARI and T3 compactness. Missing and unrecovered truncated outputs receive zero credit in end-to-end scoring. In T3 they count as false negatives rather than negative-control calls. An empty submission scores \ValAllAbstainStrict{} on Equal and 0.01 on Geo.
+
+\lead{Paralogs and copy localization} T1a averages $\max(0, 2\,\mathrm{AUROC}-1)$ and $\max(0, 1 - 4\,\mathrm{MSE})$, where MSE is the mean squared error. T1b averages greedy group F1 at intersection over union ($\mathrm{IoU}\ge 0.85$) and the nonnegative adjusted Rand index, $\max(0,\mathrm{ARI})$. T2 averages macro exact copy-number accuracy across $\mathrm{CN}\in\{3,4,5,6\}$, an exponential edge score and per-item PSV F1 ($\pm 2$\,bp, $\ge 2$ shared alleles, at most 40 reference sites). The edge score is $\sum \exp(-e/80)/\max(C_{\mathrm{pred}},C_{\mathrm{ref}})$, where $e$ is the mean absolute error of the two endpoints in base pairs for a matched copy ($\mathrm{IoU}\ge 0.5$). The denominator is the larger of the predicted and reference copy counts.
+
+\lead{Rearrangements and recombination} T3 averages five-class macro F1, joint event and donor accuracy, EBI hit rate on positives ($n=100$) and compactness $\exp[-(w+10d)/600]$, where $w$ is the predicted interval width and $d$ its distance from the EBI. T4 (\codepath{score\_\allowbreak{}l5\_\allowbreak{}item}) averages three components. The indicator $\mathbf{1}_{\mathrm{exact,sim}} \in \{0,1\}$ requires the recorded mode and ordered parents to match. When $\mathbf{1}_{\mathrm{exact,sim}}=1$, switch localization receives grades $\{1.00, 0.70, 0.35, 0.10, 0.00\}$ at distances of $\{0, 1\text{--}50, 51\text{--}150, 151\text{--}300, >300\}$\,bp from the EBI, respectively. The third component is the Brier skill score
+\begin{equation}
+\mathrm{BS}_{\mathrm{orig}} = \max\!\bigl(0,\, 1 - 4(c - \mathbf{1}_{\mathrm{exact,sim}})^2\bigr),
+\end{equation}
+where $c \in [0,1]$ denotes the reported confidence in the predicted \texttt{(mode, parent1, parent2)} triple.
+
+\lead{Tandem repeats} For T5, we treated cyclic rotations of a motif and their reverse complements as equivalent. The T5 score averages motif accuracy, composition accuracy, localization of both ends within one motif unit and the graded primary-tract count score conditional on a motif match.
+
+\lead{Alternative scoring rules} We rescored frozen predictions for \textbf{Revised All-5}, \textbf{Revised T1--T4} and \textbf{Revised T2--T5}. We replaced the T2 boundary component and the T4 target as follows:
+\begin{enumerate}\setlength{\rightskip}{0pt plus 1.4em}
+\item \textbf{exact-boundary T2 (\texttt{T2 exact}).} We tested endpoint tolerances $k \in \{0,1,2,5,10,20,40,80\}$\,bp. A greedy one-to-one match ($\mathrm{IoU}\ge 0.5$) between a predicted $[s_p,e_p)$ and a reference interval $[s_r,e_r)$ meets tolerance $k$ if $\max(|s_p-s_r|,|e_p-e_r|) \le k$. The all-copy indicator $\mathbf{1}_{\mathrm{all}}(k)$ equals 1 if and only if $C_{\mathrm{pred}} = C_{\mathrm{ref}}$ and all copies satisfy tolerance $k$. At $k=0$\,bp, $\mathbf{1}_{\mathrm{all}}(0) = \mathbf{1}\{\mathcal{I}_{\mathrm{pred}}=\mathcal{I}_{\mathrm{ref}}\}$ defines the exact boundary component of exact-boundary T2. Arm~D scores $100 \times (1.0000 + 0.7800 + 0.9602)/3 = 91.34$.
+
+We also scored individual copies. The quantity $r_m(k) = n_{m,\le k}/\max(C_{\mathrm{pred},m},C_{\mathrm{ref},m},1)$ is the recovery fraction for item $m$, with $n_{m,\le k}$ the number of matches within tolerance. Averaging over 100 equally weighted windows gives $\bar{r}_{\mathrm{item}}(0) = 94.12\%$ for alignment versus $56.58\%$ for Astra, yielding Revised All-5 scores of $87.33$ versus $84.67$ and $\Delta = -2.66$. Pooling all 450 reference copies weights six-copy items twice as heavily as three-copy items, giving $424/450 = 94.22\%$ versus $245/450 = 54.44\%$ and $\Delta = -2.80$ (\Fig{psv_hybrid}c,d).
+\item \textbf{compatible-history T4 (\texttt{T4 compatible}).} We reconstructed the 4,000-bp offspring sequence before adding noise. For each item, we enumerated generator-permitted \texttt{(mode, parent1, parent2)} triples and associated EBIs that reproduced every base (\codepath{build\_\allowbreak{}bench\_\allowbreak{}v1\_\allowbreak{}hard.py}). Equivalent cut positions did not count as distinct triples.
+
+Candidates included intact haplotypes ($h \in \{0..7\}$) and single crossovers between parents with $\ge 8$ polymorphic differences. If no pair qualified, the generator used pair $(0,1)$. For $D$ differences, the cut was $c = \mathrm{diffs}[i]$ with $i \in [\min(D-2,\max(2,\lfloor 0.14D\rfloor)),\, \min(D-2,\lfloor 0.86D\rfloor)]$. For $D=1$, index $-1$ selects the sole SNP (position 1,048 in T4-0002). The compatible interval $[0,1048]$ includes mathematically equivalent cuts beyond the sampled position. Double crossovers used pairs differing at $\ge 12$ SNPs or the four most divergent pairs.
+
+A prediction matching any compatible triple receives $\mathbf{1}_{\mathrm{exact,compat}} = 1$ and the highest switch grade across compatible EBIs for that triple. For confidence scoring, $c$ again denotes confidence, not a cut position. We used $\mathrm{BS}_{\mathrm{compat}} = \max\bigl(0,\, 1 - 4(c - \mathbf{1}_{\mathrm{exact,compat}})^2\bigr)$ and retained $\mathrm{BS}_{\mathrm{orig}}$ in a sensitivity analysis.
+\end{enumerate}
+
+\lead{Six-arm T2 intervention} We scored PSVs in all 100 windows at exact query positions ($0$\,bp) and with $\pm 2$-bp tolerance (Table~\ref{t:psv_arms}; \Fig{psv_hybrid}a,b). Arms A and B used global Needleman--Wunsch calling on true simulated intervals and on intervals from semi-global Edlib alignment, respectively. C1 used Astra's direct JSON calls. C2 projected the raw intervals onto query coordinates without realignment. C3 aligned each extracted copy globally to the query without changing the interval. D refined each endpoint locally within $\pm 30$\,bp by semi-global Edlib alignment (\texttt{HW}) before global alignment. In separate controls, we shifted the true non-query intervals by $\Delta \in \{+1, +2, +5, +10, +20, +40\}$\,bp without (E0) or with (E1) global realignment.
+
+\subsection{Paired bootstrap inference and equivalence testing}\label{sec:methods_stats}
+
+We used the archived weights (\codepath{stats\_\allowbreak{}and\_\allowbreak{}bootstrap\_\allowbreak{}v3\_\allowbreak{}audit.py}; \BootCount{} replicates) for paired nonparametric bootstrap inference \citep{efron1993bootstrap} under two designs (Table~\ref{t:audit}; Supplementary Table~S2). The stratified bootstrap resampled \ValNStratClusters{} task--source clusters independently within tasks. The unified bootstrap resampled \ValNGlobalLoci{} sources across all five tasks together. We used identical weights for both members of each pair to obtain 95\% percentile confidence intervals and mean-centered, two-sided Hall--Wilson $p$ values \citep{hall1991bootstrap},
+\begin{equation}
+p = \frac{1 + \sum_{b=1}^{B} \mathbf{1}\!\left\{|d_b^* - \bar{d}^*| \ge |d|\right\}}{B + 1},
+\end{equation}
+where $d$ is the observed difference, $d_b^*$ the difference in replicate $b$ and $\bar{d}^*$ the bootstrap mean. We applied this procedure to pairwise comparisons and to changes in score differences ($\Delta\Delta = \Delta_{\mathrm{audited}} - \Delta_{\mathrm{original}}$). We used the Benjamini--Hochberg procedure \citep{benjamini1995fdr} for the contrast families reported in Supplementary Table~S2. For T4, we also omitted each of the eight windows in turn and reported the range of estimates. The exploratory tolerance sweep used pointwise intervals and unadjusted tests, not simultaneous inference.
+
+We assessed equivalence post hoc using bootstrap TOST with margins $\pm\delta \in \{\pm 1.0, \pm 2.0\}$ composite points. These margins correspond to $0.88$ and $1.75$ times the paired bootstrap standard error ($\mathrm{SE} = 1.14$ points on Original All-5) or a 5--10 point change in one track with the other four held fixed. We calculated $p_{\mathrm{TOST}}(\delta) = \max\bigl(\Pr^*(d^* \le -\delta),\, \Pr^*(d^* \ge +\delta)\bigr)$.
+
+\lead{Use of generative AI} A generative AI assistant accessed through Codar assisted with checks of the audit, statistical and plotting scripts, English-language editing, preparation of the benchmark schematic and \LaTeX{} preparation. The accompanying package includes frozen records, analysis scripts and figure source tables.
+
+\backmatter
+\begingroup
+\fontsize{8.8bp}{10.1bp}\selectfont\raggedright
+\setlength{\parindent}{0pt}\setlength{\parskip}{2.2bp}
+\vspace{4bp}
+\noindent\textbf{Supplementary information.} Supplementary Sections~A--G and Tables~S1--S10 accompany this manuscript.\par
+\noindent\textbf{Data and code availability.} Evaluation code, benchmark generators, scoring and statistical scripts, figure-source tables and validation utilities are available at \href{https://github.com/SpeedAI-Lab/Codar-DNA-Bench}{\codepath{https://\allowbreak{}github.com/\allowbreak{}SpeedAI-Lab/\allowbreak{}Codar-DNA-Bench}}. The Codar-DNA-Bench v1.1 dataset and evaluation package---including the 555 test items, blinded evaluation files, 75 variable-flank controls, the full 14,141-record synthetic training archive, manifest and audit (\codepath{data/train/\allowbreak{}reconstructed/}), datasheet \citep{gebru2021datasheets}, SHA-256 checksums, 4,995 model--item audit records, archived predictions and the selected Evo~2 7B PEFT LoRA adapter---is hosted at \href{https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench}{\codepath{https://\allowbreak{}huggingface.co/\allowbreak{}datasets/\allowbreak{}SpeedAI-Lab/\allowbreak{}Codar-DNA-Bench}} and is also included in the accompanying release archive (\codepath{benchmark\_\allowbreak{}release/}).\par
+\noindent\textbf{Author contributions.} Z.Y.\ conceived the study, constructed the benchmark datasets and baseline algorithms, and executed the computational evaluations. Z.F., Y.L., Y.Z., Y.F., P.L., J.Z., Y.Y., R.Z., and J.L.\ contributed to genomic locus auditing, biological validation, statistical analysis, and manuscript revision. All authors read and approved the final manuscript.\par
+\noindent\textbf{Funding.} SpeedAI provided access to NVIDIA H20 GPU compute infrastructure for this study.\par
+\noindent\textbf{Competing interests.} Y.L.\ is the Chief Executive Officer of SpeedAI, and Z.F.\ is its Chief Technology Officer. The remaining authors declare no competing interests.\par
+\noindent\textbf{Ethics declaration.} No additional ethics approval was required for this computational analysis of publicly available human reference and population genomic datasets and simulated structural events. No human participants were recruited.\par
+\endgroup
+
+\bibliography{references}
+\end{document}

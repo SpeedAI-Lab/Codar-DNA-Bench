@@ -1,0 +1,60 @@
+Gene,Split,GRCh38 coordinate,Ref.,Canon.,Listed pathogenic,Match,Associated clinical phenotype
+ATXN10,Test (held-out),chr22:45795355-45795424,ATTCT,AATAG,ATTCT,Yes,Spinocerebellar Ataxia Type 10
+C9orf72,Test (held-out),chr9:27573484-27573546,GGCCCC,CCCCGG,GGCCCC,Yes,Frontotemporal dementia (FTD) and/or amyotrophic lateral sclerosis (ALS)
+CNBP,Test (held-out),chr3:129172577-129172659,CAGG,AGGC,CAGG,Yes,Myotonic Dystrophy Type 2
+CSTB,Test (held-out),chr21:43776443-43776479,CGCGGGGCGGGG,CCCCGCCCCGCG,CGCGGGGCGGGG,Yes,Progressive Myoclonic Epilepsy Type 1 (EPM1) Unverricht-Lundborg Disease (ULD)
+NOP56,Test (held-out),chr20:2652733-2652757,GGCCTG,AGGCCC,GGCCTG,Yes,Spinocerebellar ataxia type 36
+PRNP,Test (held-out),chr20:4699397-4699493,GGTGGTGG...(24bp),ACCACCAT...(24bp),CCTCATGGTGGT...,Yes,Creutzfeldt-Jakob disease
+RFC1,Test (held-out),chr4:39348425-39348483,AAAAG,AAAAG,AAGGG;ACAGG;...,No (ref),"Cerebellar ataxia, neuropathy, and vestibular areflexia syndrome"
+AFF2,Test,chrX:148500605-148500753,GCC,CCG,GCC,Yes,"Fragile X syndrome, FRAXE type"
+AR,Test,chrX:67545317-67545419,GCA,AGC,GCA,Yes,"Spinal and bulbar muscular atrophy, Kennedy Disease"
+ATN1,Test,chr12:6936717-6936775,CAG,AGC,CAG,Yes,Dentatorubral-Pallidoluysian Atrophy
+ATXN1,Test,chr6:16327634-16327724,CTG,AGC,CTG,Yes,Spinocerebellar Ataxia Type 1
+ATXN2,Test,chr12:111598950-111599019,CTG,AGC,CTG,Yes,Spinocerebellar Ataxia Type 2
+ATXN3,Test,chr14:92071012-92071053,CTG,AGC,CTG,Yes,Spinocerebellar Ataxia Type 3/Machado-Joseph Disease
+ATXN7,Test,chr3:63912685-63912716,CAG,AGC,CAG,Yes,Spinocerebellar Ataxia Type 7
+ATXN8OS,Test,chr13:70139383-70139429,CTG,AGC,CTG,Yes,Spinocerebellar Ataxia Type 8
+BEAN1,Test,chr16:66490397-66490466,AATAA,AAAAT,TGGAA;TAGAA,No (ref),Spinocerebellar Ataxia Type 31
+DAB1,Test,chr1:57367044-57367125,AAAAT,AAAAT,GAAAT,No (ref),Spinocerebellar Ataxia Type 37
+DMPK,Test,chr19:45770204-45770266,CAG,AGC,CAG,Yes,Myotonic Dystrophy Type 1
+FGF14,Test,chr13:102161577-102161726,GAA,AAG,GAA,Yes,Spinocerebellar ataxia 27B
+FMR1,Test,chrX:147912037-147912111,CGG,CCG,CGG,Yes,"Fragile X syndrome (FXS), fragile X-associated tremor/ataxia syndrome (FXTAS), and fragile X-associated primary ovarian insufficiency FXPOI/POF1"
+FXN,Test,chr9:69037286-69037304,GAA,AAG,GAA,Yes,Friedreich ataxia
+HTT,Test,chr4:3074877-3074940,CAG,AGC,CAG,Yes,Huntington disease
+NOTCH2NLC,Test,chr1:149390803-149390842,GGC,CCG,GGC,Yes,"Neuronal intranuclear inclusion disease, Alzheimer disease and parkinsonism phenotype"
+SAMD12,Test,chr8:118366813-118366918,TAAAA,AAAAT,TGAAA,No (ref),Familial adult myoclonic epilepsy type 1
+TBP,Test,chr6:170561907-170562017,GCA,AGC,GCA,Yes,Spinocerebellar ataxia type 17
+ABCD3,Train,chr1:94418422-94418444,GCC,CCG,GCC,Yes,Oculopharyngodistal myopathy
+AFF3,Train,chr2:100104799-100104824,GCC,CCG,GCC,Yes,Intellectual disability associated with fragile site FRA2A
+CACNA1A,Train,chr19:13207859-13207898,CTG,AGC,CTG,Yes,Spinocerebellar Ataxia Type 6
+CBL,Train,chr11:119206289-119206322,CGG,CCG,CGG,Yes,Jacobsen syndrome (FRAX11B fragile site)
+COMP,Train,chr19:18786034-18786049,GTC,ACG,GTC,Yes,"Multiple epiphyseal dysplasia, Pseudoachondroplasia"
+DIP2B,Train,chr12:50505002-50505022,GGC,CCG,GGC,Yes,"Intellectual developmental disorder, FRA12A type"
+DMD,Train,chrX:31284557-31284605,TTC,AAG,TTC,Yes,Duchenne muscular dystrophy
+EIF4A3,Train,chr17:80147059-80147139,CCTCGCTG...(20bp),ACAGCGAG...(20bp),CCTCGCTGTGCC...,Yes,Richieri-Costa-Pereira syndrome
+GIPC1,Train,chr19:14496041-14496074,CCG,CCG,CCG,Yes,Oculopharyngodistal myopathy
+GLS,Train,chr2:190880873-190880920,GCA,AGC,GCA,Yes,Glutaminase deficiency
+JPH3,Train,chr16:87604283-87604329,CTG,AGC,CTG,Yes,Huntington disease-like 2
+LRP12,Train,chr8:104588972-104588999,CGC,CCG,CGC,Yes,Oculopharyngodistal myopathy type 1
+MARCHF6,Train,chr5:10356339-10356411,TTTTA,AAAAT,TTTCA,No (ref),Familial adult myoclonic epilepsy type 3
+MUC1,Train,chr1:155188487-155192239,C,C,C,Yes,Autosomal dominant tubulointerstitial kidney disease
+NAXE,Train (0 rows*),chr15:156591766-156591783*,GGGCC,CCCGG,GGGCC,Yes,"NAXE-related mitochondrial encephalopathy (NAXE resides on chr1q22; misassigned chr15 coordinate exceeds chr15 length, excluded)*"
+NIPA1,Train,chr15:22786677-22786701,GCG,CCG,GCG,Yes,Amyotrophic lateral sclerosis
+NUTM2B-AS1,Train,chr10:79826383-79826404,GGC,CCG,GGC,Yes,Oculopharyngeal myopathy with leukoencephalopathy 1
+POLG,Train,chr15:89333589-89333629,GCT,AGC,GCT,Yes,"Progressive external ophthalmoplegia, Parkinson's disease"
+PPP2R2B,Train,chr5:146878728-146878759,GCT,AGC,GCT,Yes,Spinocerebellar ataxia type 12
+PRDM12,Train,chr9:130681606-130681639,GCC,CCG,GCC,Yes,Hereditary sensory and autonomic neuropathy type VIII
+RAI1,Train,chr17:17808359-17808460,TTTTA,AAAAT,TTTCA,No (ref),Familial adult myoclonic epilepsy type 8
+RAPGEF2,Train,chr4:159342527-159342618,TTTTA,AAAAT,TTTCA,No (ref),Familial adult myoclonic epilepsy type 7
+RILPL1,Train,chr12:123533720-123533755,GGC,CCG,GGC,Yes,Oculopharyngodistal myopathy type 4
+STARD7,Train,chr2:96197067-96197121,AAAAT,AAAAT,AAATG,No (ref),Familial adult myoclonic epilepsy 2
+TAF1,Train,chrX:71453055-71453129,AGAGGG,AGAGGG,AGAGGG,Yes,"X-linked dystonia-parkinsonism (XDP) a.k.a. Dystonia 3, torsion, X-linked (DYT3)"
+TCF4,Train,chr18:55586155-55586227,CAG,AGC,CAG,Yes,Fuchs endothelial corneal dystrophy 3
+THAP11,Train,chr16:67842863-67842950,CAG,AGC,CAG,Yes,Spinocerebellar ataxia
+TNRC6A,Train,chr16:24613439-24613532,TTTTA,AAAAT,TTTCA,No (ref),Familial adult myoclonic epilepsy type 6
+VWA1,Train,chr1:1435798-1435818,GGCGCGGAGC,AGCGGCGCGG,GGCGCGGAGC,Yes,"Neuronopathy, distal hereditary motor, autosomal recessive 7"
+XYLT1,Train,chr16:17470907-17470922,GCC,CCG,GCC,Yes,Baratela-Scott Syndrome/Desbuquois dysplasia 2
+YEATS2,Train,chr3:183712188-183712222,TTTTA,AAAAT,TTTCA,No (ref),Familial adult myoclonic epilepsy 4
+ZFHX3,Train,chr16:72787695-72787758,GCC,CCG,GCC,Yes,Spinocerebellar ataxia 4
+ZNF713,Train,chr7:55887601-55887639,GCG,CCG,GCG,Yes,Autism spectrum disorder associated with fragile site FRA7A
+pre-MIR7-2,Train,chr15:88569434-88569449,AAAC,AAAC,AAAC,Yes,Nongoitrous congenital hypothyroidism-3

@@ -1,0 +1,55 @@
+{
+  "xover_(0,1)": {
+    "n": 25,
+    "mean_p1_p2_snps": 2.84,
+    "min_p1_p2_snps": 1,
+    "max_p1_p2_snps": 6,
+    "n_window_max_pair_lt8": 25,
+    "loci": {
+      "LENSG00000099984": 9,
+      "LENSG00000099974": 6,
+      "LENSG00000078747": 5,
+      "LENSG00000159110": 5
+    }
+  },
+  "xover_other": {
+    "n": 25,
+    "mean_p1_p2_snps": 9.64,
+    "min_p1_p2_snps": 8,
+    "max_p1_p2_snps": 13,
+    "n_window_max_pair_lt8": 0,
+    "loci": {
+      "LENSG00000104972": 5,
+      "LENSG00000167306": 8,
+      "LENSG00000182093": 7,
+      "LENSG00000101049": 5
+    }
+  },
+  "double_xover_(0,1)": {
+    "n": 1,
+    "mean_p1_p2_snps": 9.0,
+    "min_p1_p2_snps": 9,
+    "max_p1_p2_snps": 9,
+    "n_window_max_pair_lt8": 0,
+    "loci": {
+      "LENSG00000104972": 1
+    }
+  },
+  "double_xover_other": {
+    "n": 29,
+    "mean_p1_p2_snps": 7.24,
+    "min_p1_p2_snps": 3,
+    "max_p1_p2_snps": 13,
+    "n_window_max_pair_lt8": 16,
+    "loci": {
+      "LENSG00000099974": 4,
+      "LENSG00000159110": 4,
+      "LENSG00000078747": 5,
+      "LENSG00000101049": 3,
+      "LENSG00000167306": 3,
+      "LENSG00000099984": 3,
+      "LENSG00000104972": 3,
+      "LENSG00000182093": 4
+    }
+  }
+}

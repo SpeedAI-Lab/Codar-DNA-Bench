@@ -1,0 +1,7 @@
+arm_id,label,exact_bounds_pct,mean_err_bp,psv_f1_tol2,psv_f1_exact0,fp_tol2,fp_exact0,fn_exact0
+A,A: True reference intervals + NW,100.0,0.0,0.9607,0.9602,157,159,159
+B,B: Semi-global alignment + NW,81.0,0.04,0.9602,0.9598,159,161,161
+C1,C1: Astra direct JSON PSV calls,16.0,2.57,0.8333,0.689,662,1239,1246
+C2,C2: Astra raw slice (no NW),16.0,2.57,0.272,0.242,2912,3032,3032
+C3,C3: Astra raw + global NW only,16.0,2.57,0.954,0.9535,184,186,186
+D,D: Astra + local HW (±30 bp) + NW,78.0,0.52,0.9602,0.9598,159,161,161
