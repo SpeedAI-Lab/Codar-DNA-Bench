@@ -76,7 +76,8 @@
   ],
   "repositories": {
     "github": "https://github.com/SpeedAI-Lab/Codar-DNA-Bench",
-    "huggingface": "https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench"
+    "huggingface": "https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench",
+    "modelscope": "https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench"
   },
   "gpu_training_rerun": false,
   "page_counts": {

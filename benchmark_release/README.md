@@ -7,6 +7,7 @@ Official code, frozen human-reference-derived evaluation benchmark (`N = 555` te
 
 - **GitHub Repository:** https://github.com/SpeedAI-Lab/Codar-DNA-Bench
 - **Hugging Face Dataset & PEFT Adapter:** https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench
+- **ModelScope Dataset & PEFT Adapter:** https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench
 
 ## 1. Repository Layout
 

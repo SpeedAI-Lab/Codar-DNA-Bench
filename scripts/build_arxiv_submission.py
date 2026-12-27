@@ -96,7 +96,7 @@ def main() -> None:
         target = ROOT / "build.sh"
         target.write_text("#!/bin/sh\nset -eu\ncd \"$(dirname \"$0\")/manuscript\"\nfor n in arxiv_main supplement; do\n  for pass in 1 2 3; do\n    pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode -recorder \"$n.tex\"\n    if [ \"$pass\" = 1 ] && [ \"$n\" = arxiv_main ]; then bibtex \"$n\"; fi\n  done\ndone\npdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory=../figures ../scripts/Figure1.tex\n")
     (ROOT / "deployment").mkdir(exist_ok=True)
-    (ROOT / "deployment/UPLOAD_CHECKLIST.md").write_text("# Release & arXiv delivery checklist\n\n`scripts/build_arxiv_submission.py` validates the retained frozen results, assembles the LaTeX source package and the data/code package, and checks every file in both archives. The source archive excludes intermediate output and contains the matching `arxiv_main.bbl`. Code and benchmark archives are synchronized with the private repositories `https://github.com/SpeedAI-Lab/Codar-DNA-Bench` and `https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench` (switch repository visibility from private to public when releasing the preprint). Before arXiv submission, confirm the article license, verify all author metadata, and inspect the PDF compiled by arXiv.\n")
+    (ROOT / "deployment/UPLOAD_CHECKLIST.md").write_text("# Release & arXiv delivery checklist\n\n`scripts/build_arxiv_submission.py` validates the retained frozen results, assembles the LaTeX source package and the data/code package, and checks every file in both archives. The source archive excludes intermediate output and contains the matching `arxiv_main.bbl`. Code and benchmark archives are synchronized with the private repositories `https://github.com/SpeedAI-Lab/Codar-DNA-Bench`, `https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench`, and `https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench` (switch repository visibility from private to public when releasing the preprint). Before arXiv submission, confirm the article license, verify all author metadata, and inspect the PDF compiled by arXiv.\n")
     import subprocess
     for test in ["sync_delivery_metadata.py", "export_tables.py", "check_sources.py", "validate_arxiv_revision.py"]:
         subprocess.run(["python3", "-B", str(ROOT / "scripts" / test)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
@@ -158,6 +158,7 @@ Optional secondary categories to consider: q-bio.QM; cs.LG.
 Comments: 22-page main article; 9-page Additional file 1; 8 main tables and 7 main figures.
 Code repository (currently private until release): https://github.com/SpeedAI-Lab/Codar-DNA-Bench
 Dataset & adapter repository (currently private until release): https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench
+ModelScope mirror (currently private until release): https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench
 Journal reference and DOI fields: leave blank unless the authors have an actual assigned record.
 
 Abstract:

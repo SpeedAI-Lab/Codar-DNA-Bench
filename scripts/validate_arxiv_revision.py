@@ -395,10 +395,11 @@ def validate() -> dict:
     assert "yf\\_pumc@163.com" in supplement and "luoyangyifei@speedai.com" in supplement and "lijx@buaa.edu.cn" in supplement
     gh_url = "https://github.com/SpeedAI-Lab/Codar-DNA-Bench"
     hf_url = "https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench"
-    assert f"\\href{{{gh_url}}}" in main and f"\\href{{{hf_url}}}" in main
+    ms_url = "https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench"
+    assert f"\\href{{{gh_url}}}" in main and f"\\href{{{hf_url}}}" in main and f"\\href{{{ms_url}}}" in main
     for doc_path in [ROOT / "README.md", RELEASE / "README.md", RELEASE / "HF_DATASET_CARD.md", RELEASE / "DATASHEET.md"]:
         doc_text = doc_path.read_text()
-        assert gh_url in doc_text and hf_url in doc_text, doc_path
+        assert gh_url in doc_text and hf_url in doc_text and ms_url in doc_text, doc_path
     expected_affiliations = ["SpeedAI", "Peking Union Medical College Hospital", "Tsinghua University", "Peking University", "Beihang University", "Air Force Medical University", "The First People's Hospital of Yunnan Province", "Kunming University of Science and Technology"]
     actual_affiliations = re.findall(r"\\affil\[\d+\]\{\\orgname\{([^}]+)\}\}", main)
     assert actual_affiliations == expected_affiliations, actual_affiliations
@@ -491,6 +492,7 @@ def validate() -> dict:
         "repositories": {
             "github": gh_url,
             "huggingface": hf_url,
+            "modelscope": ms_url,
         },
         "gpu_training_rerun": False,
     }

@@ -24,6 +24,7 @@ Codar-DNA-Bench evaluates whether DNA language models can distinguish, locate an
 - **Paper:** *Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome* (Zhuoxiao Yang, Yifan Fu\*, Yuen Zeng, Wenhao Fang, Peilin Li, Junye Zhang, Zhangchi Feng, Yangyifei Luo\*, Yuanlong Yan, Richong Zhang, and Jianxin Li\*)
 - **GitHub Repository:** https://github.com/SpeedAI-Lab/Codar-DNA-Bench
 - **Hugging Face Dataset Repository:** https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench
+- **ModelScope Dataset Repository:** https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench
 
 ## Evaluation input, labels and partitions
 

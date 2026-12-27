@@ -8,6 +8,7 @@ The article evaluates six pretrained DNA language models and one standard PEFT L
 
 - **Code & reproduction suite (GitHub):** https://github.com/SpeedAI-Lab/Codar-DNA-Bench
 - **Dataset, audit records & Evo 2 7B PEFT LoRA adapter (Hugging Face):** https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench
+- **Dataset, audit records & Evo 2 7B PEFT LoRA adapter (ModelScope):** https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench
 
 ## Layout
 
