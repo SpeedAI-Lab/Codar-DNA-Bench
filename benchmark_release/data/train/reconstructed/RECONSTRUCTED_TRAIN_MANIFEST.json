@@ -1,8 +1,0 @@
-{
-  "filename": "train_synthetic_recovery.jsonl.gz",
-  "note": "New synthetic recovery corpus; not the original train_v1_targeted.jsonl.gz archive.",
-  "records": 14141,
-  "sha256": "23f845dd4e97fab2a2d416b7ab63af9128040bcd0f45559a549aeb31364108a8",
-  "size_bytes": 17210374,
-  "uncompressed_sha256": "eb102ac44f98e135c04ed4e19065c7af3096f7a87af1330c8eccc21150336202"
-}

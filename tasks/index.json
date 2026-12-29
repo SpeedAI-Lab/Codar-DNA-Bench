@@ -1,0 +1,147 @@
+{
+  "benchmark": "Codar-DNA-Bench",
+  "version": "1.1",
+  "blind_contract": "blind-jsonl-fasta-v1.1",
+  "main_items": 555,
+  "control_items": 75,
+  "unique_human_loci": 119,
+  "track_locus_clusters": 182,
+  "atomic_metrics_total": 18,
+  "blind_inputs": {
+    "items_blind_sha256": "0f2cd6a8bab789907d3f00da1eff89a5d05429bacad84a77167665f106bfaf72",
+    "seqs_blind_sha256": "c55c055bb0969db44e9e88b63bbb0db7ddec287799a661a592f07262b080b2a2"
+  },
+  "tracks": {
+    "T1": {
+      "role": "main",
+      "title": "Paralog discrimination and multi-family segment clustering",
+      "items": 160,
+      "unique_loci": 74,
+      "scorer_group": "L1",
+      "payload_keys": [
+        "t1a",
+        "t1b"
+      ],
+      "upstream_source": "GRCh38 minimap2 paralogous blocks (80.0-95.5% identity)",
+      "atomic_metrics": [
+        "t1a_gini",
+        "t1a_brier_skill",
+        "t1b_group_f1",
+        "t1b_ari"
+      ],
+      "spec_path": "tasks/T1/spec.md",
+      "spec_sha256": "846baedcdb0353409113cb20967d57129225717005dc191b035663010284af00",
+      "rubric_path": "evaluation/T1/rubric.md",
+      "rubric_sha256": "878e31babd7d956dad67556bfe3b2b7530269b97065d3f764274c13bfc051b85"
+    },
+    "T2": {
+      "role": "main",
+      "title": "Multi-copy localization and paralogous sequence variant calling",
+      "items": 100,
+      "unique_loci": 32,
+      "scorer_group": "L2",
+      "payload_keys": [
+        "t2"
+      ],
+      "upstream_source": "GRCh38 multi-copy windows (CN in {3,4,5,6}, 450 true copies)",
+      "atomic_metrics": [
+        "count_macro_exact",
+        "boundary_edge_graded",
+        "psv_f1"
+      ],
+      "sensitivity_metrics": [
+        "t2_exact_0bp_allcopy"
+      ],
+      "spec_path": "tasks/T2/spec.md",
+      "spec_sha256": "0dde03005b30c578737228a607303f33fcb6dbccf2a0d9b81ae02c29f76dc1e2",
+      "rubric_path": "evaluation/T2/rubric.md",
+      "rubric_sha256": "5dcbbad45325b0df68f9201498bf4225bd47abb44956bcf7ec58481d990a4d8a"
+    },
+    "T3": {
+      "role": "main",
+      "title": "Homology-mediated structural rearrangements and EBI localization",
+      "items": 120,
+      "unique_loci": 43,
+      "scorer_group": "L3",
+      "payload_keys": [
+        "t3"
+      ],
+      "upstream_source": "GRCh38 paralogous donor templates (180-260 bp flanks)",
+      "atomic_metrics": [
+        "event_macro_f1",
+        "event_and_donor_acc",
+        "ebi_hit_rate",
+        "winkler_compactness"
+      ],
+      "spec_path": "tasks/T3/spec.md",
+      "spec_sha256": "087e470cb2e1f8eed7cfcddfd28c00a1bc71613c4c268a930065bfb76866d858",
+      "rubric_path": "evaluation/T3/rubric.md",
+      "rubric_sha256": "895613629ee8a952e0569ef40ec82624c6c2ea1be1371f49d22a4648da818f1a"
+    },
+    "T4": {
+      "role": "main",
+      "title": "Phased haplotype recombination attribution and switch intervals",
+      "items": 100,
+      "unique_loci": 8,
+      "scorer_group": "L5",
+      "payload_keys": [
+        "t5"
+      ],
+      "upstream_source": "Expanded 1000 Genomes 30x phased 4-kb windows (8 candidates/item)",
+      "atomic_metrics": [
+        "mode_and_parents_exact",
+        "switch_bp_strict",
+        "haplotype_brier_skill"
+      ],
+      "sensitivity_metrics": [
+        "t4_noiseless_sequence_compatible"
+      ],
+      "spec_path": "tasks/T4/spec.md",
+      "spec_sha256": "1d4143e88b16e09ae86c853d62b962dc5dae15ff0a1a7e62b85b3a095a743d1c",
+      "rubric_path": "evaluation/T4/rubric.md",
+      "rubric_sha256": "a4c99a8451cbf3fe7ddf3bd766a4699730024a6ae46494c54d74ecce432ed732"
+    },
+    "T5": {
+      "role": "main",
+      "title": "Pathogenic-locus tandem-repeat motif, structure, span, and copy parsing",
+      "items": 75,
+      "unique_loci": 25,
+      "scorer_group": "L6",
+      "payload_keys": [
+        "t6"
+      ],
+      "upstream_source": "STRchive v1 disease-associated human tandem-repeat loci (fixed 1,500-bp flanks)",
+      "atomic_metrics": [
+        "canonical_motif_acc",
+        "composition_acc",
+        "boundary_1motif_acc",
+        "count_dual_track"
+      ],
+      "spec_path": "tasks/T5/spec.md",
+      "spec_sha256": "5cd33c83e09ab2b9e0cc2ed08f6e9225de406be08faba99cc758fe9255e1e1fe",
+      "rubric_path": "evaluation/T5/rubric.md",
+      "rubric_sha256": "b8772e601ebe9e907217e2c650e87848212e1b9ba9a403dca3bb482aac4ab834"
+    },
+    "T5-VF": {
+      "role": "control",
+      "title": "Same-locus variable-flank (450-2,200 bp) STRchive shortcut-ablation control",
+      "items": 75,
+      "unique_loci": 25,
+      "scorer_group": "L6",
+      "payload_keys": [
+        "t6"
+      ],
+      "upstream_source": "STRchive v1 same 25 test loci with randomized 450-2,200 bp flanks",
+      "atomic_metrics": [
+        "canonical_motif_acc",
+        "composition_acc",
+        "boundary_1motif_acc",
+        "count_dual_track"
+      ],
+      "spec_path": "tasks/T5-VF/spec.md",
+      "spec_sha256": "cfa73886091c2b580158db8d290a6af8aecdb0a5abfd312dd8bf86583b4867b9",
+      "rubric_path": "evaluation/T5/rubric.md",
+      "rubric_sha256": "b8772e601ebe9e907217e2c650e87848212e1b9ba9a403dca3bb482aac4ab834"
+    }
+  }
+}

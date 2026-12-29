@@ -1,46 +1,0 @@
-[load] genos_10b from /cloud/cloud-s3fs/research/yangzx/dna_llm/runtime/checkpoints/genos_10b
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
-Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights:   3%|▎         | 3/111 [00:10<06:33,  3.65s/it]Loading weights:  11%|█         | 12/111 [00:21<02:45,  1.67s/it]Loading weights:  19%|█▉        | 21/111 [00:32<02:09,  1.44s/it]Loading weights:  27%|██▋       | 30/111 [00:42<01:45,  1.30s/it]Loading weights:  32%|███▏      | 36/111 [00:43<01:11,  1.05it/s]Loading weights:  35%|███▌      | 39/111 [00:54<01:43,  1.43s/it]Loading weights:  43%|████▎     | 48/111 [01:05<01:22,  1.31s/it]Loading weights:  44%|████▍     | 49/111 [01:05<01:18,  1.26s/it]Loading weights:  51%|█████▏    | 57/111 [01:16<01:09,  1.28s/it]Loading weights:  52%|█████▏    | 58/111 [01:16<01:04,  1.22s/it]Loading weights:  59%|█████▉    | 66/111 [01:27<00:57,  1.28s/it]Loading weights:  68%|██████▊   | 75/111 [01:37<00:44,  1.23s/it]Loading weights:  68%|██████▊   | 76/111 [01:38<00:41,  1.18s/it]Loading weights:  76%|███████▌  | 84/111 [01:48<00:33,  1.24s/it]Loading weights:  83%|████████▎ | 92/111 [01:49<00:15,  1.24it/s]Loading weights:  84%|████████▍ | 93/111 [01:59<00:24,  1.37s/it]Loading weights:  89%|████████▉ | 99/111 [01:59<00:11,  1.08it/s]Loading weights:  92%|█████████▏| 102/111 [02:10<00:13,  1.45s/it]Loading weights: 100%|██████████| 111/111 [02:10<00:00,  1.18s/it]
-[load] genos_10b: flash_attention_2
-[load] ready genos_10b; cuda_allocated_gb=20.54
-[score] windows 75 in 163.9s
-{
-  "model": "genos_10b",
-  "n": 75,
-  "decoder": "fixed",
-  "T5_variable_flank": 18.53,
-  "All5_variable_flank": 9.94,
-  "fixed_base_tracks": {
-    "L1": 7.76,
-    "L2": 11.26,
-    "L3": 9.54,
-    "L5": 2.6,
-    "L6": 15.88,
-    "main_total": 9.41
-  },
-  "atomic": {
-    "canonical_motif_acc": 0.24,
-    "composition_acc": 0.414667,
-    "boundary_1motif_acc": 0.0,
-    "boundary_iou_f1": 0.28394,
-    "count_dual_track": 0.086667
-  },
-  "decoder_parameters": {
-    "l6_sm_thr": 0.65,
-    "l6_snap_thr": 0.72
-  },
-  "elapsed_sec": 168.2,
-  "provenance": {
-    "repo": "BGI-HangzhouAI/Genos-10B",
-    "model_dir": "/cloud/cloud-s3fs/research/yangzx/dna_llm/runtime/checkpoints/genos_10b",
-    "input_items_sha256": "1a01cd1cc4ec2cb6244acd9a272ab246ea4c6e27c1500d20753382b46de25d23",
-    "input_seqs_sha256": "8152e6a3ab10122d453e7c75fde042196cdc3ca0ecd7bbeb26151aa173f29686",
-    "predictions_sha256": "b6e876c702b0f9846ab58ae0fc54e487cb969658d2f67a658c6dd29cb27face6",
-    "torch": "2.9.0+cu128",
-    "transformers": "5.9.0",
-    "cuda": "12.8",
-    "gpu": "NVIDIA H20",
-    "peak_allocated_gb": 27.224
-  }
-}
-[W1222 22:54:15.152514136 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

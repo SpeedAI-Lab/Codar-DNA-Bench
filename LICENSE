@@ -1,6 +1,6 @@
-MIT License (Code & Evaluation Scripts) / CC-BY-4.0 (Benchmark Datasets & Audit Manifests)
+MIT License
 
-Copyright (c) 2026 Codar Biomedical AI Research Group
+Copyright (c) 2026 SpeedAI Research Team
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -21,10 +21,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
-Dataset Notice:
-All benchmark items, sequence windows, ground-truth labels, split-isolation audit
-manifests, and precomputed model submissions under `data/` and `results/` are
-released under Creative Commons Attribution 4.0 International (CC-BY-4.0).
-Underlying public sequence sources originate from GRCh38, the expanded 1000
-Genomes Project 30x phased panel (Byrska-Bishop et al., Cell 2022), and STRchive
-(Hiatt et al., Genome Medicine 2025).
+Companion Dataset Notice:
+The benchmark sequence inputs, ground-truth labels, split-isolation audit
+manifests, and archived model submissions hosted in the companion dataset
+repositories (Hugging Face and ModelScope) are distributed under Creative
+Commons Attribution 4.0 International (CC BY 4.0), retaining upstream
+attributions to GRCh38, the expanded 1000 Genomes Project 30x phased panel
+(Byrska-Bishop et al., Cell 2022), and STRchive (Hiatt et al., Genome Medicine
+2025).
