@@ -8,7 +8,7 @@
 [![ModelScope](https://img.shields.io/badge/ModelScope-Dataset-6d28d9?style=for-the-badge)](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-f59e0b?style=for-the-badge)](https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench)
 [![GitHub](https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github)](https://github.com/SpeedAI-Lab/Codar-DNA-Bench)
-[![arXiv](https://img.shields.io/badge/arXiv-Preprint-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://speedai.com/research/codar-dna-bench)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.44391-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.44391)
 
 </div>
 
@@ -125,13 +125,24 @@ If you use Codar-DNA-Bench in your research, please cite:
 @article{yang2026codardnabench,
   title={Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome},
   author={Yang, Zhuoxiao and Fu, Yifan and Zeng, Yuen and Fang, Wenhao and Li, Peilin and Zhang, Junye and Feng, Zhangchi and Luo, Yangyifei and Yan, Yuanlong and Zhang, Richong and Li, Jianxin},
-  journal={arXiv preprint},
+  journal={arXiv preprint arXiv:2612.44391},
+  eprint={2612.44391},
+  archivePrefix={arXiv},
+  primaryClass={q-bio.GN},
   year={2026},
-  url={https://speedai.com/research/codar-dna-bench}
+  url={https://arxiv.org/abs/2612.44391}
 }
 ```
 
 The BibTeX entry is also available in [CITATION.bib](CITATION.bib). Cite the benchmark release (`v1.1`), scoring view (`Original` vs. `Revised` / `T5-VF`), and Git revision alongside reported results.
+
+## Links
+
+- **Paper (arXiv):** https://arxiv.org/abs/2612.44391 (q-bio.GN; cs.AI)
+- **Project page:** https://speedai.com/research/codar-dna-bench
+- **Code, task specs, and evaluation CLI:** https://github.com/SpeedAI-Lab/Codar-DNA-Bench
+- **Hugging Face dataset & PEFT adapter:** https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench
+- **ModelScope dataset & PEFT adapter:** https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-DNA-Bench
 
 ## License
 
