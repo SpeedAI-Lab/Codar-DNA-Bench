@@ -138,7 +138,7 @@ The BibTeX entry is also available in [CITATION.bib](CITATION.bib). Cite the ben
 
 ## Links
 
-- **Paper (arXiv):** https://arxiv.org/abs/2612.44391 (q-bio.GN; cs.AI)
+- **Paper (arXiv):** https://arxiv.org/abs/2612.44391
 - **Project page:** https://speedai.com/research/codar-dna-bench
 - **Code, task specs, and evaluation CLI:** https://github.com/SpeedAI-Lab/Codar-DNA-Bench
 - **Hugging Face dataset & PEFT adapter:** https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench
